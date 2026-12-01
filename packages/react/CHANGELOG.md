@@ -1,5 +1,13 @@
 # @formity/react
 
+## 3.0.1
+
+### Patch Changes
+
+- Update README.md
+- Updated dependencies
+  - @formity/system@3.0.1
+
 ## 3.0.0
 
 ### Major Changes
