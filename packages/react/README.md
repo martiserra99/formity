@@ -10,16 +10,6 @@ Formity is a React library for building advanced multi-step forms where you have
 
 ![animation](https://raw.githubusercontent.com/martiserra99/formity/main/images/animation.gif)
 
-## Featured by
-
-> "I highly recommend Formity for creating multi-step forms. It saves you from building it yourself, which is an enormous pain. After building these a million times myself, it's awesome to finally see one that handles everything so well."
->
-> — **midudev (500k+ subscribers)** | [Watch video](https://youtu.be/0apXgMZ52nM?si=N3WYhh1Cn6XydvVs)
-
-> "With Formity's pattern for steps, logic, and animations, you can give your coding agent a skill for building multi-step forms - so any time you need one, your forms are way more consistent and follow the same structure."
->
-> — **Hamed Bahram (200k+ subscribers)** | [Watch video](https://youtu.be/0wGxiucgLvM?si=KNvWkRlo3-JSkqMq)
-
 ## Key features of formity
 
 ### Advanced logic
