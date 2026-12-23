@@ -1,11 +1,9 @@
 {
-  "$schema": "https://unpkg.com/@changesets/config@3.0.5/schema.json",
+  "$schema": "https://unpkg.com/@changesets/config@4.1.0/schema.json",
+  "baseBranch": "main",
+  "access": "public",
+  "format": false,
   "changelog": "@changesets/cli/changelog",
   "commit": false,
-  "fixed": [],
-  "linked": [],
-  "access": "public",
-  "baseBranch": "main",
-  "updateInternalDependencies": "patch",
-  "ignore": ["react-app"]
+  "fixed": [["@formity/system", "@formity/react"]]
 }

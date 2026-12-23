@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": ["Bash(npx tsc *)", "Bash(npm run dev)"],
+    "ask": ["Bash(npm install *)"],
+    "deny": ["Read(./.env)", "Read(./.env.*)"]
+  }
+}

@@ -1,97 +1,106 @@
-import type { Flow, Schema } from "@formity/system";
-import type { OnYield, OnReturn, State } from "@formity/system";
+import type { Flow, FlowSchema, OnSubmit, State } from "@formity/system";
+
+import type { WithData } from "./shared";
 
 import { useState, useCallback } from "react";
 
-import { initState } from "@formity/system";
-import { nextState } from "@formity/system";
-import { prevState } from "@formity/system";
-import { jumpState } from "@formity/system";
+import * as system from "@formity/system";
 
-import { syncState } from "@formity/system";
-import { getForm } from "@formity/system";
-
-interface Options<T extends Schema> {
+type Args<T extends FlowSchema> = {
   flow: Flow<T>;
-  inputs?: T["inputs"];
-  params?: T["params"];
-  history?: boolean;
   initialState?: State;
-  onYield?: OnYield<T>;
-  onReturn?: OnReturn<T>;
-}
+  onSubmit?: OnSubmit<T>;
+} & WithData<T>;
 
 /**
  * Runs a multi-step form and returns the rendered output for the current step.
  *
- * @template T An object type extending `Schema` with the following properties:
- * - `render` - the type of the rendered output for each form step.
+ * @template T An object type extending `FlowSchema` with the following properties:
+ * - `render` - the type of the rendered output for each step.
  * - `struct` — the structure of the multi-step form, including the values handled in each phase.
- * - `inputs` — additional values available across all steps of the multi-step form.
- * - `params` — values accessible when rendering each form step.
+ * - `inputs` — additional values available across all steps of the multi-step form. Optional.
+ * - `params` — the current values of the `params` prop. Optional.
  *
  * @param flow The structure and behavior of the multi-step form.
- * @param inputs Additional values available across all steps of the multi-step form.
- * @param params Values accessible when rendering each form step.
- * @param history Whether to keep a history of previous states.
+ * @param inputs Additional values available across all steps of the multi-step form. Optional if the schema does not declare them.
+ * @param params Values available across the multi-step form, always the current ones. Optional if the schema does not declare them.
  * @param initialState The initial state to resume from, if any.
- * @param onYield Callback invoked when the form yields values.
- * @param onReturn Callback invoked when the form returns its final values.
+ * @param onSubmit Callback invoked with the output of each submit of the multi-step form. It is awaited before continuing.
+ *
+ * @throws If there is no step to display.
  */
-export function useFormity<T extends Schema>({
+export function useFormity<T extends FlowSchema>({
   flow,
-  inputs = {} as T["inputs"],
-  params = {} as T["params"],
-  history = true,
+  inputs = {} as NonNullable<T["inputs"]>,
+  params = {} as NonNullable<T["params"]>,
   initialState = undefined,
-  onYield = () => {},
-  onReturn = () => {},
-}: Options<T>): T["render"] {
-  const [state, setState] = useState<State>(() => {
-    if (initialState) return initialState;
-    return initState({ flow, onYield, inputs, history });
+  onSubmit = () => {},
+}: Args<T>): T["render"] {
+  const [session, setSession] = useState(() => {
+    return system.start({ flow, inputs, params, initialState });
   });
 
   const next = useCallback(
-    (fields: Record<string, unknown>) => {
-      const options = { flow, onYield, onReturn, state, fields, history };
-      const changed = nextState(options);
-      setState(changed);
+    (fields: Record<string, unknown> = {}) => {
+      return system.next({
+        flow,
+        session,
+        fields,
+        params,
+        onSubmit,
+        onSession: setSession,
+      });
     },
-    [flow, onYield, onReturn, state, history],
+    [flow, session, params, onSubmit],
   );
 
   const back = useCallback(
-    (fields: Record<string, unknown>) => {
-      const changed = prevState({ flow, onYield, state, fields });
-      setState(changed);
+    (fields: Record<string, unknown> = {}) => {
+      system.back({
+        flow,
+        session,
+        fields,
+        params,
+        onSession: setSession,
+      });
     },
-    [flow, onYield, state],
+    [flow, session, params],
   );
 
   const jump = useCallback(
-    (id: unknown, fields: Record<string, unknown>) => {
-      const changed = jumpState({ id, flow, state, fields, history });
-      setState(changed);
+    (id: string, fields: Record<string, unknown> = {}) => {
+      return system.jump({
+        flow,
+        session,
+        id,
+        fields,
+        params,
+        onSubmit,
+        onSession: setSession,
+      });
     },
-    [flow, state, history],
+    [flow, session, params, onSubmit],
   );
 
-  const getState = useCallback(
-    (fields: Record<string, unknown>) => {
-      return syncState({ flow, state, fields });
+  const capture = useCallback(
+    (fields: Record<string, unknown> = {}) => {
+      return system.capture({ flow, session, fields, params });
     },
-    [state, flow],
+    [flow, session, params],
   );
 
-  return getForm({
+  const replace = useCallback((state: State) => {
+    system.replace({ state, onSession: setSession });
+  }, []);
+
+  return system.render({
     flow,
+    session,
     params,
-    state,
     next,
     back,
     jump,
-    getState,
-    setState,
+    capture,
+    replace,
   });
 }

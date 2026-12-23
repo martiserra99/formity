@@ -1,19 +1,17 @@
-import type { Flow, Schema, State, OnYield, OnReturn } from "@formity/system";
+import type { ReactNode } from "react";
+
+import type { Flow, FlowSchema, OnSubmit, State } from "@formity/system";
+
+import type { WithData } from "./shared";
 
 import { useFormity } from "./use-formity";
 
-interface Options<T extends Schema<React.ReactNode>> {
+type Props<T extends FlowSchema<ReactNode>> = {
   flow: Flow<T>;
-  inputs?: T["inputs"];
-  params?: T["params"];
-  history?: boolean;
   initialState?: State;
-  onYield?: OnYield<T>;
-  onReturn?: OnReturn<T>;
-}
+  onSubmit?: OnSubmit<T>;
+} & WithData<T>;
 
-export function Formity<T extends Schema<React.ReactNode>>(
-  options: Options<T>,
-) {
-  return useFormity<T>(options);
+export function Formity<T extends FlowSchema<ReactNode>>(props: Props<T>) {
+  return useFormity<T>(props);
 }

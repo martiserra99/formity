@@ -1,44 +1,51 @@
 {
   "name": "@formity/react",
   "version": "3.0.1",
-  "license": "MIT",
-  "private": false,
-  "description": "React multi-step forms where logic has no limits - for any use case",
-  "keywords": [
-    "react",
-    "forms",
-    "form",
-    "multi-step",
-    "multi-step-form",
-    "multi-step-forms",
-    "formity"
-  ],
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/martiserra99/formity"
-  },
-  "homepage": "https://formity.app/",
-  "main": "dist/index.cjs.js",
-  "module": "dist/index.esm.js",
-  "source": "src/index.ts",
-  "types": "dist/index.d.ts",
+  "type": "module",
+  "sideEffects": false,
   "files": [
     "dist"
   ],
+  "exports": {
+    ".": {
+      "@formity/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    }
+  },
   "scripts": {
-    "lint": "eslint",
-    "test": "vitest --run --passWithNoTests",
-    "build": "rollup --config rollup.config.mjs",
-    "dev": "rollup --config rollup.config.mjs --watch"
+    "build": "vite build && tsc -p tsconfig.build.json && rolldown -c ../../rolldown.config.js",
+    "check:package": "pnpm pack --out package.tgz && publint --strict package.tgz && attw package.tgz --profile esm-only",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@formity/system": "^3.0.1"
-  },
-  "devDependencies": {
-    "@types/react": "^18.3.12",
-    "eslint-plugin-react-hooks": "^5.1.0"
+    "@formity/system": "workspace:^"
   },
   "peerDependencies": {
-    "react": ">=16"
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
   }
 }

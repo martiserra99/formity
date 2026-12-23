@@ -1,4 +1,9 @@
-/node_modules
-.DS_Store
+node_modules
+dist
 .turbo
-.env
+test-results
+playwright-report
+*.tsbuildinfo
+.DS_Store
+package.tgz
+.types

@@ -1,22 +1,18 @@
 {
-  "$schema": "https://turborepo.org/schema.json",
-  "globalEnv": ["NODE_ENV"],
+  "$schema": "https://turborepo.com/schema.json",
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
       "outputs": ["dist/**"]
     },
-    "dev": {
-      "outputs": ["dist/**"],
-      "cache": false,
-      "persistent": true
-    },
-    "lint": {
-      "outputs": []
-    },
     "test": {
-      "dependsOn": ["^build"],
-      "outputs": []
+      "dependsOn": ["^test"]
+    },
+    "typecheck": {
+      "dependsOn": ["^typecheck"]
+    },
+    "check:package": {
+      "dependsOn": ["build"]
     }
   }
 }

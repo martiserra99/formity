@@ -1,33 +1,35 @@
 {
   "name": "@formity/system",
   "version": "3.0.1",
-  "license": "MIT",
-  "private": false,
-  "description": "Core system that powers Formity",
-  "keywords": [
-    "forms",
-    "form",
-    "multi-step",
-    "multi-step-form",
-    "multi-step-forms",
-    "formity"
-  ],
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/martiserra99/formity"
-  },
-  "homepage": "https://formity.app/",
-  "main": "dist/index.cjs.js",
-  "module": "dist/index.esm.js",
-  "source": "src/index.ts",
-  "types": "dist/index.d.ts",
+  "type": "module",
+  "sideEffects": false,
   "files": [
     "dist"
   ],
+  "exports": {
+    ".": {
+      "@formity/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    }
+  },
   "scripts": {
-    "lint": "eslint",
-    "test": "vitest --run --passWithNoTests",
-    "build": "rollup --config rollup.config.mjs",
-    "dev": "rollup --config rollup.config.mjs --watch"
+    "build": "vite build && tsc -p tsconfig.build.json && rolldown -c ../../rolldown.config.js",
+    "check:package": "pnpm pack --out package.tgz && publint --strict package.tgz && attw package.tgz --profile esm-only",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
   }
 }
