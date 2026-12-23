@@ -1,6 +1,22 @@
 {
   "name": "@formity/system",
   "version": "3.0.1",
+  "description": "Core system that powers Formity",
+  "license": "MIT",
+  "keywords": [
+    "forms",
+    "form",
+    "multi-step",
+    "multi-step-form",
+    "multi-step-forms",
+    "formity"
+  ],
+  "homepage": "https://formity.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/martiserra99/formity.git",
+    "directory": "packages/system"
+  },
   "type": "module",
   "sideEffects": false,
   "files": [
