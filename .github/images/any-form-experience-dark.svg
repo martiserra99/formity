@@ -184,188 +184,188 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <rect x="0" y="0" width="1334" height="800" rx="0" fill="#0d1117" stroke="none" stroke-width="1.6"/>
 <rect x="0" y="0" width="1334" height="800" rx="0" fill="url(#dots)" stroke="none" stroke-width="1.6"/>
 <g transform="translate(32 32)">
-<rect x="0" y="0" width="622" height="354" rx="18" fill="#161d26" stroke="#37424e" stroke-width="2"/>
+<rect x="0" y="0" width="622" height="354" rx="18" fill="#161d26" stroke="#37424e" stroke-width="1.5"/>
 <rect x="25" y="21" width="32" height="32" rx="9" fill="#123b34"/>
-<g transform="translate(31 27) scale(0.8333)" stroke="#66efbf" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></g>
-<text x="69" y="45" font-size="24" fill="#f0f5fa" font-weight="700" text-anchor="start">Onboarding</text>
-<text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Guide users through one question at a time.</text>
+<g transform="translate(31 27) scale(0.8333)" stroke="#66efbf" stroke-width="1.75"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></g>
+<text x="69" y="45" font-size="24" fill="#f0f5fa" font-weight="600" text-anchor="start">Onboarding</text>
+<text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="450" text-anchor="start">Guide users through one question at a time.</text>
 <path d="M25 105H597" stroke="#37424e" stroke-width="1.3"/>
 <rect x="75" y="139" width="472" height="6" rx="3" fill="#37424e" stroke="none" stroke-width="1.7"/>
 <g class="progress">
 <rect x="75" y="139" width="472" height="6" rx="3" fill="#34d399" stroke="none" stroke-width="1.7"/>
 </g>
 <g class="question0">
-<text x="75" y="187" font-size="23" fill="#f0f5fa" font-weight="700" text-anchor="start">What’s your name?</text>
-<text x="547" y="186" font-size="17" fill="#a4b1bf" font-weight="600" text-anchor="end">1 / 3</text>
-<rect x="76.7" y="205.7" width="468.6" height="46.6" rx="8.5" fill="#161d26" stroke="#34d399" stroke-width="1.8"/>
-<g transform="translate(90.5 218.5) scale(0.875)" stroke="#34d399" stroke-width="2"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
+<text x="75" y="187" font-size="23" fill="#f0f5fa" font-weight="600" text-anchor="start">What’s your name?</text>
+<text x="547" y="186" font-size="17" fill="#a4b1bf" font-weight="540" text-anchor="end">1 / 3</text>
+<rect x="76.7" y="205.7" width="468.6" height="46.6" rx="8.5" fill="#161d26" stroke="#34d399" stroke-width="1.6"/>
+<g transform="translate(90.5 218.5) scale(0.875)" stroke="#34d399" stroke-width="1.75"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
 <g class="answer00">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">|</text>
 </g>
 <g class="answer01">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">A|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">A|</text>
 </g>
 <g class="answer02">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Al|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Al|</text>
 </g>
 <g class="answer03">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Ale|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Ale|</text>
 </g>
 <g class="answer04">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Alex|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Alex|</text>
 </g>
 <g class="answer05">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Alex |</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Alex |</text>
 </g>
 <g class="answer06">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Alex M|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Alex M|</text>
 </g>
 <g class="answer07">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Alex Mo|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Alex Mo|</text>
 </g>
 <g class="answer08">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Alex Mor|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Alex Mor|</text>
 </g>
 <g class="answer09">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Alex Morg|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Alex Morg|</text>
 </g>
 <g class="answer010">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Alex Morga|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Alex Morga|</text>
 </g>
 <g class="answer011">
 <rect x="75" y="204" width="472" height="50" rx="10" fill="#212a35"/>
-<path d="M94 229.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2.6"/>
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Alex Morgan</text>
+<path d="M94 229.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2"/>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Alex Morgan</text>
 </g>
-<rect x="401" y="277" width="146" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="401" y="277" width="146" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
 <g class="tap273">
-<rect x="401" y="277" width="146" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="401" y="277" width="146" height="42" rx="10" fill="#059669" stroke="none" stroke-width="1.7"/>
 </g>
-<text x="461.0" y="304" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Continue</text>
-<path d="M512 298h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<text x="461.0" y="304" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Continue</text>
+<path d="M512 298h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 <g class="question1">
-<text x="75" y="187" font-size="23" fill="#f0f5fa" font-weight="700" text-anchor="start">Where do you work?</text>
-<text x="547" y="186" font-size="17" fill="#a4b1bf" font-weight="600" text-anchor="end">2 / 3</text>
-<rect x="76.7" y="205.7" width="468.6" height="46.6" rx="8.5" fill="#161d26" stroke="#34d399" stroke-width="1.8"/>
-<g transform="translate(90.5 218.5) scale(0.875)" stroke="#34d399" stroke-width="2"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
+<text x="75" y="187" font-size="23" fill="#f0f5fa" font-weight="600" text-anchor="start">Where do you work?</text>
+<text x="547" y="186" font-size="17" fill="#a4b1bf" font-weight="540" text-anchor="end">2 / 3</text>
+<rect x="76.7" y="205.7" width="468.6" height="46.6" rx="8.5" fill="#161d26" stroke="#34d399" stroke-width="1.6"/>
+<g transform="translate(90.5 218.5) scale(0.875)" stroke="#34d399" stroke-width="1.75"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
 <g class="answer10">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">|</text>
 </g>
 <g class="answer11">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">A|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">A|</text>
 </g>
 <g class="answer12">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Ac|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Ac|</text>
 </g>
 <g class="answer13">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Acm|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Acm|</text>
 </g>
 <g class="answer14">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Acme|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Acme|</text>
 </g>
 <g class="answer15">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Acme |</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Acme |</text>
 </g>
 <g class="answer16">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Acme S|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Acme S|</text>
 </g>
 <g class="answer17">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Acme St|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Acme St|</text>
 </g>
 <g class="answer18">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Acme Stu|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Acme Stu|</text>
 </g>
 <g class="answer19">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Acme Stud|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Acme Stud|</text>
 </g>
 <g class="answer110">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Acme Studi|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Acme Studi|</text>
 </g>
 <g class="answer111">
 <rect x="75" y="204" width="472" height="50" rx="10" fill="#212a35"/>
-<path d="M94 229.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2.6"/>
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Acme Studio</text>
+<path d="M94 229.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2"/>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Acme Studio</text>
 </g>
-<rect x="401" y="277" width="146" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="401" y="277" width="146" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
 <g class="tap673">
-<rect x="401" y="277" width="146" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="401" y="277" width="146" height="42" rx="10" fill="#059669" stroke="none" stroke-width="1.7"/>
 </g>
-<text x="461.0" y="304" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Continue</text>
-<path d="M512 298h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<text x="461.0" y="304" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Continue</text>
+<path d="M512 298h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 <g class="question2">
-<text x="75" y="187" font-size="23" fill="#f0f5fa" font-weight="700" text-anchor="start">What’s your role?</text>
-<text x="547" y="186" font-size="17" fill="#a4b1bf" font-weight="600" text-anchor="end">3 / 3</text>
-<rect x="76.7" y="205.7" width="468.6" height="46.6" rx="8.5" fill="#161d26" stroke="#34d399" stroke-width="1.8"/>
-<g transform="translate(90.5 218.5) scale(0.875)" stroke="#34d399" stroke-width="2"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
+<text x="75" y="187" font-size="23" fill="#f0f5fa" font-weight="600" text-anchor="start">What’s your role?</text>
+<text x="547" y="186" font-size="17" fill="#a4b1bf" font-weight="540" text-anchor="end">3 / 3</text>
+<rect x="76.7" y="205.7" width="468.6" height="46.6" rx="8.5" fill="#161d26" stroke="#34d399" stroke-width="1.6"/>
+<g transform="translate(90.5 218.5) scale(0.875)" stroke="#34d399" stroke-width="1.75"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
 <g class="answer20">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">|</text>
 </g>
 <g class="answer21">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">P|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">P|</text>
 </g>
 <g class="answer22">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Pr|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Pr|</text>
 </g>
 <g class="answer23">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Pro|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Pro|</text>
 </g>
 <g class="answer24">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Prod|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Prod|</text>
 </g>
 <g class="answer25">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Produ|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Produ|</text>
 </g>
 <g class="answer26">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Produc|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Produc|</text>
 </g>
 <g class="answer27">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product|</text>
 </g>
 <g class="answer28">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product |</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product |</text>
 </g>
 <g class="answer29">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product d|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product d|</text>
 </g>
 <g class="answer210">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product de|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product de|</text>
 </g>
 <g class="answer211">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product des|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product des|</text>
 </g>
 <g class="answer212">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product desi|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product desi|</text>
 </g>
 <g class="answer213">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product desig|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product desig|</text>
 </g>
 <g class="answer214">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product design|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product design|</text>
 </g>
 <g class="answer215">
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product designe|</text>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product designe|</text>
 </g>
 <g class="answer216">
 <rect x="75" y="204" width="472" height="50" rx="10" fill="#212a35"/>
-<path d="M94 229.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2.6"/>
-<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="500" text-anchor="start">Product designer</text>
+<path d="M94 229.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2"/>
+<text x="126" y="236" font-size="20" fill="#f0f5fa" font-weight="450" text-anchor="start">Product designer</text>
 </g>
-<rect x="401" y="277" width="146" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="401" y="277" width="146" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
 <g class="tap1073">
-<rect x="401" y="277" width="146" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="401" y="277" width="146" height="42" rx="10" fill="#059669" stroke="none" stroke-width="1.7"/>
 </g>
-<text x="461.0" y="304" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Finish</text>
-<path d="M512 298h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<text x="461.0" y="304" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Finish</text>
+<path d="M512 298h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 </g>
 <g transform="translate(680 32)">
-<rect x="0" y="0" width="622" height="354" rx="18" fill="#161d26" stroke="#37424e" stroke-width="2"/>
+<rect x="0" y="0" width="622" height="354" rx="18" fill="#161d26" stroke="#37424e" stroke-width="1.5"/>
 <rect x="25" y="21" width="32" height="32" rx="9" fill="#123b34"/>
-<g transform="translate(31 27) scale(0.8333)" stroke="#66efbf" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/></g>
-<text x="69" y="45" font-size="24" fill="#f0f5fa" font-weight="700" text-anchor="start">Sidebar navigation</text>
-<text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Jump back to any completed step.</text>
+<g transform="translate(31 27) scale(0.8333)" stroke="#66efbf" stroke-width="1.75"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/></g>
+<text x="69" y="45" font-size="24" fill="#f0f5fa" font-weight="600" text-anchor="start">Sidebar navigation</text>
+<text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="450" text-anchor="start">Jump back to any completed step.</text>
 <path d="M25 105H597" stroke="#37424e" stroke-width="1.3"/>
 <path d="M237 133V326" stroke="#37424e" stroke-width="1.5"/>
 <g class="inactive2">
@@ -378,7 +378,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <circle cx="54" cy="154" r="5" fill="#34d399" stroke="none" stroke-width="2"/>
 </g>
 <g class="label2">
-<text x="77" y="160" font-size="18" font-weight="620">Account</text>
+<text x="77" y="160" font-size="18" font-weight="540">Account</text>
 </g>
 <g class="inactive0">
 <circle cx="54" cy="204" r="11" fill="#34d399" stroke="none" stroke-width="2"/>
@@ -390,7 +390,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <circle cx="54" cy="204" r="5" fill="#34d399" stroke="none" stroke-width="2"/>
 </g>
 <g class="label0">
-<text x="77" y="210" font-size="18" font-weight="620">Profile</text>
+<text x="77" y="210" font-size="18" font-weight="540">Profile</text>
 </g>
 <g class="inactive1">
 <circle cx="54" cy="254" r="10" fill="#161d26" stroke="#53606e" stroke-width="2"/>
@@ -401,157 +401,157 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <circle cx="54" cy="254" r="5" fill="#34d399" stroke="none" stroke-width="2"/>
 </g>
 <g class="label1">
-<text x="77" y="260" font-size="18" font-weight="620">Workspace</text>
+<text x="77" y="260" font-size="18" font-weight="540">Workspace</text>
 </g>
 <circle cx="54" cy="304" r="10" fill="#161d26" stroke="#53606e" stroke-width="2"/>
-<text x="77" y="310" font-size="18" fill="#a4b1bf" font-weight="550" text-anchor="start">Review</text>
+<text x="77" y="310" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Review</text>
 <g class="nav0">
-<text x="268" y="163" font-size="23" fill="#f0f5fa" font-weight="700" text-anchor="start">Your profile</text>
-<text x="268" y="202" font-size="17" fill="#a4b1bf" font-weight="600" text-anchor="start">Full name</text>
+<text x="268" y="163" font-size="23" fill="#f0f5fa" font-weight="600" text-anchor="start">Your profile</text>
+<text x="268" y="202" font-size="17" fill="#a4b1bf" font-weight="540" text-anchor="start">Full name</text>
 <rect x="268" y="214" width="318" height="46" rx="10" fill="#212a35"/>
-<text x="284" y="244" font-size="19" fill="#f0f5fa" font-weight="500" text-anchor="start">Alex Morgan</text>
-<rect x="474" y="278" width="112" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<text x="284" y="244" font-size="19" fill="#f0f5fa" font-weight="450" text-anchor="start">Alex Morgan</text>
+<rect x="474" y="278" width="112" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
 <g class="tap273">
-<rect x="474" y="278" width="112" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="474" y="278" width="112" height="42" rx="10" fill="#059669" stroke="none" stroke-width="1.7"/>
 </g>
-<text x="517.0" y="305" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Next</text>
-<path d="M551 299h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<text x="517.0" y="305" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Next</text>
+<path d="M551 299h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 <g class="nav1">
-<text x="268" y="163" font-size="23" fill="#f0f5fa" font-weight="700" text-anchor="start">Your workspace</text>
-<text x="268" y="202" font-size="17" fill="#a4b1bf" font-weight="600" text-anchor="start">Workspace name</text>
+<text x="268" y="163" font-size="23" fill="#f0f5fa" font-weight="600" text-anchor="start">Your workspace</text>
+<text x="268" y="202" font-size="17" fill="#a4b1bf" font-weight="540" text-anchor="start">Workspace name</text>
 <rect x="268" y="214" width="318" height="46" rx="10" fill="#212a35"/>
-<text x="284" y="244" font-size="19" fill="#f0f5fa" font-weight="500" text-anchor="start">Acme Studio</text>
-<rect x="474" y="278" width="112" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
-<text x="517.0" y="305" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Next</text>
-<path d="M551 299h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<text x="284" y="244" font-size="19" fill="#f0f5fa" font-weight="450" text-anchor="start">Acme Studio</text>
+<rect x="474" y="278" width="112" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
+<text x="517.0" y="305" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Next</text>
+<path d="M551 299h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 <g class="nav2">
-<text x="268" y="163" font-size="23" fill="#f0f5fa" font-weight="700" text-anchor="start">Your account</text>
-<text x="268" y="202" font-size="17" fill="#a4b1bf" font-weight="600" text-anchor="start">Email</text>
+<text x="268" y="163" font-size="23" fill="#f0f5fa" font-weight="600" text-anchor="start">Your account</text>
+<text x="268" y="202" font-size="17" fill="#a4b1bf" font-weight="540" text-anchor="start">Email</text>
 <rect x="268" y="214" width="318" height="46" rx="10" fill="#212a35"/>
-<text x="284" y="244" font-size="19" fill="#f0f5fa" font-weight="500" text-anchor="start">alex@example.com</text>
-<rect x="474" y="278" width="112" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<text x="284" y="244" font-size="19" fill="#f0f5fa" font-weight="450" text-anchor="start">alex@example.com</text>
+<rect x="474" y="278" width="112" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
 <g class="tap1073">
-<rect x="474" y="278" width="112" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="474" y="278" width="112" height="42" rx="10" fill="#059669" stroke="none" stroke-width="1.7"/>
 </g>
-<text x="517.0" y="305" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Next</text>
-<path d="M551 299h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<text x="517.0" y="305" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Next</text>
+<path d="M551 299h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 </g>
 <g transform="translate(32 414)">
-<rect x="0" y="0" width="622" height="354" rx="18" fill="#161d26" stroke="#37424e" stroke-width="2"/>
+<rect x="0" y="0" width="622" height="354" rx="18" fill="#161d26" stroke="#37424e" stroke-width="1.5"/>
 <rect x="25" y="21" width="32" height="32" rx="9" fill="#123b34"/>
-<g transform="translate(31 27) scale(0.8333)" stroke="#66efbf" stroke-width="2"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></g>
-<text x="69" y="45" font-size="24" fill="#f0f5fa" font-weight="700" text-anchor="start">Review step</text>
-<text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Let users edit their answers before submitting.</text>
+<g transform="translate(31 27) scale(0.8333)" stroke="#66efbf" stroke-width="1.75"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></g>
+<text x="69" y="45" font-size="24" fill="#f0f5fa" font-weight="600" text-anchor="start">Review step</text>
+<text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="450" text-anchor="start">Let users edit their answers before submitting.</text>
 <path d="M25 105H597" stroke="#37424e" stroke-width="1.3"/>
 <g class="summary0">
-<text x="56" y="166" font-size="19" fill="#a4b1bf" font-weight="500" text-anchor="start">Name</text>
-<text x="202" y="166" font-size="20" fill="#f0f5fa" font-weight="650" text-anchor="start">Alex Morgan</text>
+<text x="56" y="166" font-size="19" fill="#a4b1bf" font-weight="450" text-anchor="start">Name</text>
+<text x="202" y="166" font-size="20" fill="#f0f5fa" font-weight="550" text-anchor="start">Alex Morgan</text>
 <path d="M501 161l10 -10 4 4 -10 10 -5 1zM509 153l4 4" stroke="#66efbf" stroke-width="1.8"/>
-<text x="529" y="166" font-size="18" fill="#66efbf" font-weight="650" text-anchor="start">Edit</text>
+<text x="529" y="166" font-size="18" fill="#66efbf" font-weight="550" text-anchor="start">Edit</text>
 <path d="M56 191H566" stroke="#37424e" stroke-width="1.3"/>
-<text x="56" y="229" font-size="19" fill="#a4b1bf" font-weight="500" text-anchor="start">Plan</text>
-<text x="202" y="229" font-size="20" fill="#f0f5fa" font-weight="650" text-anchor="start">Starter</text>
+<text x="56" y="229" font-size="19" fill="#a4b1bf" font-weight="450" text-anchor="start">Plan</text>
+<text x="202" y="229" font-size="20" fill="#f0f5fa" font-weight="550" text-anchor="start">Starter</text>
 <g class="edit">
 <rect x="488" y="204" width="90" height="36" rx="8" fill="#123b34" stroke="none" stroke-width="1.7"/>
 </g>
 <path d="M501 224l10 -10 4 4 -10 10 -5 1zM509 216l4 4" stroke="#66efbf" stroke-width="1.8"/>
-<text x="529" y="229" font-size="18" fill="#66efbf" font-weight="650" text-anchor="start">Edit</text>
+<text x="529" y="229" font-size="18" fill="#66efbf" font-weight="550" text-anchor="start">Edit</text>
 <path d="M56 254H566" stroke="#37424e" stroke-width="1.3"/>
-<rect x="433" y="278" width="133" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
-<text x="486.5" y="305" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Submit</text>
-<path d="M531 299h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<rect x="433" y="278" width="133" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
+<text x="486.5" y="305" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Submit</text>
+<path d="M531 299h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 <g class="summary1">
-<text x="56" y="166" font-size="19" fill="#a4b1bf" font-weight="500" text-anchor="start">Name</text>
-<text x="202" y="166" font-size="20" fill="#f0f5fa" font-weight="650" text-anchor="start">Alex Morgan</text>
+<text x="56" y="166" font-size="19" fill="#a4b1bf" font-weight="450" text-anchor="start">Name</text>
+<text x="202" y="166" font-size="20" fill="#f0f5fa" font-weight="550" text-anchor="start">Alex Morgan</text>
 <path d="M501 161l10 -10 4 4 -10 10 -5 1zM509 153l4 4" stroke="#66efbf" stroke-width="1.8"/>
-<text x="529" y="166" font-size="18" fill="#66efbf" font-weight="650" text-anchor="start">Edit</text>
+<text x="529" y="166" font-size="18" fill="#66efbf" font-weight="550" text-anchor="start">Edit</text>
 <path d="M56 191H566" stroke="#37424e" stroke-width="1.3"/>
-<text x="56" y="229" font-size="19" fill="#a4b1bf" font-weight="500" text-anchor="start">Plan</text>
-<text x="202" y="229" font-size="20" fill="#66efbf" font-weight="650" text-anchor="start">Pro</text>
+<text x="56" y="229" font-size="19" fill="#a4b1bf" font-weight="450" text-anchor="start">Plan</text>
+<text x="202" y="229" font-size="20" fill="#66efbf" font-weight="550" text-anchor="start">Pro</text>
 <g class="edit">
 <rect x="488" y="204" width="90" height="36" rx="8" fill="#123b34" stroke="none" stroke-width="1.7"/>
 </g>
 <path d="M501 224l10 -10 4 4 -10 10 -5 1zM509 216l4 4" stroke="#66efbf" stroke-width="1.8"/>
-<text x="529" y="229" font-size="18" fill="#66efbf" font-weight="650" text-anchor="start">Edit</text>
+<text x="529" y="229" font-size="18" fill="#66efbf" font-weight="550" text-anchor="start">Edit</text>
 <path d="M56 254H566" stroke="#37424e" stroke-width="1.3"/>
-<rect x="433" y="278" width="133" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
-<text x="486.5" y="305" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Submit</text>
-<path d="M531 299h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<rect x="433" y="278" width="133" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
+<text x="486.5" y="305" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Submit</text>
+<path d="M531 299h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 <g class="editPlan">
-<text x="56" y="158" font-size="22" fill="#f0f5fa" font-weight="700" text-anchor="start">Choose your plan</text>
+<text x="56" y="158" font-size="22" fill="#f0f5fa" font-weight="600" text-anchor="start">Choose your plan</text>
 <rect x="56" y="183" width="247" height="67" rx="11" fill="#212a35"/>
 <circle cx="83" cy="216" r="9" fill="#161d26" stroke="#53606e" stroke-width="1.8"/>
-<text x="104" y="223" font-size="20" fill="#a4b1bf" font-weight="600" text-anchor="start">Starter</text>
+<text x="104" y="223" font-size="20" fill="#a4b1bf" font-weight="540" text-anchor="start">Starter</text>
 <g class="radio0">
 <rect x="56" y="183" width="247" height="67" rx="11" fill="#123b34"/>
 <circle cx="83" cy="216" r="10" fill="#34d399"/>
 <path d="M78.7 216.3l3 3 5.6-6.2" stroke="#042f24" stroke-width="2.2"/>
-<text x="104" y="223" font-size="20" fill="#66efbf" font-weight="600" text-anchor="start">Starter</text>
+<text x="104" y="223" font-size="20" fill="#66efbf" font-weight="540" text-anchor="start">Starter</text>
 </g>
 <rect x="319" y="183" width="247" height="67" rx="11" fill="#212a35"/>
 <circle cx="346" cy="216" r="9" fill="#161d26" stroke="#53606e" stroke-width="1.8"/>
-<text x="367" y="223" font-size="20" fill="#a4b1bf" font-weight="600" text-anchor="start">Pro</text>
+<text x="367" y="223" font-size="20" fill="#a4b1bf" font-weight="540" text-anchor="start">Pro</text>
 <g class="radio1">
 <rect x="319" y="183" width="247" height="67" rx="11" fill="#123b34"/>
 <circle cx="346" cy="216" r="10" fill="#34d399"/>
 <path d="M341.7 216.3l3 3 5.6-6.2" stroke="#042f24" stroke-width="2.2"/>
-<text x="367" y="223" font-size="20" fill="#66efbf" font-weight="600" text-anchor="start">Pro</text>
+<text x="367" y="223" font-size="20" fill="#66efbf" font-weight="540" text-anchor="start">Pro</text>
 </g>
-<rect x="403" y="278" width="163" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="403" y="278" width="163" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
 <g class="savePlan">
-<rect x="403" y="278" width="163" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="403" y="278" width="163" height="42" rx="10" fill="#059669" stroke="none" stroke-width="1.7"/>
 </g>
-<text x="484.5" y="305" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Save changes</text>
+<text x="484.5" y="305" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Save changes</text>
 </g>
 </g>
 <g transform="translate(680 414)">
-<rect x="0" y="0" width="622" height="354" rx="18" fill="#161d26" stroke="#37424e" stroke-width="2"/>
+<rect x="0" y="0" width="622" height="354" rx="18" fill="#161d26" stroke="#37424e" stroke-width="1.5"/>
 <rect x="25" y="21" width="32" height="32" rx="9" fill="#123b34"/>
-<g transform="translate(31 27) scale(0.8333)" stroke="#66efbf" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></g>
-<text x="69" y="45" font-size="24" fill="#f0f5fa" font-weight="700" text-anchor="start">Live values</text>
-<text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Keep a live order summary across steps.</text>
+<g transform="translate(31 27) scale(0.8333)" stroke="#66efbf" stroke-width="1.75"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></g>
+<text x="69" y="45" font-size="24" fill="#f0f5fa" font-weight="600" text-anchor="start">Live values</text>
+<text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="450" text-anchor="start">Keep a live order summary across steps.</text>
 <path d="M25 105H597" stroke="#37424e" stroke-width="1.3"/>
 <g class="plans">
-<text x="34" y="155" font-size="22" fill="#f0f5fa" font-weight="700" text-anchor="start">Choose a plan</text>
-<text x="302" y="155" font-size="17" fill="#a4b1bf" font-weight="600" text-anchor="end">1 / 2</text>
+<text x="34" y="155" font-size="22" fill="#f0f5fa" font-weight="600" text-anchor="start">Choose a plan</text>
+<text x="302" y="155" font-size="17" fill="#a4b1bf" font-weight="540" text-anchor="end">1 / 2</text>
 <rect x="34" y="171" width="268" height="43" rx="9" fill="#212a35"/>
 <circle cx="56" cy="192.5" r="9" fill="#161d26" stroke="#53606e" stroke-width="1.8"/>
-<text x="78" y="199" font-size="18" fill="#a4b1bf" font-weight="650" text-anchor="start">Starter</text>
-<text x="287" y="199" font-size="17" fill="#a4b1bf" font-weight="550" text-anchor="end">$10/mo</text>
+<text x="78" y="199" font-size="18" fill="#a4b1bf" font-weight="550" text-anchor="start">Starter</text>
+<text x="287" y="199" font-size="17" fill="#a4b1bf" font-weight="500" text-anchor="end">$10/mo</text>
 <g class="choice0">
 <rect x="34" y="171" width="268" height="43" rx="9" fill="#123b34"/>
 <circle cx="56" cy="192.5" r="10" fill="#34d399"/>
 <path d="M51.7 192.8l3 3 5.6-6.2" stroke="#042f24" stroke-width="2.2"/>
-<text x="78" y="199" font-size="18" fill="#66efbf" font-weight="650" text-anchor="start">Starter</text>
-<text x="287" y="199" font-size="17" fill="#66efbf" font-weight="550" text-anchor="end">$10/mo</text>
+<text x="78" y="199" font-size="18" fill="#66efbf" font-weight="550" text-anchor="start">Starter</text>
+<text x="287" y="199" font-size="17" fill="#66efbf" font-weight="500" text-anchor="end">$10/mo</text>
 </g>
 <rect x="34" y="222" width="268" height="43" rx="9" fill="#212a35"/>
 <circle cx="56" cy="243.5" r="9" fill="#161d26" stroke="#53606e" stroke-width="1.8"/>
-<text x="78" y="250" font-size="18" fill="#a4b1bf" font-weight="650" text-anchor="start">Pro</text>
-<text x="287" y="250" font-size="17" fill="#a4b1bf" font-weight="550" text-anchor="end">$25/mo</text>
+<text x="78" y="250" font-size="18" fill="#a4b1bf" font-weight="550" text-anchor="start">Pro</text>
+<text x="287" y="250" font-size="17" fill="#a4b1bf" font-weight="500" text-anchor="end">$25/mo</text>
 <g class="choice1">
 <rect x="34" y="222" width="268" height="43" rx="9" fill="#123b34"/>
 <circle cx="56" cy="243.5" r="10" fill="#34d399"/>
 <path d="M51.7 243.8l3 3 5.6-6.2" stroke="#042f24" stroke-width="2.2"/>
-<text x="78" y="250" font-size="18" fill="#66efbf" font-weight="650" text-anchor="start">Pro</text>
-<text x="287" y="250" font-size="17" fill="#66efbf" font-weight="550" text-anchor="end">$25/mo</text>
+<text x="78" y="250" font-size="18" fill="#66efbf" font-weight="550" text-anchor="start">Pro</text>
+<text x="287" y="250" font-size="17" fill="#66efbf" font-weight="500" text-anchor="end">$25/mo</text>
 </g>
-<rect x="190" y="279" width="112" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="279" width="112" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
 <g class="nextPlan">
-<rect x="190" y="279" width="112" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="279" width="112" height="42" rx="10" fill="#059669" stroke="none" stroke-width="1.7"/>
 </g>
-<text x="233.0" y="306" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Next</text>
-<path d="M267 300h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<text x="233.0" y="306" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Next</text>
+<path d="M267 300h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 <g class="team">
-<text x="34" y="155" font-size="22" fill="#f0f5fa" font-weight="700" text-anchor="start">Team size</text>
-<text x="302" y="155" font-size="17" fill="#a4b1bf" font-weight="600" text-anchor="end">2 / 2</text>
-<text x="34" y="196" font-size="18" fill="#a4b1bf" font-weight="550" text-anchor="start">Number of seats</text>
+<text x="34" y="155" font-size="22" fill="#f0f5fa" font-weight="600" text-anchor="start">Team size</text>
+<text x="302" y="155" font-size="17" fill="#a4b1bf" font-weight="540" text-anchor="end">2 / 2</text>
+<text x="34" y="196" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Number of seats</text>
 <rect x="34" y="211" width="268" height="50" rx="10" fill="#212a35"/>
 <rect x="41.5" y="218" width="36" height="36" rx="8" fill="#161d26"/>
 <rect x="258.5" y="218" width="36" height="36" rx="8" fill="#161d26"/>
@@ -561,61 +561,61 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <g class="addSeat">
 <rect x="258.5" y="218" width="36" height="36" rx="8" fill="#1b5446"/>
 </g>
-<path d="M52 236h15M269 236h15M276.5 228.5v15" stroke="#66efbf" stroke-width="2.4"/>
+<path d="M52 236h15M269 236h15M276.5 228.5v15" stroke="#66efbf" stroke-width="1.8"/>
 <g class="count1">
-<text x="168" y="243" font-size="21" fill="#f0f5fa" font-weight="700" text-anchor="middle">1</text>
+<text x="168" y="243" font-size="21" fill="#f0f5fa" font-weight="600" text-anchor="middle">1</text>
 </g>
 <g class="count2">
-<text x="168" y="243" font-size="21" fill="#f0f5fa" font-weight="700" text-anchor="middle">2</text>
+<text x="168" y="243" font-size="21" fill="#f0f5fa" font-weight="600" text-anchor="middle">2</text>
 </g>
 <g class="count3">
-<text x="168" y="243" font-size="21" fill="#f0f5fa" font-weight="700" text-anchor="middle">3</text>
+<text x="168" y="243" font-size="21" fill="#f0f5fa" font-weight="600" text-anchor="middle">3</text>
 </g>
-<rect x="34" y="279" width="110" height="42" rx="10" fill="#161d26" stroke="#37424e" stroke-width="1.7"/>
+<rect x="34" y="279" width="110" height="42" rx="10" fill="#161d26" stroke="#37424e" stroke-width="1.5"/>
 <g class="back">
 <rect x="34" y="279" width="110" height="42" rx="10" fill="#123b34" stroke="#34d399" stroke-width="1.7"/>
 </g>
 <path d="M66 300H52m6 -6l-6 6 6 6" stroke="#f0f5fa" stroke-width="2"/>
-<text x="77" y="306" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="start">Back</text>
-<rect x="177" y="279" width="125" height="42" rx="10" fill="#34d399" stroke="none" stroke-width="1.7"/>
-<text x="226.5" y="306" font-size="18" fill="#042f24" font-weight="700" text-anchor="middle">Submit</text>
-<path d="M267 300h15m-6 -6l6 6 -6 6" stroke="#042f24" stroke-width="2"/>
+<text x="77" y="306" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="start">Back</text>
+<rect x="177" y="279" width="125" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
+<text x="226.5" y="306" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Submit</text>
+<path d="M267 300h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
-<rect x="332" y="135" width="258" height="186" rx="13" fill="#161d26" stroke="#37424e" stroke-width="1.7"/>
-<text x="354" y="172" font-size="21" fill="#f0f5fa" font-weight="700" text-anchor="start">Order summary</text>
-<text x="354" y="210" font-size="18" fill="#a4b1bf" font-weight="550" text-anchor="start">Plan</text>
-<text x="354" y="243" font-size="18" fill="#a4b1bf" font-weight="550" text-anchor="start">Seats</text>
+<rect x="332" y="135" width="258" height="186" rx="13" fill="#161d26" stroke="#37424e" stroke-width="1.5"/>
+<text x="354" y="172" font-size="21" fill="#f0f5fa" font-weight="600" text-anchor="start">Order summary</text>
+<text x="354" y="210" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Plan</text>
+<text x="354" y="243" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Seats</text>
 <path d="M354 262H568" stroke="#37424e" stroke-width="1.5"/>
-<text x="354" y="298" font-size="20" fill="#f0f5fa" font-weight="700" text-anchor="start">Total</text>
+<text x="354" y="298" font-size="20" fill="#f0f5fa" font-weight="600" text-anchor="start">Total</text>
 <g class="order0">
-<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">Starter</text>
-<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">1</text>
-<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="750" text-anchor="end">$10/mo</text>
+<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">Starter</text>
+<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">1</text>
+<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="650" text-anchor="end">$10/mo</text>
 </g>
 <g class="order1">
-<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">Pro</text>
-<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">1</text>
-<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="750" text-anchor="end">$25/mo</text>
+<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">Pro</text>
+<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">1</text>
+<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="650" text-anchor="end">$25/mo</text>
 </g>
 <g class="order2">
-<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">Pro</text>
-<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">2</text>
-<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="750" text-anchor="end">$50/mo</text>
+<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">Pro</text>
+<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">2</text>
+<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="650" text-anchor="end">$50/mo</text>
 </g>
 <g class="order3">
-<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">Pro</text>
-<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">3</text>
-<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="750" text-anchor="end">$75/mo</text>
+<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">Pro</text>
+<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">3</text>
+<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="650" text-anchor="end">$75/mo</text>
 </g>
 <g class="order4">
-<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">Starter</text>
-<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">3</text>
-<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="750" text-anchor="end">$30/mo</text>
+<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">Starter</text>
+<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">3</text>
+<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="650" text-anchor="end">$30/mo</text>
 </g>
 <g class="order5">
-<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">Starter</text>
-<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="650" text-anchor="end">2</text>
-<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="750" text-anchor="end">$20/mo</text>
+<text x="568" y="210" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">Starter</text>
+<text x="568" y="243" font-size="18" fill="#f0f5fa" font-weight="550" text-anchor="end">2</text>
+<text x="568" y="298" font-size="24" fill="#66efbf" font-weight="650" text-anchor="end">$20/mo</text>
 </g>
 </g>
 </svg>
