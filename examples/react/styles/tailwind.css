@@ -17,9 +17,7 @@
   --color-control: #cbd3da;
   --color-ink: #08121c;
   --color-muted: #637181;
-  /* The emerald-500 of Tailwind, a shade darker than the logo. */
   --color-accent: #00bc7d;
-  /* Darker than in the images, to have enough contrast in the controls. */
   --color-accent-strong: #007e5a;
   --color-accent-text: #007e5a;
   --color-on-accent: #fff;
