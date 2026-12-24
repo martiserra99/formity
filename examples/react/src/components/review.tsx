@@ -1,3 +1,4 @@
+import { StepHeading } from "./step-heading";
 import { Button } from "./button";
 
 interface ReviewProps {
@@ -22,9 +23,7 @@ export function Review({
   return (
     <div className="flex min-h-full w-full items-center justify-center px-4 py-8">
       <div className="w-full max-w-md">
-        <h2 className="mb-6 text-center text-4xl font-bold text-gray-950">
-          {heading}
-        </h2>
+        <StepHeading>{heading}</StepHeading>
         <div className="mb-6 flex flex-col gap-4">
           {content.map((item) => (
             <div

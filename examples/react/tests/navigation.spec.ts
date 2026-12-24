@@ -7,9 +7,9 @@ const examples = [
   {
     name: "Condition",
     path: "condition",
-    heading: "Are you a software developer?",
+    heading: "Choose your account type",
   },
-  { name: "Choose", path: "choose", heading: "Choose your account" },
+  { name: "Choose", path: "choose", heading: "What do you need help with?" },
   { name: "Loop", path: "loop", heading: "Which technologies do you use?" },
   { name: "Jump", path: "jump", heading: "Tell us about yourself" },
   { name: "Subflow", path: "subflow", heading: "What is your name?" },

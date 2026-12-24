@@ -1,13 +1,10 @@
 import type { ReactNode } from "react";
-import type { Flow, OnSubmit, SubmitOutput, s } from "@formity/react";
-
-import { useCallback } from "react";
-import { Formity } from "@formity/react";
-import { zodResolver } from "@hookform/resolvers/zod";
-import { z } from "zod";
+import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
-import { Form } from "@/components/form";
+import { Technologies, Rating } from "./components";
+
+type TechnologyRating = { technology: string; rating: string };
 
 type Schema = {
   render: ReactNode;
@@ -15,7 +12,7 @@ type Schema = {
     s.Form<{ technologies: string[] }>,
     s.Variables<{
       i: number;
-      ratings: { technology: string; rating: string }[];
+      ratings: TechnologyRating[];
     }>,
     s.Loop<
       [
@@ -23,11 +20,11 @@ type Schema = {
         s.Form<{ rating: string }>,
         s.Variables<{
           i: number;
-          ratings: { technology: string; rating: string }[];
+          ratings: TechnologyRating[];
         }>,
       ]
     >,
-    s.Submit<{ ratings: { technology: string; rating: string }[] }>,
+    s.Submit<{ ratings: TechnologyRating[] }>,
     s.View,
   ];
 };
@@ -35,38 +32,8 @@ type Schema = {
 const flow: Flow<Schema> = [
   {
     form: {
-      fields: () => ({
-        technologies: [[], []],
-      }),
-      render: (args) => (
-        <Form
-          key="technologies"
-          defaultValues={args.fields}
-          resolver={zodResolver(
-            z.object({
-              technologies: z.array(z.string()).nonempty("Pick at least one"),
-            }),
-          )}
-          heading="Which technologies do you use?"
-          content={[
-            {
-              type: "multi-select",
-              name: "technologies",
-              label: "Technologies",
-              options: [
-                { value: "React", label: "React" },
-                { value: "Vue", label: "Vue" },
-                { value: "Svelte", label: "Svelte" },
-                { value: "Angular", label: "Angular" },
-              ],
-            },
-          ]}
-          buttons={{ back: null, next: "Next" }}
-          back={args.back}
-          next={args.next}
-          pending={args.pending}
-        />
-      ),
+      fields: () => ({ technologies: [[], []] }),
+      render: (args) => <Technologies {...args} />,
     },
   },
   {
@@ -87,41 +54,7 @@ const flow: Flow<Schema> = [
             fields: (values) => ({
               rating: ["", [values.technology]],
             }),
-            render: (args) => (
-              <Form
-                key={args.values.technology}
-                defaultValues={args.fields}
-                resolver={zodResolver(
-                  z.object({
-                    rating: z.string().nonempty("Required"),
-                  }),
-                )}
-                heading={`How well do you know ${args.values.technology}?`}
-                content={[
-                  {
-                    type: "select",
-                    name: "rating",
-                    label: "Rating",
-                    placeholder: "Select an option",
-                    options: [
-                      { value: "beginner", label: "Beginner" },
-                      { value: "intermediate", label: "Intermediate" },
-                      { value: "advanced", label: "Advanced" },
-                    ],
-                  },
-                ]}
-                buttons={{
-                  back: "Back",
-                  next:
-                    args.values.i === args.values.technologies.length - 1
-                      ? "Submit"
-                      : "Next",
-                }}
-                back={args.back}
-                next={args.next}
-                pending={args.pending}
-              />
-            ),
+            render: (args) => <Rating {...args} />,
           },
         },
         {
@@ -140,27 +73,25 @@ const flow: Flow<Schema> = [
     submit: (values) => ({ ratings: values.ratings }),
   },
   {
-    view: (args) => (
+    view: ({ values, back, pending }) => (
       <Done
-        output={args.values.ratings}
-        back={args.back}
-        pending={args.pending}
+        output={{ ratings: values.ratings }}
+        back={back}
+        pending={pending}
       />
     ),
   },
 ];
 
 export default function Loop() {
-  const onSubmit = useCallback<OnSubmit<Schema>>(
-    async (output: SubmitOutput<Schema>) => {
-      // Show output in the console
-      console.log(output);
-
-      // Simulate a network request
-      await new Promise((resolve) => setTimeout(resolve, 1000));
-    },
-    [],
+  return (
+    <Formity<Schema>
+      flow={flow}
+      onSubmit={async (output) => {
+        console.log(output);
+        // Simulate a network request.
+        await new Promise((resolve) => setTimeout(resolve, 1000));
+      }}
+    />
   );
-
-  return <Formity<Schema> flow={flow} onSubmit={onSubmit} />;
 }

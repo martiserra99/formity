@@ -50,7 +50,7 @@ test("submits the answers changed from the sidebar", async ({ page }) => {
 
   await item(page, "Yourself").click();
   await expect(field(page, "Name")).toHaveValue("Ada");
-  await field(page, "Name").fill(output.name);
+  await field(page, "Name").fill(`  ${output.name}  `);
   await item(page, "Preferences").click();
   await expect(field(page, "Language")).toHaveText("Catalan");
   await select(page, "Theme", "Dark");

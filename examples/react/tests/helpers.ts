@@ -45,6 +45,7 @@ export async function submit(page: Page, output: unknown): Promise<void> {
 
 /** Checks the output shown in the last step. */
 export async function expectDone(page: Page, output: unknown): Promise<void> {
+  await expect(heading(page, "Submitted answers")).toBeFocused();
   const code = page.locator("pre");
   await expect(code).toBeVisible();
   const text = await code.innerText();
