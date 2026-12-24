@@ -34,7 +34,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../.github/images/any-form-experience-dark.svg">
-  <img width="100%" src="../../.github/images/any-form-experience.svg" alt="Four forms show one-question-at-a-time onboarding, sidebar navigation, an editable review step, and a ticket total that updates as the quantity changes.">
+  <img width="100%" src="../../.github/images/any-form-experience.svg" alt="Four forms show one-question-at-a-time onboarding, sidebar navigation, an editable review step, and a monthly subscription total that updates as users choose a plan and add seats.">
 </picture>
 
 <div align="center">
