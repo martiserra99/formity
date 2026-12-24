@@ -1,17 +1,17 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/martiserra99/formity/main/.github/images/formity-motion-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/martiserra99/formity/main/.github/images/formity-motion.svg" alt="Formity branches by account type. A personal account asks for a name, while a company account repeats a step for each team member.">
+  <source media="(prefers-color-scheme: dark)" srcset="../../.github/images/formity-motion-dark.svg">
+  <img width="100%" src="../../.github/images/formity-motion.svg" alt="Formity branches by account type. A personal account asks for a name, while a company account repeats a step for each team member.">
 </picture>
 
 <div align="center">
 
-[![MIT license](https://img.shields.io/badge/license-MIT-34d399)](https://github.com/martiserra99/formity/blob/main/LICENSE)
+[![MIT license](https://img.shields.io/badge/license-MIT-34d399)](../../LICENSE)
 [![npm version](https://img.shields.io/npm/v/@formity/react?color=34d399)](https://www.npmjs.com/package/@formity/react)
 [![npm downloads](https://img.shields.io/npm/dm/@formity/react?color=34d399)](https://www.npmjs.com/package/@formity/react)
 
 **Formity** is an open-source React library for building type-safe multi-step forms with advanced logic and the form library of your choice.
 
-[Website](https://formity.app/) · [Documentation](https://formity.app/docs/getting-started/introduction) · [Getting started](#getting-started) · [Examples](https://github.com/martiserra99/formity/tree/main/examples/react/src/examples) · [Contributing](https://github.com/martiserra99/formity/blob/main/CONTRIBUTING.md)
+[Website](https://formity.app/) · [Documentation](https://formity.app/docs/getting-started/introduction) · [Getting started](#getting-started) · [Examples](../../examples/react/src/examples) · [Contributing](../../CONTRIBUTING.md)
 
 </div>
 
@@ -20,39 +20,39 @@
 ## Advanced logic
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/martiserra99/formity/main/.github/images/advanced-logic-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/martiserra99/formity/main/.github/images/advanced-logic.svg" alt="Examples of branching, repeating steps, editing an answer, generating fields, calculating totals, and resuming a saved form.">
+  <source media="(prefers-color-scheme: dark)" srcset="../../.github/images/advanced-logic-dark.svg">
+  <img width="100%" src="../../.github/images/advanced-logic.svg" alt="Examples of branching, repeating steps, editing an answer, generating fields, calculating totals, and resuming a saved form.">
 </picture>
 
 <div align="center">
 
-[Conditions](https://github.com/martiserra99/formity/blob/main/examples/react/src/examples/condition/index.tsx) · [Loops](https://github.com/martiserra99/formity/blob/main/examples/react/src/examples/loop/index.tsx) · [Jumps](https://github.com/martiserra99/formity/blob/main/examples/react/src/examples/jump/index.tsx) · [Save and resume](https://github.com/martiserra99/formity/blob/main/examples/react/src/examples/state/index.tsx)
+[Conditions](../../examples/react/src/examples/condition/index.tsx) · [Loops](../../examples/react/src/examples/loop/index.tsx) · [Jumps](../../examples/react/src/examples/jump/index.tsx) · [Save and resume](../../examples/react/src/examples/state/index.tsx)
 
 </div>
 
 ## Type inference
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/martiserra99/formity/main/.github/images/type-inference-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/martiserra99/formity/main/.github/images/type-inference.svg" alt="TypeScript narrows the inferred submission type to a company or personal account based on output.kind.">
+  <source media="(prefers-color-scheme: dark)" srcset="../../.github/images/type-inference-dark.svg">
+  <img width="100%" src="../../.github/images/type-inference.svg" alt="TypeScript narrows the inferred submission type to a company or personal account based on output.kind.">
 </picture>
 
 <div align="center">
 
-[Discriminated unions](https://github.com/martiserra99/formity/blob/main/examples/react/src/examples/condition/index.tsx)
+[Discriminated unions](../../examples/react/src/examples/condition/index.tsx)
 
 </div>
 
 ## Form library integration
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/martiserra99/formity/main/.github/images/form-library-integration-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/martiserra99/formity/main/.github/images/form-library-integration.svg" alt="React Hook Form, Formik, and TanStack Form each validate an email address and pass the answers to Formity.">
+  <source media="(prefers-color-scheme: dark)" srcset="../../.github/images/form-library-integration-dark.svg">
+  <img width="100%" src="../../.github/images/form-library-integration.svg" alt="React Hook Form, Formik, and TanStack Form each validate an email address and pass the answers to Formity.">
 </picture>
 
 <div align="center">
 
-[React Hook Form + Zod](https://github.com/martiserra99/formity/blob/main/examples/react/src/examples/basic/components.tsx) · [Form component](https://github.com/martiserra99/formity/blob/main/examples/react/src/components/form/index.tsx)
+[React Hook Form + Zod](../../examples/react/src/examples/basic/components.tsx) · [Form component](../../examples/react/src/components/form/index.tsx)
 
 </div>
 
@@ -167,30 +167,12 @@ type Output =
 
 </details>
 
-[View the full example →](https://github.com/martiserra99/formity/tree/main/examples/react/src/examples/condition)
+[View the full example →](../../examples/react/src/examples/condition)
 
-## Packages
+Use `<Formity>` to display the current step. If you need the rendered step inside your own component, use [`useFormity`](./src/use-formity.ts) with the same options.
 
-- [`@formity/react`](https://github.com/martiserra99/formity/tree/main/packages/react) provides the `Formity` component and the `useFormity` hook.
-- [`@formity/system`](https://github.com/martiserra99/formity/tree/main/packages/system) defines the flow types and handles navigation and state across steps.
-
-[Changelog](https://github.com/martiserra99/formity/blob/main/CHANGELOG.md)
-
-## Development
-
-Run the [React examples](https://github.com/martiserra99/formity/tree/main/examples/react) locally with Node.js 26 and pnpm.
-
-```sh
-git clone https://github.com/martiserra99/formity.git
-cd formity
-pnpm install
-pnpm dev
-```
-
-## Contributing
-
-We welcome new examples, bug fixes, and integrations with other frameworks. See the [contributing guide](https://github.com/martiserra99/formity/blob/main/CONTRIBUTING.md) to get involved.
+[Changelog](./CHANGELOG.md)
 
 ## License
 
-Formity is available under the [MIT license](https://github.com/martiserra99/formity/blob/main/LICENSE).
+Formity is available under the [MIT license](./LICENSE).
