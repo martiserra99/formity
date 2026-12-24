@@ -58,3 +58,7 @@ await next<Schema>({
 - Save progress with `capture`. Pass the saved state to `start` as `initialState` to resume later.
 
 [All functions and types](./src/index.ts) · [React integration](../react/src/use-formity.ts) · [MIT license](./LICENSE)
+
+## Changelog
+
+See the [changelog](./CHANGELOG.md) for changes in each release.

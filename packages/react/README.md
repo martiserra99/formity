@@ -169,9 +169,20 @@ type Output =
 
 [View the full example →](../../examples/react/src/examples/condition)
 
-Use `<Formity>` to display the current step. If you need the rendered step inside your own component, use [`useFormity`](./src/use-formity.ts) with the same options.
+## Development
 
-[Changelog](./CHANGELOG.md)
+Run the [React examples](../../examples/react) locally with Node.js 26 and pnpm.
+
+```sh
+git clone https://github.com/martiserra99/formity.git
+cd formity
+pnpm install
+pnpm dev
+```
+
+## Changelog
+
+See the [changelog](./CHANGELOG.md) for changes in each release.
 
 ## License
 
