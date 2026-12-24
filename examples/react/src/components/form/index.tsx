@@ -7,6 +7,7 @@ import { useForm, FormProvider } from "react-hook-form";
 import { ItemView, type Item } from "./item";
 import { StepHeading } from "../step-heading";
 import { Button } from "../button";
+import { ArrowLeft, ArrowRight } from "../icons";
 
 export interface StepProps<T extends Record<string, unknown>> {
   fields: T;
@@ -79,13 +80,13 @@ export function Form<T extends Record<string, unknown>>({
   return (
     <form
       onSubmit={form.handleSubmit(submit)}
-      className="flex min-h-full w-full items-center justify-center px-4 py-8"
+      className="mx-auto w-full max-w-118"
       autoComplete="off"
     >
       <FormProvider {...form}>
-        <div className="w-full max-w-md">
+        <div>
           <StepHeading>{heading}</StepHeading>
-          <div className="mb-6 flex flex-col gap-4">
+          <div className="my-5 flex flex-col gap-4">
             {content.map((field, index) => (
               <ItemView key={index} {...field} />
             ))}
@@ -93,12 +94,12 @@ export function Form<T extends Record<string, unknown>>({
           {error && (
             <p
               role="alert"
-              className="mb-6 rounded-lg border border-red-300 px-4 py-2.5 text-sm font-medium text-red-500"
+              className="mb-5 rounded-[10px] border-2 border-danger px-3.5 py-2 text-[17px] font-medium text-danger"
             >
               {error.message}
             </p>
           )}
-          <div className="flex gap-4">
+          <div className="flex flex-wrap justify-between gap-3">
             {buttons.back && (
               <Button
                 type="button"
@@ -106,21 +107,28 @@ export function Form<T extends Record<string, unknown>>({
                 disabled={pending}
                 onClick={() => back(form.getValues())}
               >
+                <ArrowLeft />
                 {buttons.back}
               </Button>
             )}
-            <Button type="submit" variant="primary" disabled={pending}>
+            <Button
+              type="submit"
+              variant="primary"
+              className="ml-auto"
+              disabled={pending}
+            >
               {pending ? "Submitting..." : buttons.next}
+              {!pending && <ArrowRight />}
             </Button>
           </div>
           {extraButtons.length > 0 && (
-            <div className="mt-4 flex gap-4">
+            <div className="mt-6 flex flex-wrap gap-2.5 border-t border-line pt-6">
               {extraButtons.map((button) => (
                 <Button
                   key={button.label}
                   type="button"
-                  variant="secondary"
-                  className="px-2"
+                  variant="tint"
+                  className="flex-1"
                   disabled={pending || button.disabled}
                   onClick={() => button.onClick(form.getValues())}
                 >

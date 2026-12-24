@@ -1,12 +1,61 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@400&display=swap");
 
 @import "tailwindcss";
 @import "./prism.css";
 @import "./style.css";
-@import "tw-animate-css";
 
+/* The colors, fonts and sizes are the ones of the images in .github/images. */
 @theme {
   --font-sans: "DM Sans", sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
+  --font-mono: "Fira Code", Menlo, monospace;
+
+  --color-canvas: #fff;
+  --color-dot: #e3e7ea;
+  --color-surface: #fff;
+  --color-line: #d8dfe4;
+  --color-control: #cbd3da;
+  --color-ink: #08121c;
+  --color-muted: #637181;
+  --color-accent: #34d399;
+  /* Darker than in the images, to have enough contrast in the controls. */
+  --color-accent-strong: #007e5a;
+  --color-accent-text: #007e5a;
+  --color-on-accent: #042f24;
+  --color-tint: #e1fcf2;
+  --color-tint-strong: #b2f3da;
+  --color-danger: #c03647;
+  --color-warning: #ac4021;
+
+  --color-code: #253342;
+  --color-code-keyword: #7142ae;
+  --color-code-property: #145a94;
+  --color-code-string: #ac4021;
+  --color-code-type: #006b50;
+
+  --shadow-card: 0 5px 0 rgb(3 7 18 / 0.055);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-canvas: #0d1117;
+    --color-dot: #333b45;
+    --color-surface: #161d26;
+    --color-line: #37424e;
+    --color-control: #53606e;
+    --color-ink: #f0f5fa;
+    --color-muted: #a4b1bf;
+    --color-accent-strong: #34d399;
+    --color-accent-text: #66efbf;
+    --color-tint: #123b34;
+    --color-tint-strong: #1b5446;
+    --color-danger: #ff969d;
+    --color-warning: #f1b18f;
+
+    --color-code: #d6dee7;
+    --color-code-keyword: #caa7fa;
+    --color-code-property: #a6d9fc;
+    --color-code-string: #f1b18f;
+    --color-code-type: #66efbf;
+  }
 }

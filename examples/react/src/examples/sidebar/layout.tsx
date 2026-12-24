@@ -1,8 +1,7 @@
 import type { ReactNode } from "react";
 import type { StepId, Steps } from "./steps";
 
-import { Check } from "lucide-react";
-
+import { StepButton } from "@/components/step-button";
 import { completed, steps } from "./steps";
 
 interface LayoutProps {
@@ -23,26 +22,23 @@ export function Layout({
 }: LayoutProps) {
   const count = completed(values);
   return (
-    <div className="flex min-h-full flex-col md:flex-row">
+    <div className="flex flex-col gap-6 sm:flex-row sm:gap-7.5">
       <nav
         aria-label="Steps"
-        className="flex shrink-0 flex-col gap-1 border-b border-gray-200 p-4 md:w-64 md:border-r md:border-b-0"
+        className="flex shrink-0 flex-col gap-2 border-b border-line pb-6 sm:w-52 sm:border-r sm:border-b-0 sm:pr-6 sm:pb-0"
       >
         {steps.map((step, index) => (
-          <button
+          <StepButton
             key={step.id}
-            type="button"
-            aria-current={step.id === current ? "step" : undefined}
+            title={step.title}
+            current={step.id === current}
+            completed={index < count}
             disabled={pending || step.id === current || index > count}
             onClick={() => jump(step.id)}
-            className="flex h-10 cursor-pointer items-center justify-between rounded-lg px-4 text-sm font-medium text-gray-500 transition-all outline-none hover:bg-gray-100 focus-visible:ring-2 focus-visible:ring-gray-400/15 disabled:pointer-events-none disabled:text-gray-300 aria-[current=step]:bg-gray-100 aria-[current=step]:text-gray-950"
-          >
-            {step.title}
-            {index < count && <Check size={14} aria-label="Completed" />}
-          </button>
+          />
         ))}
       </nav>
-      <div className="flex flex-1">{children}</div>
+      <div className="flex min-w-0 flex-1">{children}</div>
     </div>
   );
 }

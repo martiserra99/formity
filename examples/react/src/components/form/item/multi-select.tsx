@@ -4,15 +4,16 @@ import * as Label from "@radix-ui/react-label";
 import * as ToggleGroup from "@radix-ui/react-toggle-group";
 import { cva } from "class-variance-authority";
 
+import { Check } from "../../icons";
 import { errorVariants } from "./classes";
 
 const itemVariants = cva(
-  "flex h-10 w-full cursor-pointer items-center justify-center rounded-lg border text-sm font-medium transition-all outline-none focus-visible:ring-2 focus-visible:ring-gray-400/15 data-[state=on]:border-gray-950 data-[state=on]:bg-gray-950 data-[state=on]:text-white",
+  "group flex h-16.75 w-full cursor-pointer items-center gap-3 rounded-[11px] border-2 bg-surface px-4 text-xl font-semibold text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-text data-[state=on]:border-accent-strong data-[state=on]:bg-tint",
   {
     variants: {
       error: {
-        false: "border-gray-200 bg-white text-gray-950 hover:border-gray-300",
-        true: "border-red-300 bg-white text-gray-950 hover:border-red-400",
+        false: "border-line hover:border-control",
+        true: "border-danger",
       },
     },
   },
@@ -44,15 +45,10 @@ export function MultiSelectView({
         <div className="flex flex-col gap-2">
           <Label.Root
             id={id}
-            className="block text-xs font-bold tracking-wider text-gray-500 uppercase"
+            className="block text-[17px]/6 font-semibold text-muted"
           >
             {label}
-            {optional && (
-              <span className="text-xs font-normal tracking-normal text-gray-400 normal-case">
-                {" "}
-                — optional
-              </span>
-            )}
+            {optional && <span className="font-normal"> — optional</span>}
           </Label.Root>
           <ToggleGroup.Root
             type="multiple"
@@ -61,7 +57,7 @@ export function MultiSelectView({
             aria-describedby={error ? errorId : undefined}
             value={field.value}
             onValueChange={field.onChange}
-            className="grid w-full grid-cols-2 gap-2"
+            className="grid w-full gap-4 sm:grid-cols-2"
           >
             {options.map((option) => (
               <ToggleGroup.Item
@@ -69,6 +65,9 @@ export function MultiSelectView({
                 value={option.value}
                 className={itemVariants({ error: Boolean(error) })}
               >
+                <span className="flex size-5.5 shrink-0 items-center justify-center rounded-full border-2 border-control bg-surface text-transparent group-data-[state=on]:border-accent group-data-[state=on]:bg-accent group-data-[state=on]:text-on-accent">
+                  <Check />
+                </span>
                 {option.label}
               </ToggleGroup.Item>
             ))}

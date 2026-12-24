@@ -4,6 +4,7 @@ import { cn } from "@/lib/cn";
 
 import { StepHeading } from "./step-heading";
 import { Button } from "./button";
+import { ArrowLeft, Check } from "./icons";
 
 interface DoneProps<T> {
   output: T;
@@ -13,10 +14,13 @@ interface DoneProps<T> {
 
 export function Done<T>({ output, back, pending }: DoneProps<T>) {
   return (
-    <div className="flex min-h-full w-full items-center justify-center px-4 py-8 font-sans">
-      <div className="flex w-full max-w-md flex-col gap-4">
-        <StepHeading hidden>Submitted answers</StepHeading>
-        <div className="scrollbar-hide max-h-[calc(100vh-12rem)] w-full overflow-auto overscroll-none rounded-xl border border-neutral-800 bg-neutral-950 px-4 py-3">
+    <div className="mx-auto w-full max-w-118">
+      <div className="flex w-full flex-col items-center gap-5">
+        <span className="flex size-15.5 items-center justify-center rounded-full bg-accent text-[#050c14]">
+          <Check className="h-auto w-9" />
+        </span>
+        <StepHeading>Submitted answers</StepHeading>
+        <div className="scrollbar-hide w-full overflow-auto rounded-[14px] border-2 border-line bg-surface px-5 py-4">
           <Highlight
             code={JSON.stringify(output, null, 2)}
             language="json"
@@ -26,7 +30,7 @@ export function Done<T>({ output, back, pending }: DoneProps<T>) {
               <pre
                 className={cn(
                   className,
-                  "flex overflow-x-auto font-mono text-base leading-[170%]",
+                  "flex overflow-x-auto font-mono text-lg/6.75 tracking-normal",
                 )}
                 style={style}
               >
@@ -43,7 +47,13 @@ export function Done<T>({ output, back, pending }: DoneProps<T>) {
             )}
           </Highlight>
         </div>
-        <Button variant="secondary" disabled={pending} onClick={back}>
+        <Button
+          variant="secondary"
+          className="self-start"
+          disabled={pending}
+          onClick={back}
+        >
+          <ArrowLeft />
           Back
         </Button>
       </div>

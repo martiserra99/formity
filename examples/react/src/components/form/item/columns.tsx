@@ -7,7 +7,7 @@ export interface Columns {
 
 export function ColumnsView({ columns }: Columns) {
   return (
-    <div className="grid grid-cols-2 gap-3.5">
+    <div className="grid gap-4 sm:grid-cols-2">
       {columns.map((item, i) => (
         <ItemView key={i} {...item} />
       ))}

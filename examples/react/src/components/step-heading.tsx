@@ -1,12 +1,6 @@
 import { useEffect, useRef } from "react";
 
-export function StepHeading({
-  children,
-  hidden = false,
-}: {
-  children: string;
-  hidden?: boolean;
-}) {
+export function StepHeading({ children }: { children: string }) {
   const ref = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
@@ -17,9 +11,7 @@ export function StepHeading({
     <h2
       ref={ref}
       tabIndex={-1}
-      className={
-        hidden ? "sr-only" : "mb-6 text-center text-4xl font-bold text-gray-950"
-      }
+      className={"text-[23px]/7 font-bold text-balance text-ink outline-none"}
     >
       {children}
     </h2>

@@ -1,5 +1,6 @@
 import { StepHeading } from "./step-heading";
 import { Button } from "./button";
+import { ArrowRight, Pencil } from "./icons";
 
 interface ReviewProps {
   heading: string;
@@ -21,26 +22,22 @@ export function Review({
   pending,
 }: ReviewProps) {
   return (
-    <div className="flex min-h-full w-full items-center justify-center px-4 py-8">
-      <div className="w-full max-w-md">
+    <div className="mx-auto w-full max-w-127.5">
+      <div>
         <StepHeading>{heading}</StepHeading>
-        <div className="mb-6 flex flex-col gap-4">
+        <div className="mt-2 mb-5 flex flex-col">
           {content.map((item) => (
-            <div
-              key={item.title}
-              className="rounded-lg border border-gray-200 p-4"
-            >
-              <div className="mb-3 flex items-center justify-between">
-                <h3 className="text-sm font-bold text-gray-950">
-                  {item.title}
-                </h3>
+            <div key={item.title} className="border-b border-line py-4">
+              <div className="mb-2 flex items-center justify-between">
+                <h3 className="text-[19px] font-bold text-ink">{item.title}</h3>
                 <button
                   type="button"
                   aria-label={`Edit ${item.title}`}
                   disabled={pending}
                   onClick={item.onEdit}
-                  className="cursor-pointer text-sm font-semibold text-gray-500 hover:text-gray-950 disabled:pointer-events-none disabled:opacity-40"
+                  className="-mr-3 flex h-9 cursor-pointer items-center gap-2.5 rounded-lg px-3 text-lg font-[650] text-accent-text hover:bg-tint focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-text disabled:pointer-events-none disabled:opacity-40"
                 >
+                  <Pencil />
                   Edit
                 </button>
               </div>
@@ -48,18 +45,26 @@ export function Review({
                 {item.rows.map((row) => (
                   <div
                     key={row.label}
-                    className="flex justify-between gap-4 text-sm"
+                    className="grid grid-cols-[110px_1fr] gap-4 text-[19px]/7 sm:grid-cols-[130px_1fr]"
                   >
-                    <dt className="text-gray-500">{row.label}</dt>
-                    <dd className="font-medium text-gray-950">{row.value}</dd>
+                    <dt className="font-medium text-muted">{row.label}</dt>
+                    <dd className="min-w-0 font-[650] wrap-break-word text-ink">
+                      {row.value}
+                    </dd>
                   </div>
                 ))}
               </dl>
             </div>
           ))}
         </div>
-        <Button type="button" disabled={pending} onClick={next}>
+        <Button
+          type="button"
+          className="ml-auto"
+          disabled={pending}
+          onClick={next}
+        >
           {pending ? "Submitting..." : button}
+          {!pending && <ArrowRight />}
         </Button>
       </div>
     </div>

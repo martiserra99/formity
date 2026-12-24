@@ -1,5 +1,17 @@
+:root {
+  color-scheme: light dark;
+  accent-color: var(--color-accent-strong);
+}
+
+::selection {
+  background-color: var(--color-tint-strong);
+}
+
 body {
   font-family: var(--font-sans);
+  letter-spacing: -0.025em;
+  color: var(--color-ink);
+  background-color: var(--color-canvas);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overscroll-behavior: none;
@@ -30,4 +42,14 @@ input[type="number"] {
 .scrollbar-hide {
   -ms-overflow-style: none; /* IE and Edge */
   scrollbar-width: none; /* Firefox */
+}
+
+/* The pattern of dots behind the cards. */
+.dots {
+  background-image: radial-gradient(
+    circle at 10px 5px,
+    var(--color-dot) 1px,
+    transparent 1.5px
+  );
+  background-size: 20px 20px;
 }

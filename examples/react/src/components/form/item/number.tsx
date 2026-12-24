@@ -25,15 +25,10 @@ export function NumberView({ name, label, placeholder, optional }: Number) {
         <div className="flex flex-col gap-2">
           <Label.Root
             htmlFor={id}
-            className="block text-xs font-bold tracking-wider text-gray-500 uppercase"
+            className="block text-[17px]/6 font-semibold text-muted"
           >
             {label}
-            {optional && (
-              <span className="text-xs font-normal tracking-normal text-gray-400 normal-case">
-                {" "}
-                — optional
-              </span>
-            )}
+            {optional && <span className="font-normal"> — optional</span>}
           </Label.Root>
           <input
             id={id}

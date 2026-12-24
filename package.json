@@ -12,8 +12,8 @@
     "test:e2e": "pnpm --filter react-examples test:e2e",
     "test:e2e:ui": "pnpm --filter react-examples test:e2e:ui",
     "typecheck": "turbo run typecheck",
-    "lint": "biome ci .",
-    "lint:fix": "biome check --write .",
+    "lint": "biome ci . && pnpm --filter react-examples lint:classes",
+    "lint:fix": "pnpm --filter react-examples lint:classes --fix && biome check --write .",
     "check:package": "turbo run check:package",
     "changeset": "changeset"
   },

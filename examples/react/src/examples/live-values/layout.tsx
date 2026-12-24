@@ -1,8 +1,7 @@
 import type { ReactNode } from "react";
 import type { Billing } from "./prices";
 
-import * as ToggleGroup from "@radix-ui/react-toggle-group";
-
+import { RadioCards } from "@/components/radio-cards";
 import { format, plans, total } from "./prices";
 
 export type Values = {
@@ -46,38 +45,30 @@ export function Layout({
     },
   ];
   return (
-    <div className="flex min-h-full flex-col md:flex-row">
-      <div className="flex flex-1">{children}</div>
-      <aside className="shrink-0 border-t border-gray-200 p-6 md:w-80 md:border-t-0 md:border-l">
-        <h3 className="mb-4 text-sm font-bold text-gray-950">Summary</h3>
-        <ToggleGroup.Root
-          type="single"
-          aria-label="Billing"
-          disabled={pending}
+    <div className="flex flex-col gap-7.5 sm:flex-row sm:items-start">
+      <div className="flex min-w-0 flex-1">{children}</div>
+      <aside className="shrink-0 rounded-[14px] border-2 border-line px-5 py-4 sm:w-64.5">
+        <h3 className="mb-3 text-[21px]/7 font-bold text-ink">Summary</h3>
+        <RadioCards
+          label="Billing"
+          options={[
+            { value: "monthly", label: "Monthly" },
+            { value: "yearly", label: "Yearly" },
+          ]}
           value={billing}
-          onValueChange={(value) => {
-            // It is empty when the selected option is clicked.
-            if (value !== "") {
-              onBillingChange(value as Billing);
-            }
-          }}
-          className="mb-6 grid grid-cols-2 gap-2"
-        >
-          {["monthly", "yearly"].map((value) => (
-            <ToggleGroup.Item
-              key={value}
-              value={value}
-              className="h-10 cursor-pointer rounded-lg border border-gray-200 text-sm font-medium text-gray-950 capitalize transition-all outline-none hover:border-gray-300 focus-visible:ring-2 focus-visible:ring-gray-400/15 disabled:pointer-events-none disabled:opacity-40 data-[state=on]:border-gray-950 data-[state=on]:bg-gray-950 data-[state=on]:text-white"
-            >
-              {value}
-            </ToggleGroup.Item>
-          ))}
-        </ToggleGroup.Root>
-        <dl className="flex flex-col gap-2">
+          onChange={onBillingChange}
+          disabled={pending}
+        />
+        <dl className="mt-4 flex flex-col gap-2">
           {rows.map((row) => (
-            <div key={row.label} className="flex justify-between gap-4 text-sm">
-              <dt className="text-gray-500">{row.label}</dt>
-              <dd className="min-w-0 font-medium break-words text-gray-950">
+            <div
+              key={row.label}
+              className="group flex items-baseline justify-between gap-4 text-lg/6 last:mt-1 last:border-t last:border-line last:pt-3"
+            >
+              <dt className="font-medium text-muted group-last:font-bold group-last:text-ink">
+                {row.label}
+              </dt>
+              <dd className="min-w-0 text-right font-[650] wrap-break-word text-ink tabular-nums group-last:text-[23px]/7 group-last:font-bold group-last:text-accent-text">
                 {row.value === "" ? "—" : row.value}
               </dd>
             </div>

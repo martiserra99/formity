@@ -27,15 +27,10 @@ export function TextareaView({ name, label, placeholder, optional }: Textarea) {
         <div className="flex flex-col gap-2">
           <Label.Root
             htmlFor={id}
-            className="block text-xs font-bold tracking-wider text-gray-500 uppercase"
+            className="block text-[17px]/6 font-semibold text-muted"
           >
             {label}
-            {optional && (
-              <span className="text-xs font-normal tracking-normal text-gray-400 normal-case">
-                {" "}
-                — optional
-              </span>
-            )}
+            {optional && <span className="font-normal"> — optional</span>}
           </Label.Root>
           <textarea
             id={id}
@@ -44,7 +39,7 @@ export function TextareaView({ name, label, placeholder, optional }: Textarea) {
             placeholder={placeholder}
             className={cn(
               inputVariants({ error: Boolean(error) }),
-              "min-h-20 resize-y",
+              "block min-h-28 resize-y",
             )}
             {...field}
           />
