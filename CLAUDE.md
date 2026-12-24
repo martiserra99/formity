@@ -70,7 +70,7 @@ The examples app is tested with Playwright, in `examples/react/tests`, with one 
 They are in `.github/workflows`.
 
 - **`ci.yml`**: on pushes to `main` and pull requests. Typecheck, lint, tests, build, the check of the packages, the Playwright tests, and the tests of `react` with React 18.
-- **`release.yml`**: on pushes to `main`. If there are changesets, it opens or updates the "Version Packages" pull request. Merging it runs `ci.yml` again and publishes to npm.
+- **`release.yml`** runs manually from GitHub Actions on `main`. Choose `version` to open or update the "Version Packages" pull request. After merging it, run the workflow again with `publish` to run `ci.yml` and publish to npm if CI passes. The workflow stops if Changesets reports a different action.
 
 To release a change, run `pnpm changeset` and commit the file it creates. Never change the versions by hand. Both packages always have the same version.
 
