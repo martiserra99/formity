@@ -30,16 +30,16 @@
 
 </div>
 
-## Type inference
+## Any form experience
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/images/type-inference-dark.svg">
-  <img width="100%" src="./.github/images/type-inference.svg" alt="TypeScript narrows the inferred submission type to a company or personal account based on output.kind.">
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/images/any-form-experience-dark.svg">
+  <img width="100%" src="./.github/images/any-form-experience.svg" alt="Four forms show one-question-at-a-time onboarding, sidebar navigation, an editable review step, and a ticket total that updates as the quantity changes.">
 </picture>
 
 <div align="center">
 
-[Discriminated unions](./examples/react/src/examples/condition/index.tsx)
+[Sidebar navigation](./examples/react/src/examples/sidebar/index.tsx) · [Review step](./examples/react/src/examples/jump/index.tsx) · [Live values](./examples/react/src/examples/live-values/index.tsx)
 
 </div>
 
@@ -53,6 +53,19 @@
 <div align="center">
 
 [React Hook Form + Zod](./examples/react/src/examples/basic/components.tsx) · [Form component](./examples/react/src/components/form/index.tsx)
+
+</div>
+
+## Type inference
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/images/type-inference-dark.svg">
+  <img width="100%" src="./.github/images/type-inference.svg" alt="TypeScript narrows the inferred submission type to a company or personal account based on output.kind.">
+</picture>
+
+<div align="center">
+
+[Discriminated unions](./examples/react/src/examples/condition/index.tsx)
 
 </div>
 
