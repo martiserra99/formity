@@ -205,7 +205,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Choose the next step based on an answer.</text>
 <path d="M25 105H381" stroke="#37424e" stroke-width="1.3" />
 <g transform="translate(0 8)">
-<path d="M174 220C216 220 205 172 246 172" stroke="#53606e" stroke-width="2.5" stroke-dasharray="7 9"/>
+<path d="M174 220C216 220 205 172 246 172" stroke="#53606e" stroke-width="2" stroke-dasharray="7 9"/>
 <rect x="246" y="143" width="135" height="58" rx="16" fill="#161d26"/>
 <g opacity=".55">
 <rect x="246" y="143" width="135" height="58" rx="16" fill="#161d26" stroke="#37424e" stroke-width="1.6"/>
@@ -213,20 +213,20 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <g transform="translate(263.7 162.7) scale(0.775)" stroke="#a4b1bf" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
 <text x="298" y="178" font-size="17" fill="#f0f5fa" font-weight="650" text-anchor="start">Address</text>
 </g>
-<circle cx="246" cy="172" r="6" fill="#161d26" stroke="#53606e" stroke-width="3"/>
+<circle cx="246" cy="172" r="4.25" fill="#161d26" stroke="#53606e" stroke-width="2"/>
 <g class="a0">
-<path d="M174 220C216 220 205 172 246 172" stroke="#34d399" stroke-width="2.6" stroke-dasharray="7 9"/>
+<path d="M174 220C216 220 205 172 246 172" stroke="#34d399" stroke-width="2" stroke-dasharray="7 9"/>
 <g class="a4">
-<path d="M174 220C216 220 205 172 246 172" stroke="#34d399" stroke-width="9" pathLength="1" stroke-dasharray=".0001 2" class="a5"/>
+<path d="M174 220C216 220 205 172 246 172" stroke="#34d399" stroke-width="7.5" pathLength="1" stroke-dasharray=".0001 2" class="a5"/>
 </g>
 <rect x="243.5" y="140.5" width="140" height="63" rx="18.5" fill="#123b34" stroke="#123b34" stroke-width="5"/>
 <rect x="246" y="143" width="135" height="58" rx="16" fill="#161d26" stroke="#34d399" stroke-width="2"/>
 <rect x="258" y="157" width="30" height="30" rx="8" fill="#34d399"/>
 <g transform="translate(263.7 162.7) scale(0.775)" stroke="#042f24" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
 <text x="298" y="178" font-size="17" fill="#f0f5fa" font-weight="650" text-anchor="start">Address</text>
-<circle cx="246" cy="172" r="6" fill="#161d26" stroke="#34d399" stroke-width="3"/>
+<circle cx="246" cy="172" r="4.25" fill="#161d26" stroke="#34d399" stroke-width="2"/>
 </g>
-<path d="M174 220C216 220 205 268 246 268" stroke="#53606e" stroke-width="2.5" stroke-dasharray="7 9"/>
+<path d="M174 220C216 220 205 268 246 268" stroke="#53606e" stroke-width="2" stroke-dasharray="7 9"/>
 <rect x="246" y="239" width="135" height="58" rx="16" fill="#161d26"/>
 <g opacity=".55">
 <rect x="246" y="239" width="135" height="58" rx="16" fill="#161d26" stroke="#37424e" stroke-width="1.6"/>
@@ -234,18 +234,18 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <g transform="translate(263.7 258.7) scale(0.775)" stroke="#a4b1bf" stroke-width="2"><path d="M3 10v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V10M2 8l3-6h14l3 6a3.3 3.3 0 0 1-6.67 0 3.3 3.3 0 0 1-6.66 0A3.3 3.3 0 0 1 2 8ZM9 22v-6h6v6"/></g>
 <text x="298" y="274" font-size="17" fill="#f0f5fa" font-weight="650" text-anchor="start">Store</text>
 </g>
-<circle cx="246" cy="268" r="6" fill="#161d26" stroke="#53606e" stroke-width="3"/>
+<circle cx="246" cy="268" r="4.25" fill="#161d26" stroke="#53606e" stroke-width="2"/>
 <g class="a1">
-<path d="M174 220C216 220 205 268 246 268" stroke="#34d399" stroke-width="2.6" stroke-dasharray="7 9"/>
+<path d="M174 220C216 220 205 268 246 268" stroke="#34d399" stroke-width="2" stroke-dasharray="7 9"/>
 <g class="a8">
-<path d="M174 220C216 220 205 268 246 268" stroke="#34d399" stroke-width="9" pathLength="1" stroke-dasharray=".0001 2" class="a9"/>
+<path d="M174 220C216 220 205 268 246 268" stroke="#34d399" stroke-width="7.5" pathLength="1" stroke-dasharray=".0001 2" class="a9"/>
 </g>
 <rect x="243.5" y="236.5" width="140" height="63" rx="18.5" fill="#123b34" stroke="#123b34" stroke-width="5"/>
 <rect x="246" y="239" width="135" height="58" rx="16" fill="#161d26" stroke="#34d399" stroke-width="2"/>
 <rect x="258" y="253" width="30" height="30" rx="8" fill="#34d399"/>
 <g transform="translate(263.7 258.7) scale(0.775)" stroke="#042f24" stroke-width="2"><path d="M3 10v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V10M2 8l3-6h14l3 6a3.3 3.3 0 0 1-6.67 0 3.3 3.3 0 0 1-6.66 0A3.3 3.3 0 0 1 2 8ZM9 22v-6h6v6"/></g>
 <text x="298" y="274" font-size="17" fill="#f0f5fa" font-weight="650" text-anchor="start">Store</text>
-<circle cx="246" cy="268" r="6" fill="#161d26" stroke="#34d399" stroke-width="3"/>
+<circle cx="246" cy="268" r="4.25" fill="#161d26" stroke="#34d399" stroke-width="2"/>
 </g>
 <rect x="25" y="150" width="149" height="141" rx="16" fill="#161d26" stroke="#37424e" stroke-width="1.6"/>
 <rect x="37" y="162" width="28" height="28" rx="8" fill="#123b34"/>
@@ -269,7 +269,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <path d="M50 260.3l2.8 2.8 5.2-5.8" stroke="#042f24" stroke-width="2"/>
 <text x="71" y="266" font-size="17" fill="#66efbf" font-weight="650" text-anchor="start">Pick up</text>
 </g>
-<circle cx="174" cy="220" r="6" fill="#161d26" stroke="#34d399" stroke-width="3"/>
+<circle cx="174" cy="220" r="4.25" fill="#161d26" stroke="#34d399" stroke-width="2"/>
 </g>
 </g>
 <g transform="translate(464 32)">
@@ -280,26 +280,26 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Repeat a step for each team member.</text>
 <path d="M25 105H381" stroke="#37424e" stroke-width="1.3" />
 <g transform="translate(0 8)">
-<path d="M284 252V265Q284 299 250 299H156Q122 299 122 265V257" stroke="#53606e" stroke-width="2.5" stroke-dasharray="7 9"/>
-<path d="M115 265l7-9 7 9" stroke="#53606e" stroke-width="2.5" class="a10"/>
+<path d="M284 252V265Q284 299 250 299H156Q122 299 122 265V257" stroke="#53606e" stroke-width="2" stroke-dasharray="7 9"/>
+<path d="M115 265l7-9 7 9" stroke="#53606e" stroke-width="2" class="a10"/>
 <g class="a11">
 <mask id="reveal-a12" maskUnits="userSpaceOnUse" x="0" y="0" width="406" height="354"><path d="M284 252V265Q284 299 250 299H156Q122 299 122 265V257" stroke="white" stroke-width="8" pathLength="1" stroke-dasharray="1 1" class="a12"/></mask>
-<path d="M284 252V265Q284 299 250 299H156Q122 299 122 265V257" stroke="#34d399" stroke-width="2.6" stroke-dasharray="7 9" mask="url(#reveal-a12)"/>
+<path d="M284 252V265Q284 299 250 299H156Q122 299 122 265V257" stroke="#34d399" stroke-width="2" stroke-dasharray="7 9" mask="url(#reveal-a12)"/>
 </g>
 <g class="a13">
 <g class="a14">
-<circle cx="0" cy="0" r="9" fill="#123b34" stroke="none" stroke-width="2"/>
-<circle cx="0" cy="0" r="5" fill="#34d399" stroke="none" stroke-width="2"/>
+<circle cx="0" cy="0" r="7.5" fill="#123b34" stroke="none" stroke-width="2"/>
+<circle cx="0" cy="0" r="4" fill="#34d399" stroke="none" stroke-width="2"/>
 </g>
 </g>
 <g class="a15">
 <mask id="reveal-a16" maskUnits="userSpaceOnUse" x="0" y="0" width="406" height="354"><path d="M284 252V265Q284 299 250 299H156Q122 299 122 265V257" stroke="white" stroke-width="8" pathLength="1" stroke-dasharray="1 1" class="a16"/></mask>
-<path d="M284 252V265Q284 299 250 299H156Q122 299 122 265V257" stroke="#34d399" stroke-width="2.6" stroke-dasharray="7 9" mask="url(#reveal-a16)"/>
+<path d="M284 252V265Q284 299 250 299H156Q122 299 122 265V257" stroke="#34d399" stroke-width="2" stroke-dasharray="7 9" mask="url(#reveal-a16)"/>
 </g>
 <g class="a17">
 <g class="a18">
-<circle cx="0" cy="0" r="9" fill="#123b34" stroke="none" stroke-width="2"/>
-<circle cx="0" cy="0" r="5" fill="#34d399" stroke="none" stroke-width="2"/>
+<circle cx="0" cy="0" r="7.5" fill="#123b34" stroke="none" stroke-width="2"/>
+<circle cx="0" cy="0" r="4" fill="#34d399" stroke="none" stroke-width="2"/>
 </g>
 </g>
 <rect x="59" y="135" width="288" height="117" rx="16" fill="#161d26" stroke="#37424e" stroke-width="1.6"/>
@@ -424,8 +424,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="25" y="82" font-size="18" fill="#a4b1bf" font-weight="500" text-anchor="start">Edit an answer and return to review.</text>
 <path d="M25 105H381" stroke="#37424e" stroke-width="1.3" />
 <g transform="translate(0 8)">
-<path d="M87 193H181M225 193H319" stroke="#53606e" stroke-width="2.5" stroke-dasharray="7 9"/>
-<path d="M341 171C341 113 65 113 65 171" stroke="#53606e" stroke-width="2.5" stroke-dasharray="7 9"/>
+<path d="M87 193H181M225 193H319" stroke="#53606e" stroke-width="2" stroke-dasharray="7 9"/>
+<path d="M341 171C341 113 65 113 65 171" stroke="#53606e" stroke-width="2" stroke-dasharray="7 9"/>
 <rect x="43" y="171" width="44" height="44" rx="13" fill="#161d26" stroke="#37424e" stroke-width="1.6"/>
 <g transform="translate(54.5 182.5) scale(0.875)" stroke="#a4b1bf" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g>
 <text x="65" y="238" font-size="16" fill="#a4b1bf" font-weight="600" text-anchor="middle">Name</text>
@@ -447,29 +447,29 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <g transform="translate(330.5 182.5) scale(0.875)" stroke="#042f24" stroke-width="2"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></g>
 <text x="341" y="238" font-size="16" fill="#f0f5fa" font-weight="650" text-anchor="middle">Review</text>
 </g>
-<circle cx="87" cy="193" r="6" fill="#161d26" stroke="#53606e" stroke-width="3"/>
-<circle cx="181" cy="193" r="6" fill="#161d26" stroke="#53606e" stroke-width="3"/>
-<circle cx="225" cy="193" r="6" fill="#161d26" stroke="#53606e" stroke-width="3"/>
-<circle cx="319" cy="193" r="6" fill="#161d26" stroke="#53606e" stroke-width="3"/>
-<circle cx="65" cy="171" r="6" fill="#161d26" stroke="#53606e" stroke-width="3"/>
-<circle cx="341" cy="171" r="6" fill="#161d26" stroke="#53606e" stroke-width="3"/>
+<circle cx="87" cy="193" r="4.25" fill="#161d26" stroke="#53606e" stroke-width="2"/>
+<circle cx="181" cy="193" r="4.25" fill="#161d26" stroke="#53606e" stroke-width="2"/>
+<circle cx="225" cy="193" r="4.25" fill="#161d26" stroke="#53606e" stroke-width="2"/>
+<circle cx="319" cy="193" r="4.25" fill="#161d26" stroke="#53606e" stroke-width="2"/>
+<circle cx="65" cy="171" r="4.25" fill="#161d26" stroke="#53606e" stroke-width="2"/>
+<circle cx="341" cy="171" r="4.25" fill="#161d26" stroke="#53606e" stroke-width="2"/>
 <g class="a57">
 <mask id="reveal-a58" maskUnits="userSpaceOnUse" x="0" y="0" width="406" height="354"><path d="M341 171C341 113 65 113 65 171" stroke="white" stroke-width="8" pathLength="1" stroke-dasharray="1 1" class="a58"/></mask>
-<path d="M341 171C341 113 65 113 65 171" stroke="#34d399" stroke-width="2.6" stroke-dasharray="7 9" mask="url(#reveal-a58)"/>
-<circle cx="65" cy="171" r="6" fill="#161d26" stroke="#34d399" stroke-width="3"/>
-<circle cx="341" cy="171" r="6" fill="#161d26" stroke="#34d399" stroke-width="3"/>
+<path d="M341 171C341 113 65 113 65 171" stroke="#34d399" stroke-width="2" stroke-dasharray="7 9" mask="url(#reveal-a58)"/>
+<circle cx="65" cy="171" r="4.25" fill="#161d26" stroke="#34d399" stroke-width="2"/>
+<circle cx="341" cy="171" r="4.25" fill="#161d26" stroke="#34d399" stroke-width="2"/>
 </g>
 <g class="a59">
-<path d="M341 171C341 113 65 113 65 171" stroke="#34d399" stroke-width="9" pathLength="1" stroke-dasharray=".0001 2" class="a60"/>
+<path d="M341 171C341 113 65 113 65 171" stroke="#34d399" stroke-width="7.5" pathLength="1" stroke-dasharray=".0001 2" class="a60"/>
 </g>
 <g class="a61">
 <mask id="reveal-a62" maskUnits="userSpaceOnUse" x="0" y="0" width="406" height="354"><path d="M65 171C65 113 341 113 341 171" stroke="white" stroke-width="8" pathLength="1" stroke-dasharray="1 1" class="a62"/></mask>
-<path d="M341 171C341 113 65 113 65 171" stroke="#34d399" stroke-width="2.6" stroke-dasharray="7 9" mask="url(#reveal-a62)"/>
-<circle cx="65" cy="171" r="6" fill="#161d26" stroke="#34d399" stroke-width="3"/>
-<circle cx="341" cy="171" r="6" fill="#161d26" stroke="#34d399" stroke-width="3"/>
+<path d="M341 171C341 113 65 113 65 171" stroke="#34d399" stroke-width="2" stroke-dasharray="7 9" mask="url(#reveal-a62)"/>
+<circle cx="65" cy="171" r="4.25" fill="#161d26" stroke="#34d399" stroke-width="2"/>
+<circle cx="341" cy="171" r="4.25" fill="#161d26" stroke="#34d399" stroke-width="2"/>
 </g>
 <g class="a63">
-<path d="M65 171C65 113 341 113 341 171" stroke="#34d399" stroke-width="9" pathLength="1" stroke-dasharray=".0001 2" class="a64"/>
+<path d="M65 171C65 113 341 113 341 171" stroke="#34d399" stroke-width="7.5" pathLength="1" stroke-dasharray=".0001 2" class="a64"/>
 </g>
 <rect x="30" y="257" width="346" height="48" rx="12" fill="#212a35"/>
 <g class="a65">
