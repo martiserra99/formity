@@ -1,7 +1,19 @@
 {
   "permissions": {
-    "allow": ["Bash(pnpm typecheck)", "Bash(pnpm dev)"],
-    "ask": ["Bash(pnpm install *)", "Bash(pnpm add *)"],
-    "deny": ["Read(./.env)", "Read(./.env.*)"]
+    "allow": [
+      "Bash(pnpm typecheck)",
+      "Bash(pnpm dev)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ],
+    "ask": [
+      "Bash(pnpm install *)",
+      "Bash(pnpm add *)"
+    ]
+  },
+  "enabledPlugins": {
+    "impeccable@impeccable": true
   }
 }
