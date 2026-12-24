@@ -1,8 +1,16 @@
 name: Release
 
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: Release action
+        required: true
+        type: choice
+        default: version
+        options:
+          - version
+          - publish
 
 permissions: {}
 
@@ -11,15 +19,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # With changesets it is "version". Without them, it is "publish" if there is a
-  # version that is not on npm yet, or "none".
-  mode:
+  # Verify the requested action without switching to another one automatically.
+  validate:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: read
-    outputs:
-      mode: ${{ steps.mode.outputs.mode }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -27,11 +33,19 @@ jobs:
       - uses: ./.github/actions/setup
       - id: mode
         uses: changesets/action/select-mode@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
+      - name: Check release readiness
+        if: steps.mode.outputs.mode != inputs.action
+        env:
+          REQUESTED: ${{ inputs.action }}
+          AVAILABLE: ${{ steps.mode.outputs.mode }}
+        run: |
+          echo "::error::Requested '$REQUESTED' but Changesets reports '$AVAILABLE'."
+          exit 1
 
   # Opens or updates the "Version Packages" pull request.
   version:
-    needs: mode
-    if: needs.mode.outputs.mode == 'version'
+    needs: validate
+    if: inputs.action == 'version'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -43,8 +57,8 @@ jobs:
       - uses: changesets/action/version@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
 
   ci:
-    needs: mode
-    if: needs.mode.outputs.mode == 'publish'
+    needs: validate
+    if: inputs.action == 'publish'
     permissions:
       contents: read
     uses: ./.github/workflows/ci.yml
