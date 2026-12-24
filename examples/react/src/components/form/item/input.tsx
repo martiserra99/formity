@@ -14,6 +14,7 @@ export interface Input {
 
 export function InputView({ name, label, placeholder, optional }: Input) {
   const id = useId();
+  const errorId = `${id}-error`;
   const { control, formState } = useFormContext();
   const error = formState.errors[name] as { message: string } | undefined;
   return (
@@ -26,7 +27,7 @@ export function InputView({ name, label, placeholder, optional }: Input) {
             htmlFor={id}
             className="block text-xs font-bold tracking-wider text-gray-500 uppercase"
           >
-            <>{label}</>
+            {label}
             {optional && (
               <span className="text-xs font-normal tracking-normal text-gray-400 normal-case">
                 {" "}
@@ -36,11 +37,17 @@ export function InputView({ name, label, placeholder, optional }: Input) {
           </Label.Root>
           <input
             id={id}
+            aria-invalid={Boolean(error)}
+            aria-describedby={error ? errorId : undefined}
             placeholder={placeholder}
             className={inputVariants({ error: Boolean(error) })}
             {...field}
           />
-          {error && <span className={errorVariants()}>{error.message}</span>}
+          {error && (
+            <span id={errorId} className={errorVariants()}>
+              {error.message}
+            </span>
+          )}
         </div>
       )}
     />

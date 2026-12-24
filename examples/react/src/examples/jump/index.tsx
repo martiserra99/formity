@@ -1,14 +1,8 @@
 import type { ReactNode } from "react";
-import type { Flow, OnSubmit, SubmitOutput, s } from "@formity/react";
-
-import { useCallback } from "react";
-import { Formity } from "@formity/react";
-import { zodResolver } from "@hookform/resolvers/zod";
-import { z } from "zod";
+import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
-import { Form } from "@/components/form";
-import { Review } from "@/components/review";
+import { PersonalDetails, WorkDetails, ReviewAnswers } from "./components";
 
 type Schema = {
   render: ReactNode;
@@ -57,45 +51,7 @@ const flow: Flow<Schema> = [
             name: ["", []],
             email: ["", []],
           }),
-          render: (args) => (
-            <Form
-              key="personal"
-              defaultValues={args.fields}
-              resolver={zodResolver(
-                z.object({
-                  name: z.string().nonempty("Required"),
-                  email: z.email("Invalid email"),
-                }),
-              )}
-              heading="Tell us about yourself"
-              content={[
-                {
-                  type: "input",
-                  name: "name",
-                  label: "Name",
-                  placeholder: "Your name",
-                },
-                {
-                  type: "input",
-                  name: "email",
-                  label: "Email",
-                  placeholder: "Your email",
-                },
-              ]}
-              buttons={{
-                back: args.values.editing ? "Back" : null,
-                next: args.values.editing ? "Save" : "Next",
-              }}
-              back={args.back}
-              next={(fields) => {
-                if (args.values.editing) {
-                  return args.jump("review", fields);
-                }
-                return args.next(fields);
-              }}
-              pending={args.pending}
-            />
-          ),
+          render: (args) => <PersonalDetails {...args} />,
         },
       },
     },
@@ -109,45 +65,7 @@ const flow: Flow<Schema> = [
             company: ["", []],
             role: ["", []],
           }),
-          render: (args) => (
-            <Form
-              key="work"
-              defaultValues={args.fields}
-              resolver={zodResolver(
-                z.object({
-                  company: z.string().nonempty("Required"),
-                  role: z.string().nonempty("Required"),
-                }),
-              )}
-              heading="Tell us about your work"
-              content={[
-                {
-                  type: "input",
-                  name: "company",
-                  label: "Company",
-                  placeholder: "Your company",
-                },
-                {
-                  type: "input",
-                  name: "role",
-                  label: "Role",
-                  placeholder: "Your role",
-                },
-              ]}
-              buttons={{
-                back: "Back",
-                next: args.values.editing ? "Save" : "Next",
-              }}
-              back={args.back}
-              next={(fields) => {
-                if (args.values.editing) {
-                  return args.jump("review", fields);
-                }
-                return args.next(fields);
-              }}
-              pending={args.pending}
-            />
-          ),
+          render: (args) => <WorkDetails {...args} />,
         },
       },
     },
@@ -160,32 +78,7 @@ const flow: Flow<Schema> = [
     jump: {
       id: "review",
       at: {
-        view: (args) => (
-          <Review
-            heading="Review your answers"
-            content={[
-              {
-                title: "Yourself",
-                rows: [
-                  { label: "Name", value: args.values.name },
-                  { label: "Email", value: args.values.email },
-                ],
-                onEdit: () => args.jump("personal"),
-              },
-              {
-                title: "Work",
-                rows: [
-                  { label: "Company", value: args.values.company },
-                  { label: "Role", value: args.values.role },
-                ],
-                onEdit: () => args.jump("work"),
-              },
-            ]}
-            button="Submit"
-            next={args.next}
-            pending={args.pending}
-          />
-        ),
+        view: (args) => <ReviewAnswers {...args} />,
       },
     },
   },
@@ -193,12 +86,8 @@ const flow: Flow<Schema> = [
     submit: (values) => answers(values),
   },
   {
-    view: (args) => (
-      <Done
-        output={answers(args.values)}
-        back={args.back}
-        pending={args.pending}
-      />
+    view: ({ values, back, pending }) => (
+      <Done output={answers(values)} back={back} pending={pending} />
     ),
   },
 ];
@@ -214,16 +103,15 @@ function answers(values: Schema["inputs"]) {
 }
 
 export default function Jump() {
-  const onSubmit = useCallback<OnSubmit<Schema>>(
-    async (output: SubmitOutput<Schema>) => {
-      // Show output in the console
-      console.log(output);
-
-      // Simulate a network request
-      await new Promise((resolve) => setTimeout(resolve, 1000));
-    },
-    [],
+  return (
+    <Formity<Schema>
+      flow={flow}
+      inputs={inputs}
+      onSubmit={async (output) => {
+        console.log(output);
+        // Simulate a network request.
+        await new Promise((resolve) => setTimeout(resolve, 1000));
+      }}
+    />
   );
-
-  return <Formity<Schema> flow={flow} inputs={inputs} onSubmit={onSubmit} />;
 }

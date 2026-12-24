@@ -2,6 +2,7 @@ import { Highlight } from "prism-react-renderer";
 
 import { cn } from "@/lib/cn";
 
+import { StepHeading } from "./step-heading";
 import { Button } from "./button";
 
 interface DoneProps<T> {
@@ -14,6 +15,7 @@ export function Done<T>({ output, back, pending }: DoneProps<T>) {
   return (
     <div className="flex min-h-full w-full items-center justify-center px-4 py-8 font-sans">
       <div className="flex w-full max-w-md flex-col gap-4">
+        <StepHeading hidden>Submitted answers</StepHeading>
         <div className="scrollbar-hide max-h-[calc(100vh-12rem)] w-full overflow-auto overscroll-none rounded-xl border border-neutral-800 bg-neutral-950 px-4 py-3">
           <Highlight
             code={JSON.stringify(output, null, 2)}

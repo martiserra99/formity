@@ -1,13 +1,8 @@
 import type { ReactNode } from "react";
-import type { Flow, OnSubmit, SubmitOutput, s } from "@formity/react";
-
-import { useCallback } from "react";
-import { Formity } from "@formity/react";
-import { zodResolver } from "@hookform/resolvers/zod";
-import { z } from "zod";
+import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
-import { Form } from "@/components/form";
+import { PersonalDetails, DeveloperStatus } from "./components";
 
 type Schema = {
   render: ReactNode;
@@ -32,107 +27,34 @@ const flow: Flow<Schema> = [
         surname: ["", []],
         age: [20, []],
       }),
-      render: (args) => (
-        <Form
-          key="yourself"
-          defaultValues={args.fields}
-          resolver={zodResolver(
-            z.object({
-              name: z.string().nonempty("Required"),
-              surname: z.string().nonempty("Required"),
-              age: z.number().min(18, "Min. 18").max(99, "Max. 99"),
-            }),
-          )}
-          heading="Tell us about yourself"
-          content={[
-            {
-              type: "columns",
-              columns: [
-                {
-                  type: "input",
-                  name: "name",
-                  label: "Name",
-                  placeholder: "Your name",
-                },
-                {
-                  type: "input",
-                  name: "surname",
-                  label: "Surname",
-                  placeholder: "Your surname",
-                },
-              ],
-            },
-            {
-              type: "number",
-              name: "age",
-              label: "Age",
-              placeholder: "Your age",
-            },
-          ]}
-          buttons={{ back: null, next: "Next" }}
-          back={args.back}
-          next={args.next}
-          pending={args.pending}
-        />
-      ),
+      render: (args) => <PersonalDetails {...args} />,
     },
   },
   {
     form: {
-      fields: () => ({
-        softwareDeveloper: ["", []],
-      }),
-      render: (args) => (
-        <Form
-          key="softwareDeveloper"
-          defaultValues={args.fields}
-          resolver={zodResolver(
-            z.object({
-              softwareDeveloper: z.string().nonempty("Required"),
-            }),
-          )}
-          heading="Are you a software developer?"
-          content={[
-            {
-              type: "select",
-              name: "softwareDeveloper",
-              label: "Software Developer",
-              placeholder: "Select an option",
-              options: [
-                { value: "yes", label: "Yes" },
-                { value: "no", label: "No" },
-              ],
-            },
-          ]}
-          buttons={{ back: "Back", next: "Submit" }}
-          back={args.back}
-          next={args.next}
-          pending={args.pending}
-        />
-      ),
+      fields: () => ({ softwareDeveloper: ["", []] }),
+      render: (args) => <DeveloperStatus {...args} />,
     },
   },
   {
     submit: (values) => values,
   },
   {
-    view: (args) => (
-      <Done output={args.values} back={args.back} pending={args.pending} />
+    view: ({ values, back, pending }) => (
+      <Done output={values} back={back} pending={pending} />
     ),
   },
 ];
 
 export default function Basic() {
-  const onSubmit = useCallback<OnSubmit<Schema>>(
-    async (output: SubmitOutput<Schema>) => {
-      // Show output in the console
-      console.log(output);
-
-      // Simulate a network request
-      await new Promise((resolve) => setTimeout(resolve, 1000));
-    },
-    [],
+  return (
+    <Formity<Schema>
+      flow={flow}
+      onSubmit={async (output) => {
+        console.log(output);
+        // Simulate a network request.
+        await new Promise((resolve) => setTimeout(resolve, 1000));
+      }}
+    />
   );
-
-  return <Formity<Schema> flow={flow} onSubmit={onSubmit} />;
 }

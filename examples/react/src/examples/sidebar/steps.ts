@@ -10,16 +10,16 @@ export type StepId = keyof Steps;
 
 export const schemas = {
   personal: z.object({
-    name: z.string().nonempty("Required"),
-    email: z.email("Invalid email"),
+    name: z.string().trim().nonempty("Enter your name"),
+    email: z.string().trim().pipe(z.email("Enter a valid email address")),
   }),
   work: z.object({
-    company: z.string().nonempty("Required"),
-    role: z.string().nonempty("Required"),
+    company: z.string().trim().nonempty("Enter your company name"),
+    role: z.string().trim().nonempty("Enter your role"),
   }),
   preferences: z.object({
-    language: z.string().nonempty("Required"),
-    theme: z.string().nonempty("Required"),
+    language: z.string().nonempty("Select a language"),
+    theme: z.string().nonempty("Select a theme"),
   }),
 };
 

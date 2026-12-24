@@ -1,46 +1,45 @@
 import { expect, test } from "@playwright/test";
 
-import { button, expectDone, heading, select, submit } from "./helpers";
+import { button, expectDone, field, select, submit } from "./helpers";
 
 test.beforeEach(async ({ page }) => {
   await page.goto("/examples/condition");
 });
 
-test("follows then when the condition is met", async ({ page }) => {
-  const output = { softwareDeveloper: "yes", expertise: "backend" };
-
-  await select(page, "Software Developer", "Yes");
+test("validates and submits a personal account", async ({ page }) => {
   await button(page, "Next").click();
-  await expect(heading(page, "What is your area of expertise?")).toBeVisible();
-  await select(page, "Expertise", "Backend development");
+  await button(page, "Submit").click();
+  await expect(page.getByText("Enter your name")).toBeVisible();
+
+  const output = { kind: "personal", name: "Ada" };
+  await field(page, "Name").fill(output.name);
   await submit(page, output);
   await expectDone(page, output);
 });
 
-test("follows else when the condition is not met", async ({ page }) => {
-  const output = { softwareDeveloper: "no", interested: "maybe" };
-
-  await select(page, "Software Developer", "No");
+test("validates and submits a company account", async ({ page }) => {
+  await select(page, "Account type", "Company");
   await button(page, "Next").click();
-  await expect(
-    heading(page, "Are you interested in learning how to code?"),
-  ).toBeVisible();
-  await select(page, "Interested", "Maybe, I am not sure.");
+  await button(page, "Submit").click();
+  await expect(page.getByText("Enter your company name")).toBeVisible();
+
+  const output = { kind: "company", company: "Acme" };
+  await field(page, "Company name").fill(output.company);
   await submit(page, output);
   await expectDone(page, output);
 });
 
-test("only submits the values of the last path taken", async ({ page }) => {
-  const output = { softwareDeveloper: "no", interested: "yes" };
-
-  await select(page, "Software Developer", "Yes");
+test("switches to a company account without submitting the personal name", async ({
+  page,
+}) => {
   await button(page, "Next").click();
-  await select(page, "Expertise", "Mobile development");
+  await field(page, "Name").fill("Ada");
   await button(page, "Back").click();
-
-  await select(page, "Software Developer", "No");
+  await select(page, "Account type", "Company");
   await button(page, "Next").click();
-  await select(page, "Interested", "Yes, I am interested.");
+
+  const output = { kind: "company", company: "Acme" };
+  await field(page, "Company name").fill(output.company);
   await submit(page, output);
   await expectDone(page, output);
 });

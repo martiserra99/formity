@@ -1,16 +1,15 @@
 import type { ReactNode } from "react";
-import type { Flow, OnSubmit, SubmitOutput, s } from "@formity/react";
-import type { Steps } from "./steps";
-
-import { useCallback, useState } from "react";
-import { Formity } from "@formity/react";
-import { zodResolver } from "@hookform/resolvers/zod";
+import { useState } from "react";
+import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
-import { Form } from "@/components/form";
-
-import { Layout } from "./layout";
-import { schemas } from "./steps";
+import type { Steps } from "./steps";
+import {
+  type Params,
+  PersonalDetails,
+  WorkDetails,
+  Preferences,
+} from "./components";
 
 type Schema = {
   render: ReactNode;
@@ -45,11 +44,7 @@ type Schema = {
     language: string;
     theme: string;
   };
-  params: {
-    /** The values of all the forms, updated as the user types. */
-    values: Steps;
-    onChange: (values: Partial<Steps>) => void;
-  };
+  params: Params;
 };
 
 // A jump can be reached from any step, so the values need a default.
@@ -72,42 +67,7 @@ const flow: Flow<Schema> = [
             name: ["", []],
             email: ["", []],
           }),
-          render: (args) => (
-            <Layout
-              current="personal"
-              values={args.params.values}
-              jump={(id) => args.jump(id, args.params.values.personal)}
-              pending={args.pending}
-            >
-              <Form
-                key="personal"
-                defaultValues={args.fields}
-                resolver={zodResolver(schemas.personal)}
-                heading="Tell us about yourself"
-                content={[
-                  {
-                    type: "input",
-                    name: "name",
-                    label: "Name",
-                    placeholder: "Your name",
-                  },
-                  {
-                    type: "input",
-                    name: "email",
-                    label: "Email",
-                    placeholder: "Your email",
-                  },
-                ]}
-                buttons={{ back: null, next: "Next" }}
-                back={args.back}
-                next={args.next}
-                pending={args.pending}
-                onChange={(fields) =>
-                  args.params.onChange({ personal: fields })
-                }
-              />
-            </Layout>
-          ),
+          render: (args) => <PersonalDetails {...args} />,
         },
       },
     },
@@ -121,42 +81,7 @@ const flow: Flow<Schema> = [
             company: ["", []],
             role: ["", []],
           }),
-          render: (args) => (
-            <Layout
-              current="work"
-              values={args.params.values}
-              jump={(id) => args.jump(id, args.params.values.work)}
-              pending={args.pending}
-            >
-              <Form
-                key="work"
-                defaultValues={args.fields}
-                resolver={zodResolver(schemas.work)}
-                heading="Tell us about your work"
-                content={[
-                  {
-                    type: "input",
-                    name: "company",
-                    label: "Company",
-                    placeholder: "Your company",
-                  },
-                  {
-                    type: "input",
-                    name: "role",
-                    label: "Role",
-                    placeholder: "Your role",
-                  },
-                ]}
-                buttons={{ back: "Back", next: "Next" }}
-                // With `jump`, the answers changed later are kept. With `back`, the flow
-                // would continue from the values of the first visit.
-                back={(fields) => args.jump("personal", fields)}
-                next={args.next}
-                pending={args.pending}
-                onChange={(fields) => args.params.onChange({ work: fields })}
-              />
-            </Layout>
-          ),
+          render: (args) => <WorkDetails {...args} />,
         },
       },
     },
@@ -170,51 +95,7 @@ const flow: Flow<Schema> = [
             language: ["", []],
             theme: ["", []],
           }),
-          render: (args) => (
-            <Layout
-              current="preferences"
-              values={args.params.values}
-              jump={(id) => args.jump(id, args.params.values.preferences)}
-              pending={args.pending}
-            >
-              <Form
-                key="preferences"
-                defaultValues={args.fields}
-                resolver={zodResolver(schemas.preferences)}
-                heading="Choose your preferences"
-                content={[
-                  {
-                    type: "select",
-                    name: "language",
-                    label: "Language",
-                    placeholder: "Select an option",
-                    options: [
-                      { value: "english", label: "English" },
-                      { value: "catalan", label: "Catalan" },
-                      { value: "spanish", label: "Spanish" },
-                    ],
-                  },
-                  {
-                    type: "select",
-                    name: "theme",
-                    label: "Theme",
-                    placeholder: "Select an option",
-                    options: [
-                      { value: "light", label: "Light" },
-                      { value: "dark", label: "Dark" },
-                    ],
-                  },
-                ]}
-                buttons={{ back: "Back", next: "Submit" }}
-                back={(fields) => args.jump("work", fields)}
-                next={args.next}
-                pending={args.pending}
-                onChange={(fields) =>
-                  args.params.onChange({ preferences: fields })
-                }
-              />
-            </Layout>
-          ),
+          render: (args) => <Preferences {...args} />,
         },
       },
     },
@@ -223,8 +104,8 @@ const flow: Flow<Schema> = [
     submit: (values) => values,
   },
   {
-    view: (args) => (
-      <Done output={args.values} back={args.back} pending={args.pending} />
+    view: ({ values, back, pending }) => (
+      <Done output={values} back={back} pending={pending} />
     ),
   },
 ];
@@ -236,17 +117,6 @@ export default function Sidebar() {
     preferences: { language: "", theme: "" },
   });
 
-  const onSubmit = useCallback<OnSubmit<Schema>>(
-    async (output: SubmitOutput<Schema>) => {
-      // Show output in the console
-      console.log(output);
-
-      // Simulate a network request
-      await new Promise((resolve) => setTimeout(resolve, 1000));
-    },
-    [],
-  );
-
   function onChange(changed: Partial<Steps>) {
     setValues((values) => ({ ...values, ...changed }));
   }
@@ -256,7 +126,11 @@ export default function Sidebar() {
       flow={flow}
       inputs={inputs}
       params={{ values, onChange }}
-      onSubmit={onSubmit}
+      onSubmit={async (output) => {
+        console.log(output);
+        // Simulate a network request.
+        await new Promise((resolve) => setTimeout(resolve, 1000));
+      }}
     />
   );
 }

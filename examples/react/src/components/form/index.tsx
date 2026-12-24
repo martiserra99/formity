@@ -1,10 +1,19 @@
+import type { Back, Next } from "@formity/react";
 import type { DefaultValues, Resolver } from "react-hook-form";
 
 import { useEffect, useEffectEvent } from "react";
 import { useForm, FormProvider } from "react-hook-form";
 
 import { ItemView, type Item } from "./item";
+import { StepHeading } from "../step-heading";
 import { Button } from "../button";
+
+export interface StepProps<T extends Record<string, unknown>> {
+  fields: T;
+  back: Back<T>;
+  next: Next<T>;
+  pending: boolean;
+}
 
 export interface ExtraButton<T extends Record<string, unknown>> {
   label: string;
@@ -75,9 +84,7 @@ export function Form<T extends Record<string, unknown>>({
     >
       <FormProvider {...form}>
         <div className="w-full max-w-md">
-          <h2 className="mb-6 text-center text-4xl font-bold text-gray-950">
-            {heading}
-          </h2>
+          <StepHeading>{heading}</StepHeading>
           <div className="mb-6 flex flex-col gap-4">
             {content.map((field, index) => (
               <ItemView key={index} {...field} />

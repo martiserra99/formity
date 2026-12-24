@@ -47,3 +47,25 @@ test("submits with the billing chosen outside the form", async ({ page }) => {
   await expect(yearly).toBeDisabled();
   await expectDone(page, output);
 });
+
+test("requires a positive whole seat count before showing a total", async ({
+  page,
+}) => {
+  await select(page, "Plan", "Pro ($25/month)");
+  const seats = field(page, "Seats");
+  await seats.clear();
+  await expect(seats).toHaveValue("");
+  await expect(row(page, "Seats")).toHaveText("—");
+  await expect(row(page, "Total")).toHaveText("—");
+  await button(page, "Next").click();
+  await expect(seats).toHaveAccessibleDescription("Enter the number of seats");
+  await seats.fill("1.5");
+  await expect(seats).toHaveAccessibleDescription(
+    "Enter a whole number of seats",
+  );
+  await expect(row(page, "Total")).toHaveText("—");
+  await seats.fill("0");
+  await expect(seats).toHaveAccessibleDescription("Choose at least one seat");
+  await seats.fill("2");
+  await expect(row(page, "Total")).toHaveText("$50/month");
+});

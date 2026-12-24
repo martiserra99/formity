@@ -25,6 +25,7 @@ export function SelectView({
   optional,
 }: Select) {
   const id = useId();
+  const errorId = `${id}-error`;
   const { control, formState } = useFormContext();
   const error = formState.errors[name] as { message: string } | undefined;
   return (
@@ -37,7 +38,7 @@ export function SelectView({
             htmlFor={id}
             className="block text-xs font-bold tracking-wider text-gray-500 uppercase"
           >
-            <>{label}</>
+            {label}
             {optional && (
               <span className="text-xs font-normal tracking-normal text-gray-400 normal-case">
                 {" "}
@@ -47,7 +48,10 @@ export function SelectView({
           </Label.Root>
           <RadixSelect.Root value={field.value} onValueChange={field.onChange}>
             <RadixSelect.Trigger
+              ref={field.ref}
               id={id}
+              aria-invalid={Boolean(error)}
+              aria-describedby={error ? errorId : undefined}
               className={cn(
                 inputVariants({ error: Boolean(error) }),
                 "flex cursor-pointer items-center justify-between data-placeholder:text-gray-400",
@@ -83,7 +87,11 @@ export function SelectView({
               </RadixSelect.Content>
             </RadixSelect.Portal>
           </RadixSelect.Root>
-          {error && <span className={errorVariants()}>{error.message}</span>}
+          {error && (
+            <span id={errorId} className={errorVariants()}>
+              {error.message}
+            </span>
+          )}
         </div>
       )}
     />

@@ -29,14 +29,20 @@ export function Layout({
   children,
 }: LayoutProps) {
   const plan = plans.find((item) => item.value === values.plan);
+  const validSeats = Number.isSafeInteger(values.seats) && values.seats > 0;
   const rows = [
     { label: "Plan", value: plan ? plan.label : "" },
-    { label: "Seats", value: `${values.seats}` },
+    {
+      label: "Seats",
+      value: Number.isNaN(values.seats) ? "" : String(values.seats),
+    },
     { label: "Company", value: values.company },
     { label: "Email", value: values.email },
     {
       label: "Total",
-      value: format(total(values.plan, values.seats, billing), billing),
+      value: validSeats
+        ? format(total(values.plan, values.seats, billing), billing)
+        : "",
     },
   ];
   return (

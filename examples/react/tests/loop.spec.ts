@@ -23,12 +23,14 @@ test("asks for a rating of each technology", async ({ page }) => {
   await expect(heading(page, "How well do you know React?")).toBeVisible();
   await select(page, "Rating", "Beginner");
   await submit(page, { ratings });
-  await expectDone(page, ratings);
+  await expectDone(page, { ratings });
 });
 
 test("needs at least one technology", async ({ page }) => {
   await button(page, "Next").click();
-  await expect(page.getByText("Pick at least one")).toBeVisible();
+  await expect(
+    page.getByRole("toolbar", { name: "Technologies" }),
+  ).toHaveAccessibleDescription("Pick at least one technology");
 });
 
 test("keeps the rating of each technology when their order changes", async ({

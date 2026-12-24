@@ -1,3 +1,4 @@
+import { useId } from "react";
 import { useFormContext, Controller } from "react-hook-form";
 import * as Label from "@radix-ui/react-label";
 import * as ToggleGroup from "@radix-ui/react-toggle-group";
@@ -31,6 +32,8 @@ export function MultiSelectView({
   options,
   optional,
 }: MultiSelect) {
+  const id = useId();
+  const errorId = `${id}-error`;
   const { control, formState } = useFormContext();
   const error = formState.errors[name] as { message: string } | undefined;
   return (
@@ -39,7 +42,10 @@ export function MultiSelectView({
       name={name}
       render={({ field }) => (
         <div className="flex flex-col gap-2">
-          <Label.Root className="block text-xs font-bold tracking-wider text-gray-500 uppercase">
+          <Label.Root
+            id={id}
+            className="block text-xs font-bold tracking-wider text-gray-500 uppercase"
+          >
             {label}
             {optional && (
               <span className="text-xs font-normal tracking-normal text-gray-400 normal-case">
@@ -50,6 +56,9 @@ export function MultiSelectView({
           </Label.Root>
           <ToggleGroup.Root
             type="multiple"
+            aria-labelledby={id}
+            aria-invalid={Boolean(error)}
+            aria-describedby={error ? errorId : undefined}
             value={field.value}
             onValueChange={field.onChange}
             className="grid w-full grid-cols-2 gap-2"
@@ -64,7 +73,11 @@ export function MultiSelectView({
               </ToggleGroup.Item>
             ))}
           </ToggleGroup.Root>
-          {error && <span className={errorVariants()}>{error.message}</span>}
+          {error && (
+            <span id={errorId} className={errorVariants()}>
+              {error.message}
+            </span>
+          )}
         </div>
       )}
     />

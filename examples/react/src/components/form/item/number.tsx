@@ -14,6 +14,7 @@ export interface Number {
 
 export function NumberView({ name, label, placeholder, optional }: Number) {
   const id = useId();
+  const errorId = `${id}-error`;
   const { control, formState } = useFormContext();
   const error = formState.errors[name] as { message: string } | undefined;
   return (
@@ -26,7 +27,7 @@ export function NumberView({ name, label, placeholder, optional }: Number) {
             htmlFor={id}
             className="block text-xs font-bold tracking-wider text-gray-500 uppercase"
           >
-            <>{label}</>
+            {label}
             {optional && (
               <span className="text-xs font-normal tracking-normal text-gray-400 normal-case">
                 {" "}
@@ -36,13 +37,23 @@ export function NumberView({ name, label, placeholder, optional }: Number) {
           </Label.Root>
           <input
             id={id}
+            aria-invalid={Boolean(error)}
+            aria-describedby={error ? errorId : undefined}
             type="number"
             placeholder={placeholder}
             className={inputVariants({ error: Boolean(error) })}
-            value={`${field.value}`}
-            onChange={(e) => field.onChange(+e.target.value)}
+            ref={field.ref}
+            name={field.name}
+            onBlur={field.onBlur}
+            step="any"
+            value={Number.isNaN(field.value) ? "" : field.value}
+            onChange={(e) => field.onChange(e.currentTarget.valueAsNumber)}
           />
-          {error && <span className={errorVariants()}>{error.message}</span>}
+          {error && (
+            <span id={errorId} className={errorVariants()}>
+              {error.message}
+            </span>
+          )}
         </div>
       )}
     />

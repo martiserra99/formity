@@ -16,6 +16,7 @@ export interface Textarea {
 
 export function TextareaView({ name, label, placeholder, optional }: Textarea) {
   const id = useId();
+  const errorId = `${id}-error`;
   const { control, formState } = useFormContext();
   const error = formState.errors[name] as { message: string } | undefined;
   return (
@@ -28,7 +29,7 @@ export function TextareaView({ name, label, placeholder, optional }: Textarea) {
             htmlFor={id}
             className="block text-xs font-bold tracking-wider text-gray-500 uppercase"
           >
-            <>{label}</>
+            {label}
             {optional && (
               <span className="text-xs font-normal tracking-normal text-gray-400 normal-case">
                 {" "}
@@ -38,6 +39,8 @@ export function TextareaView({ name, label, placeholder, optional }: Textarea) {
           </Label.Root>
           <textarea
             id={id}
+            aria-invalid={Boolean(error)}
+            aria-describedby={error ? errorId : undefined}
             placeholder={placeholder}
             className={cn(
               inputVariants({ error: Boolean(error) }),
@@ -45,7 +48,11 @@ export function TextareaView({ name, label, placeholder, optional }: Textarea) {
             )}
             {...field}
           />
-          {error && <span className={errorVariants()}>{error.message}</span>}
+          {error && (
+            <span id={errorId} className={errorVariants()}>
+              {error.message}
+            </span>
+          )}
         </div>
       )}
     />

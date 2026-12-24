@@ -19,7 +19,7 @@ test.beforeEach(async ({ page }) => {
   await field(page, "Company").fill(answers.company);
   await field(page, "Role").fill(answers.role);
   await button(page, "Next").click();
-  await expect(heading(page, "Review your answers")).toBeVisible();
+  await expect(heading(page, "Review your answers")).toBeFocused();
 });
 
 test("reviews and submits the answers", async ({ page }) => {
@@ -55,6 +55,6 @@ test("goes back to the review without saving", async ({ page }) => {
   await field(page, "Name").fill("Grace");
   await button(page, "Back").click();
 
-  await expect(heading(page, "Review your answers")).toBeVisible();
+  await expect(heading(page, "Review your answers")).toBeFocused();
   await expect(row(page, "Name")).toHaveText(answers.name);
 });
