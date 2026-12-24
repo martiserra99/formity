@@ -23,7 +23,7 @@ pnpm build          # vite lib build + tsc declarations, and the examples app
 pnpm dev            # start the examples app
 pnpm test:e2e       # Playwright tests of the examples app
 pnpm test:e2e:ui    # the same, in the Playwright UI
-pnpm lint           # Biome: lint rules and format, without changing anything
+pnpm lint           # Biome and the Tailwind classes of the examples, without changing anything
 pnpm lint:fix       # the same, applying the safe fixes
 pnpm changeset      # describe a change that has to be released
 pnpm check:package  # check the packages as they would be published
