@@ -145,6 +145,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @keyframes a47{0.0000%{opacity:0}15.4811%{opacity:1}15.7979%{opacity:0}100.0000%{opacity:0}} .a47{opacity:0;animation:a47 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a48{0.0000%{opacity:0}15.7979%{opacity:1}37.5895%{opacity:0}100.0000%{opacity:0}} .a48{opacity:1;animation:a48 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a49{0.0000%{stroke-dashoffset:1}16.2598%{stroke-dashoffset:1}17.5664%{stroke-dashoffset:0}100.0000%{stroke-dashoffset:0}} .a49{stroke-dashoffset:0;animation:a49 15s linear infinite;animation-delay:var(--seek,0s)}
+@keyframes done-a49{0.0000%{opacity:0}16.2598%{opacity:0}17.2598%{opacity:1}100.0000%{opacity:1}} .done-a49{opacity:1;animation:done-a49 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a50{0.0000%{opacity:0}45.9564%{opacity:0}48.0096%{opacity:1}98.2667%{opacity:1}99.5147%{opacity:0}100.0000%{opacity:0}} .a50{opacity:1;animation:a50 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a51{0.0000%{opacity:1}3.4842%{opacity:0.62}36.2000%{opacity:0.62}37.6667%{opacity:1}40.7904%{opacity:1}98.2667%{opacity:1}100.0000%{opacity:1}} .a51{opacity:1;animation:a51 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a52{0.0000%{opacity:1}47.2148%{opacity:1}48.1420%{opacity:0}98.4053%{opacity:0}99.5147%{opacity:1}100.0000%{opacity:1}} .a52{opacity:0;animation:a52 15s linear infinite;animation-delay:var(--seek,0s)}
@@ -163,6 +164,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @keyframes a65{0.0000%{opacity:0}50.9237%{opacity:1}51.1887%{opacity:0}100.0000%{opacity:0}} .a65{opacity:0;animation:a65 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a66{0.0000%{opacity:0}51.1887%{opacity:1}99.5147%{opacity:0}100.0000%{opacity:0}} .a66{opacity:1;animation:a66 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a67{0.0000%{stroke-dashoffset:1}51.5861%{stroke-dashoffset:1}52.7782%{stroke-dashoffset:0}100.0000%{stroke-dashoffset:0}} .a67{stroke-dashoffset:0;animation:a67 15s linear infinite;animation-delay:var(--seek,0s)}
+@keyframes done-a67{0.0000%{opacity:0}51.5861%{opacity:0}52.5861%{opacity:1}100.0000%{opacity:1}} .done-a67{opacity:1;animation:done-a67 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a68{0.0000%{opacity:0}58.0105%{opacity:0}60.1600%{opacity:1}98.2667%{opacity:1}99.5147%{opacity:0}100.0000%{opacity:0}} .a68{opacity:1;animation:a68 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a69{0.0000%{opacity:1}3.4842%{opacity:0.62}36.2000%{opacity:0.62}37.6667%{opacity:1}40.7904%{opacity:1}98.2667%{opacity:1}100.0000%{opacity:1}} .a69{opacity:1;animation:a69 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a70{0.0000%{opacity:1}58.6728%{opacity:1}59.6000%{opacity:0}98.4053%{opacity:0}99.5147%{opacity:1}100.0000%{opacity:1}} .a70{opacity:0;animation:a70 15s linear infinite;animation-delay:var(--seek,0s)}
@@ -180,6 +182,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @keyframes a82{0.0000%{opacity:0}62.6400%{opacity:1}63.1200%{opacity:0}100.0000%{opacity:0}} .a82{opacity:0;animation:a82 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a83{0.0000%{opacity:0}63.1200%{opacity:1}69.6667%{opacity:0}100.0000%{opacity:0}} .a83{opacity:1;animation:a83 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a84{0.0000%{stroke-dashoffset:1}63.7600%{stroke-dashoffset:1}65.2000%{stroke-dashoffset:0}100.0000%{stroke-dashoffset:0}} .a84{stroke-dashoffset:0;animation:a84 15s linear infinite;animation-delay:var(--seek,0s)}
+@keyframes done-a84{0.0000%{opacity:0}63.7600%{opacity:0}64.7600%{opacity:1}100.0000%{opacity:1}} .done-a84{opacity:1;animation:done-a84 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a85{0.0000%{opacity:0}69.6667%{opacity:1}79.9333%{opacity:0}100.0000%{opacity:0}} .a85{opacity:0;animation:a85 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a86{0.0000%{opacity:0}69.2830%{opacity:0}70.7397%{opacity:1}72.6474%{opacity:1}74.7936%{opacity:0}100.0000%{opacity:0}} .a86{opacity:0;animation:a86 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a87{0.0000%{opacity:0}69.6667%{opacity:0}71.3359%{opacity:1}78.5522%{opacity:1}79.9333%{opacity:0}100.0000%{opacity:0}} .a87{opacity:0;animation:a87 15s linear infinite;animation-delay:var(--seek,0s)}
@@ -194,6 +197,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @keyframes a96{0.0000%{opacity:0}74.1974%{opacity:1}74.9128%{opacity:0}100.0000%{opacity:0}} .a96{opacity:0;animation:a96 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a97{0.0000%{opacity:0}74.9128%{opacity:1}79.9333%{opacity:0}100.0000%{opacity:0}} .a97{opacity:1;animation:a97 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a98{0.0000%{stroke-dashoffset:1}75.8667%{stroke-dashoffset:1}77.2478%{stroke-dashoffset:0}100.0000%{stroke-dashoffset:0}} .a98{stroke-dashoffset:0;animation:a98 15s linear infinite;animation-delay:var(--seek,0s)}
+@keyframes done-a98{0.0000%{opacity:0}75.8667%{opacity:0}76.8667%{opacity:1}100.0000%{opacity:1}} .done-a98{opacity:1;animation:done-a98 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a99{0.0000%{opacity:0}79.9333%{opacity:1}99.5147%{opacity:0}100.0000%{opacity:0}} .a99{opacity:1;animation:a99 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a100{0.0000%{opacity:0}79.5497%{opacity:0}80.6854%{opacity:1}82.0225%{opacity:1}83.5268%{opacity:0}100.0000%{opacity:0}} .a100{opacity:0;animation:a100 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a101{0.0000%{opacity:0}79.9333%{opacity:0}81.1033%{opacity:1}98.2667%{opacity:1}99.5147%{opacity:0}100.0000%{opacity:0}} .a101{opacity:1;animation:a101 15s linear infinite;animation-delay:var(--seek,0s)}
@@ -210,6 +214,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @keyframes a112{0.0000%{opacity:0}83.3095%{opacity:1}83.7106%{opacity:0}100.0000%{opacity:0}} .a112{opacity:0;animation:a112 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a113{0.0000%{opacity:0}83.7106%{opacity:1}99.5147%{opacity:0}100.0000%{opacity:0}} .a113{opacity:1;animation:a113 15s steps(1,end) infinite;animation-delay:var(--seek,0s)}
 @keyframes a114{0.0000%{stroke-dashoffset:1}84.2789%{stroke-dashoffset:1}85.7831%{stroke-dashoffset:0}100.0000%{stroke-dashoffset:0}} .a114{stroke-dashoffset:0;animation:a114 15s linear infinite;animation-delay:var(--seek,0s)}
+@keyframes done-a114{0.0000%{opacity:0}84.2789%{opacity:0}85.2789%{opacity:1}100.0000%{opacity:1}} .done-a114{opacity:1;animation:done-a114 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a115{0.0000%{opacity:0}25.3333%{opacity:0}26.2667%{opacity:1}36.4667%{opacity:1}37.6667%{opacity:0}89.5333%{opacity:0}90.4667%{opacity:1}97.0667%{opacity:1}98.2667%{opacity:0}100.0000%{opacity:0}} .a115{opacity:1;animation:a115 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a116{0.0000%{stroke-dashoffset:0.98}4.3553%{stroke-dashoffset:0.78}10.3075%{stroke-dashoffset:0.5}18.8730%{stroke-dashoffset:0.11}25.3333%{stroke-dashoffset:0}37.6667%{stroke-dashoffset:0}37.8841%{stroke-dashoffset:0.98}39.3333%{stroke-dashoffset:0.98}46.4863%{stroke-dashoffset:0.667}58.5403%{stroke-dashoffset:0.333}65.6000%{stroke-dashoffset:0.222}69.6667%{stroke-dashoffset:0.222}75.8667%{stroke-dashoffset:0.111}79.9333%{stroke-dashoffset:0.111}89.5333%{stroke-dashoffset:0}98.2667%{stroke-dashoffset:0}98.5440%{stroke-dashoffset:0.98}100.0000%{stroke-dashoffset:0.98}} .a116{stroke-dashoffset:0;animation:a116 15s linear infinite;animation-delay:var(--seek,0s)}
 @keyframes a117{0.0000%{r:23px}25.3333%{r:23px}26.9333%{r:15.5px}37.6667%{r:15.5px}37.8667%{r:23px}89.5333%{r:23px}91.1333%{r:15.5px}98.2667%{r:15.5px}98.4667%{r:23px}100.0000%{r:23px}} .a117{r:15.5px;animation:a117 15s linear infinite;animation-delay:var(--seek,0s)}
@@ -342,73 +347,69 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </g>
 </g>
 <g transform="translate(-30 180.5)">
-<g opacity=".055">
-<rect x="0" y="5" width="234" height="173" rx="18" fill="#030712" stroke="none" stroke-width="1.6"/>
-</g>
 <rect x="0" y="0" width="234" height="173" rx="18" fill="#161d26" stroke="#37424e" stroke-width="2"/>
-<rect x="20" y="20" width="26" height="23" rx="6" fill="#263441" stroke="none" stroke-width="1.6"/>
-<text x="33" y="36.5" font-size="13" fill="#a4b1bf" font-weight="750" text-anchor="middle">01</text>
+<rect x="20" y="17.5" width="28" height="28" rx="8" fill="#212a35"/>
+<g transform="translate(25.3 22.8) scale(0.725)" stroke="#a4b1bf" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.66V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.66"/></g>
 <g class="a30">
-<rect x="20" y="20" width="26" height="23" rx="6" fill="#34d399" stroke="none" stroke-width="1.6"/>
-<text x="33" y="36.5" font-size="13" fill="#042f24" font-weight="750" text-anchor="middle">01</text>
+<rect x="20" y="17.5" width="28" height="28" rx="8" fill="#123b34"/>
+<g transform="translate(25.3 22.8) scale(0.725)" stroke="#66efbf" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.66V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.66"/></g>
 </g>
-<text x="56" y="38" font-size="19" fill="#f0f5fa" font-weight="700" text-anchor="start">Account type</text>
-<rect x="20" y="59" width="194" height="42" rx="10" fill="#161d26" stroke="#37424e" stroke-width="1.5"/>
+<text x="58" y="38" font-size="19" fill="#f0f5fa" font-weight="700" text-anchor="start">Account type</text>
+<rect x="20" y="59" width="194" height="42" rx="10" fill="#212a35"/>
 <g transform="translate(45 80)">
 <circle cx="0" cy="0" r="9" fill="#161d26" stroke="#53606e" stroke-width="1.8"/>
 </g>
 <text x="67" y="86" font-size="17" fill="#a4b1bf" font-weight="550" text-anchor="start">Personal</text>
 <g class="a28">
-<rect x="20" y="59" width="194" height="42" rx="10" fill="#161d26" stroke="#34d399" stroke-width="2"/>
+<rect x="20" y="59" width="194" height="42" rx="10" fill="#123b34"/>
 <g transform="translate(45 80)">
 <g class="a31">
-<circle cx="0" cy="0" r="9" fill="#161d26" stroke="#34d399" stroke-width="1.8"/>
-<circle cx="0" cy="0" r="5" fill="#34d399" stroke="none" stroke-width="2"/>
+<circle cx="0" cy="0" r="9.8" fill="#34d399"/>
+<path d="M-4.2 .3l3 3 5.4-6" stroke="#042f24" stroke-width="2.1"/>
 </g>
 </g>
-<text x="67" y="86" font-size="17" fill="#f0f5fa" font-weight="650" text-anchor="start">Personal</text>
+<text x="67" y="86" font-size="17" fill="#66efbf" font-weight="650" text-anchor="start">Personal</text>
 </g>
-<rect x="20" y="110" width="194" height="42" rx="10" fill="#161d26" stroke="#37424e" stroke-width="1.5"/>
+<rect x="20" y="110" width="194" height="42" rx="10" fill="#212a35"/>
 <g transform="translate(45 131)">
 <circle cx="0" cy="0" r="9" fill="#161d26" stroke="#53606e" stroke-width="1.8"/>
 </g>
 <text x="67" y="137" font-size="17" fill="#a4b1bf" font-weight="550" text-anchor="start">Company</text>
 <g class="a29">
-<rect x="20" y="110" width="194" height="42" rx="10" fill="#161d26" stroke="#34d399" stroke-width="2"/>
+<rect x="20" y="110" width="194" height="42" rx="10" fill="#123b34"/>
 <g transform="translate(45 131)">
 <g class="a32">
-<circle cx="0" cy="0" r="9" fill="#161d26" stroke="#34d399" stroke-width="1.8"/>
-<circle cx="0" cy="0" r="5" fill="#34d399" stroke="none" stroke-width="2"/>
+<circle cx="0" cy="0" r="9.8" fill="#34d399"/>
+<path d="M-4.2 .3l3 3 5.4-6" stroke="#042f24" stroke-width="2.1"/>
 </g>
 </g>
-<text x="67" y="137" font-size="17" fill="#f0f5fa" font-weight="650" text-anchor="start">Company</text>
+<text x="67" y="137" font-size="17" fill="#66efbf" font-weight="650" text-anchor="start">Company</text>
 </g>
 </g>
 <g transform="translate(476 47.5)">
-<g opacity=".055">
-<rect x="0" y="5" width="248" height="125" rx="18" fill="#030712" stroke="none" stroke-width="1.6"/>
-</g>
 <rect x="0" y="0" width="248" height="125" rx="18" fill="#161d26" stroke="#37424e" stroke-width="2"/>
 <g class="a34">
-<rect x="20" y="20" width="26" height="23" rx="6" fill="#263441" stroke="none" stroke-width="1.6"/>
-<text x="33" y="36.5" font-size="13" fill="#a4b1bf" font-weight="750" text-anchor="middle">02</text>
+<rect x="20" y="17.5" width="28" height="28" rx="8" fill="#212a35"/>
+<g transform="translate(25.3 22.8) scale(0.725)" stroke="#a4b1bf" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g>
 <g class="a33">
-<rect x="20" y="20" width="26" height="23" rx="6" fill="#34d399" stroke="none" stroke-width="1.6"/>
-<text x="33" y="36.5" font-size="13" fill="#042f24" font-weight="750" text-anchor="middle">02</text>
+<rect x="20" y="17.5" width="28" height="28" rx="8" fill="#123b34"/>
+<g transform="translate(25.3 22.8) scale(0.725)" stroke="#66efbf" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g>
 </g>
-<text x="56" y="38" font-size="19" fill="#f0f5fa" font-weight="700" text-anchor="start">Personal</text>
-<rect x="20" y="59" width="208" height="46" rx="10" fill="#161d26" stroke="#37424e" stroke-width="1.7"/>
+<text x="58" y="38" font-size="19" fill="#f0f5fa" font-weight="700" text-anchor="start">Personal</text>
+<rect x="20" y="59" width="208" height="46" rx="10" fill="#212a35"/>
+<g transform="translate(33.5 72.5) scale(0.7917)" stroke="#a4b1bf" stroke-width="2"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
 <g class="a33">
-<rect x="20" y="59" width="208" height="46" rx="10" fill="none" stroke="#34d399" stroke-width="2"/>
-</g>
-<g transform="translate(20 15) scale(.93 1)">
-<circle cx="27" cy="62" r="4.5" fill="none" stroke="#a4b1bf" stroke-width="1.7"/>
-<path d="M18 76q0-7 9-7t9 7" stroke="#a4b1bf" stroke-width="1.7" />
+<rect x="21.7" y="60.7" width="204.6" height="42.6" rx="8.5" fill="#161d26" stroke="#34d399" stroke-width="1.8"/>
+<g transform="translate(33.5 72.5) scale(0.7917)" stroke="#34d399" stroke-width="2"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
 </g>
 <g class="a35">
 <text x="65" y="88" font-size="16" fill="#a4b1bf" font-weight="500" text-anchor="start">Full name</text>
 </g>
 <g class="a36">
+<g class="done-a49">
+<rect x="20" y="59" width="208" height="46" rx="10" fill="#212a35"/>
+<path d="M36 82.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2.6" pathLength="1" stroke-dasharray="1 1" class="a49"/>
+</g>
 <g class="a38">
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">A<tspan class="a37" fill="#34d399">|</tspan></text>
 </g>
@@ -442,34 +443,33 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <g class="a48">
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">Alex Morgan<tspan class="a37" fill="#34d399">|</tspan></text>
 </g>
-<path d="M195 83l5 5 10-11" stroke="#66efbf" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" class="a49"/>
 </g>
 </g>
 </g>
 <g transform="translate(315 361.5)">
-<g opacity=".055">
-<rect x="0" y="5" width="248" height="125" rx="18" fill="#030712" stroke="none" stroke-width="1.6"/>
-</g>
 <rect x="0" y="0" width="248" height="125" rx="18" fill="#161d26" stroke="#37424e" stroke-width="2"/>
 <g class="a51">
-<rect x="20" y="20" width="26" height="23" rx="6" fill="#263441" stroke="none" stroke-width="1.6"/>
-<text x="33" y="36.5" font-size="13" fill="#a4b1bf" font-weight="750" text-anchor="middle">02</text>
+<rect x="20" y="17.5" width="28" height="28" rx="8" fill="#212a35"/>
+<g transform="translate(25.3 22.8) scale(0.725)" stroke="#a4b1bf" stroke-width="2"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18ZM6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2M10 6h4M10 10h4M10 14h4M10 18h4"/></g>
 <g class="a50">
-<rect x="20" y="20" width="26" height="23" rx="6" fill="#34d399" stroke="none" stroke-width="1.6"/>
-<text x="33" y="36.5" font-size="13" fill="#042f24" font-weight="750" text-anchor="middle">02</text>
+<rect x="20" y="17.5" width="28" height="28" rx="8" fill="#123b34"/>
+<g transform="translate(25.3 22.8) scale(0.725)" stroke="#66efbf" stroke-width="2"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18ZM6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2M10 6h4M10 10h4M10 14h4M10 18h4"/></g>
 </g>
-<text x="56" y="38" font-size="19" fill="#f0f5fa" font-weight="700" text-anchor="start">Company</text>
-<rect x="20" y="59" width="208" height="46" rx="10" fill="#161d26" stroke="#37424e" stroke-width="1.7"/>
+<text x="58" y="38" font-size="19" fill="#f0f5fa" font-weight="700" text-anchor="start">Company</text>
+<rect x="20" y="59" width="208" height="46" rx="10" fill="#212a35"/>
+<g transform="translate(33.5 72.5) scale(0.7917)" stroke="#a4b1bf" stroke-width="2"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
 <g class="a50">
-<rect x="20" y="59" width="208" height="46" rx="10" fill="none" stroke="#34d399" stroke-width="2"/>
-</g>
-<g transform="translate(20 15) scale(.93 1)">
-<path d="M18 76h19M20 76V58h11v18m0-12h5v12M24 63h3m-3 4h3m-3 4h3" stroke="#a4b1bf" stroke-width="1.6" />
+<rect x="21.7" y="60.7" width="204.6" height="42.6" rx="8.5" fill="#161d26" stroke="#34d399" stroke-width="1.8"/>
+<g transform="translate(33.5 72.5) scale(0.7917)" stroke="#34d399" stroke-width="2"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
 </g>
 <g class="a52">
 <text x="65" y="88" font-size="16" fill="#a4b1bf" font-weight="500" text-anchor="start">Business name</text>
 </g>
 <g class="a53">
+<g class="done-a67">
+<rect x="20" y="59" width="208" height="46" rx="10" fill="#212a35"/>
+<path d="M36 82.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2.6" pathLength="1" stroke-dasharray="1 1" class="a67"/>
+</g>
 <g class="a55">
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">S<tspan class="a54" fill="#34d399">|</tspan></text>
 </g>
@@ -506,30 +506,24 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <g class="a66">
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">Studio North<tspan class="a54" fill="#34d399">|</tspan></text>
 </g>
-<path d="M195 83l5 5 10-11" stroke="#66efbf" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" class="a67"/>
 </g>
 </g>
 </g>
 <g transform="translate(637 361.5)">
-<g opacity=".055">
-<rect x="0" y="5" width="248" height="125" rx="18" fill="#030712" stroke="none" stroke-width="1.6"/>
-</g>
 <rect x="0" y="0" width="248" height="125" rx="18" fill="#161d26" stroke="#37424e" stroke-width="2"/>
 <g class="a69">
-<rect x="20" y="20" width="26" height="23" rx="6" fill="#263441" stroke="none" stroke-width="1.6"/>
-<text x="33" y="36.5" font-size="13" fill="#a4b1bf" font-weight="750" text-anchor="middle">03</text>
+<rect x="20" y="17.5" width="28" height="28" rx="8" fill="#212a35"/>
+<g transform="translate(25.3 22.8) scale(0.725)" stroke="#a4b1bf" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/><circle cx="9" cy="7" r="4"/></g>
 <g class="a68">
-<rect x="20" y="20" width="26" height="23" rx="6" fill="#34d399" stroke="none" stroke-width="1.6"/>
-<text x="33" y="36.5" font-size="13" fill="#042f24" font-weight="750" text-anchor="middle">03</text>
+<rect x="20" y="17.5" width="28" height="28" rx="8" fill="#123b34"/>
+<g transform="translate(25.3 22.8) scale(0.725)" stroke="#66efbf" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/><circle cx="9" cy="7" r="4"/></g>
 </g>
-<text x="56" y="38" font-size="19" fill="#f0f5fa" font-weight="700" text-anchor="start">Members</text>
-<rect x="20" y="59" width="208" height="46" rx="10" fill="#161d26" stroke="#37424e" stroke-width="1.7"/>
+<text x="58" y="38" font-size="19" fill="#f0f5fa" font-weight="700" text-anchor="start">Members</text>
+<rect x="20" y="59" width="208" height="46" rx="10" fill="#212a35"/>
+<g transform="translate(33.5 72.5) scale(0.7917)" stroke="#a4b1bf" stroke-width="2"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
 <g class="a68">
-<rect x="20" y="59" width="208" height="46" rx="10" fill="none" stroke="#34d399" stroke-width="2"/>
-</g>
-<g transform="translate(20 15) scale(.93 1)">
-<circle cx="27" cy="62" r="4.5" fill="none" stroke="#a4b1bf" stroke-width="1.7"/>
-<path d="M18 76q0-7 9-7t9 7" stroke="#a4b1bf" stroke-width="1.7" />
+<rect x="21.7" y="60.7" width="204.6" height="42.6" rx="8.5" fill="#161d26" stroke="#34d399" stroke-width="1.8"/>
+<g transform="translate(33.5 72.5) scale(0.7917)" stroke="#34d399" stroke-width="2"><path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7M9 7v10"/></g>
 </g>
 <g class="a70">
 <text x="65" y="88" font-size="16" fill="#a4b1bf" font-weight="500" text-anchor="start">Member name</text>
@@ -541,6 +535,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="226" y="37" font-size="15" fill="#66efbf" font-weight="700" text-anchor="end">1 / 3</text>
 </g>
 <g class="a73">
+<g class="done-a84">
+<rect x="20" y="59" width="208" height="46" rx="10" fill="#212a35"/>
+<path d="M36 82.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2.6" pathLength="1" stroke-dasharray="1 1" class="a84"/>
+</g>
 <g class="a74">
 <g class="a76">
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">M<tspan class="a75" fill="#34d399">|</tspan></text>
@@ -567,7 +565,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">Mia Chen<tspan class="a75" fill="#34d399">|</tspan></text>
 </g>
 </g>
-<path d="M195 83l5 5 10-11" stroke="#66efbf" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" class="a84"/>
 </g>
 <g class="a85">
 <g class="a86">
@@ -576,6 +573,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="226" y="37" font-size="15" fill="#66efbf" font-weight="700" text-anchor="end">2 / 3</text>
 </g>
 <g class="a87">
+<g class="done-a98">
+<rect x="20" y="59" width="208" height="46" rx="10" fill="#212a35"/>
+<path d="M36 82.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2.6" pathLength="1" stroke-dasharray="1 1" class="a98"/>
+</g>
 <g class="a88">
 <g class="a90">
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">L<tspan class="a89" fill="#34d399">|</tspan></text>
@@ -602,7 +603,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">Leo Park<tspan class="a89" fill="#34d399">|</tspan></text>
 </g>
 </g>
-<path d="M195 83l5 5 10-11" stroke="#66efbf" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" class="a98"/>
 </g>
 <g class="a99">
 <g class="a100">
@@ -611,6 +611,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="226" y="37" font-size="15" fill="#66efbf" font-weight="700" text-anchor="end">3 / 3</text>
 </g>
 <g class="a101">
+<g class="done-a114">
+<rect x="20" y="59" width="208" height="46" rx="10" fill="#212a35"/>
+<path d="M36 82.5l4.5 4.5 9-10" stroke="#34d399" stroke-width="2.6" pathLength="1" stroke-dasharray="1 1" class="a114"/>
+</g>
 <g class="a102">
 <g class="a104">
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">S<tspan class="a103" fill="#34d399">|</tspan></text>
@@ -643,12 +647,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="65" y="88" font-size="16" fill="#f0f5fa" font-weight="550" text-anchor="start">Sam Rivera<tspan class="a103" fill="#34d399">|</tspan></text>
 </g>
 </g>
-<path d="M195 83l5 5 10-11" stroke="#66efbf" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" class="a114"/>
 </g>
 </g>
-</g>
-<g opacity=".055">
-<rect x="996" y="185.5" width="234" height="173" rx="18" fill="#030712" stroke="none" stroke-width="1.6"/>
 </g>
 <rect x="996" y="180.5" width="234" height="173" rx="18" fill="#161d26" stroke="#37424e" stroke-width="2"/>
 <g class="a119">
