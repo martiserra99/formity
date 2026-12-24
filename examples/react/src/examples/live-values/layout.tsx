@@ -68,7 +68,7 @@ export function Layout({
               <dt className="text-muted group-last:font-medium group-last:text-ink">
                 {row.label}
               </dt>
-              <dd className="min-w-0 text-right wrap-break-word text-ink tabular-nums group-last:text-lg/6 group-last:font-semibold group-last:text-accent-text">
+              <dd className="min-w-0 text-right font-medium wrap-break-word text-ink tabular-nums group-last:text-lg/6 group-last:font-semibold group-last:text-accent-text">
                 {row.value === "" ? "—" : row.value}
               </dd>
             </div>

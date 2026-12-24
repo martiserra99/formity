@@ -11,7 +11,7 @@
   --font-mono: "Fira Code", Menlo, monospace;
 
   --color-canvas: #fff;
-  --color-dot: #e3e7ea;
+  --color-dot: #91919a;
   --color-surface: #fff;
   --color-line: #d8dfe4;
   --color-control: #cbd3da;
@@ -38,7 +38,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --color-canvas: #0d1117;
-    --color-dot: #333b45;
+    --color-dot: #555;
     --color-surface: #161d26;
     --color-line: #37424e;
     --color-control: #53606e;

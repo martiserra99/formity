@@ -44,12 +44,12 @@ input[type="number"] {
   scrollbar-width: none; /* Firefox */
 }
 
-/* The pattern of dots behind the cards. */
+/* The pattern of dots behind the cards, like the one of React Flow. */
 .dots {
   background-image: radial-gradient(
-    circle at 10px 5px,
-    var(--color-dot) 1px,
-    transparent 1.5px
+    circle at 10.5px 10.5px,
+    var(--color-dot) 0.25px,
+    transparent 0.75px
   );
   background-size: 20px 20px;
 }

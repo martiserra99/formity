@@ -35,7 +35,7 @@ export function Review({
                   aria-label={`Edit ${item.title}`}
                   disabled={pending}
                   onClick={item.onEdit}
-                  className="-mr-2.5 flex h-8 cursor-pointer items-center gap-2 rounded-md px-2.5 text-sm font-medium text-accent-text hover:bg-tint focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-text disabled:pointer-events-none disabled:opacity-40"
+                  className="-mr-2.5 flex h-8 cursor-pointer items-center gap-2 rounded-md px-2.5 text-sm font-semibold text-accent-text hover:bg-tint focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-text disabled:pointer-events-none disabled:opacity-40"
                 >
                   <Pencil />
                   Edit
@@ -48,7 +48,7 @@ export function Review({
                     className="grid grid-cols-[110px_1fr] gap-4 text-sm"
                   >
                     <dt className="text-muted">{row.label}</dt>
-                    <dd className="min-w-0 wrap-break-word text-ink">
+                    <dd className="min-w-0 font-medium wrap-break-word text-ink">
                       {row.value}
                     </dd>
                   </div>
