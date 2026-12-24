@@ -45,10 +45,10 @@ export function Layout({
     },
   ];
   return (
-    <div className="flex flex-col gap-7.5 sm:flex-row sm:items-start">
+    <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
       <div className="flex min-w-0 flex-1">{children}</div>
-      <aside className="shrink-0 rounded-[14px] border-2 border-line px-5 py-4 sm:w-64.5">
-        <h3 className="mb-3 text-[21px]/7 font-bold text-ink">Summary</h3>
+      <aside className="shrink-0 rounded-lg border border-line p-4 sm:w-52">
+        <h3 className="mb-3 text-sm font-semibold text-ink">Summary</h3>
         <RadioCards
           label="Billing"
           options={[
@@ -63,12 +63,12 @@ export function Layout({
           {rows.map((row) => (
             <div
               key={row.label}
-              className="group flex items-baseline justify-between gap-4 text-lg/6 last:mt-1 last:border-t last:border-line last:pt-3"
+              className="group flex items-baseline justify-between gap-4 text-sm last:mt-1 last:border-t last:border-line last:pt-3"
             >
-              <dt className="font-medium text-muted group-last:font-bold group-last:text-ink">
+              <dt className="text-muted group-last:font-medium group-last:text-ink">
                 {row.label}
               </dt>
-              <dd className="min-w-0 text-right font-[650] wrap-break-word text-ink tabular-nums group-last:text-[23px]/7 group-last:font-bold group-last:text-accent-text">
+              <dd className="min-w-0 text-right wrap-break-word text-ink tabular-nums group-last:text-lg/6 group-last:font-semibold group-last:text-accent-text">
                 {row.value === "" ? "—" : row.value}
               </dd>
             </div>

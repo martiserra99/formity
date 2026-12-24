@@ -8,7 +8,7 @@ import { Check } from "../../icons";
 import { errorVariants } from "./classes";
 
 const itemVariants = cva(
-  "group flex h-16.75 w-full cursor-pointer items-center gap-3 rounded-[11px] border-2 bg-surface px-4 text-xl font-semibold text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-text data-[state=on]:border-accent-strong data-[state=on]:bg-tint",
+  "group flex h-11 w-full cursor-pointer items-center gap-2.5 rounded-lg border bg-surface px-3 text-sm text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-text data-[state=on]:border-accent-strong data-[state=on]:bg-tint",
   {
     variants: {
       error: {
@@ -42,11 +42,8 @@ export function MultiSelectView({
       control={control}
       name={name}
       render={({ field }) => (
-        <div className="flex flex-col gap-2">
-          <Label.Root
-            id={id}
-            className="block text-[17px]/6 font-semibold text-muted"
-          >
+        <div className="flex flex-col gap-1.5">
+          <Label.Root id={id} className="block text-sm font-medium text-muted">
             {label}
             {optional && <span className="font-normal"> — optional</span>}
           </Label.Root>
@@ -57,7 +54,7 @@ export function MultiSelectView({
             aria-describedby={error ? errorId : undefined}
             value={field.value}
             onValueChange={field.onChange}
-            className="grid w-full gap-4 sm:grid-cols-2"
+            className="grid w-full gap-2.5 sm:grid-cols-2"
           >
             {options.map((option) => (
               <ToggleGroup.Item
@@ -65,7 +62,7 @@ export function MultiSelectView({
                 value={option.value}
                 className={itemVariants({ error: Boolean(error) })}
               >
-                <span className="flex size-5.5 shrink-0 items-center justify-center rounded-full border-2 border-control bg-surface text-transparent group-data-[state=on]:border-accent group-data-[state=on]:bg-accent group-data-[state=on]:text-on-accent">
+                <span className="flex size-4.5 shrink-0 items-center justify-center rounded-full border border-control bg-surface text-transparent group-data-[state=on]:border-accent group-data-[state=on]:bg-accent group-data-[state=on]:text-on-accent">
                   <Check />
                 </span>
                 {option.label}

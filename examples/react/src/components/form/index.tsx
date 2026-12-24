@@ -80,7 +80,7 @@ export function Form<T extends Record<string, unknown>>({
   return (
     <form
       onSubmit={form.handleSubmit(submit)}
-      className="mx-auto w-full max-w-118"
+      className="mx-auto w-full max-w-100"
       autoComplete="off"
     >
       <FormProvider {...form}>
@@ -94,7 +94,7 @@ export function Form<T extends Record<string, unknown>>({
           {error && (
             <p
               role="alert"
-              className="mb-5 rounded-[10px] border-2 border-danger px-3.5 py-2 text-[17px] font-medium text-danger"
+              className="mb-5 rounded-lg border border-danger px-3 py-2 text-sm text-danger"
             >
               {error.message}
             </p>
@@ -122,7 +122,7 @@ export function Form<T extends Record<string, unknown>>({
             </Button>
           </div>
           {extraButtons.length > 0 && (
-            <div className="mt-6 flex flex-wrap gap-2.5 border-t border-line pt-6">
+            <div className="mt-5 flex flex-wrap gap-2 border-t border-line pt-5">
               {extraButtons.map((button) => (
                 <Button
                   key={button.label}

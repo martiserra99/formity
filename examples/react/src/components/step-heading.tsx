@@ -11,7 +11,7 @@ export function StepHeading({ children }: { children: string }) {
     <h2
       ref={ref}
       tabIndex={-1}
-      className={"text-[23px]/7 font-bold text-balance text-ink outline-none"}
+      className={"text-lg/6 font-semibold text-balance text-ink outline-none"}
     >
       {children}
     </h2>

@@ -78,7 +78,7 @@ export default function StateExample() {
       {warning && (
         <p
           role="status"
-          className="mx-auto mb-6 max-w-118 text-[17px] font-medium text-warning"
+          className="mx-auto mb-6 max-w-100 text-sm text-warning"
         >
           {warning}
         </p>

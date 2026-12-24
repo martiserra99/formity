@@ -22,10 +22,10 @@ export function Layout({
 }: LayoutProps) {
   const count = completed(values);
   return (
-    <div className="flex flex-col gap-6 sm:flex-row sm:gap-7.5">
+    <div className="flex flex-col gap-6 sm:flex-row sm:gap-6">
       <nav
         aria-label="Steps"
-        className="flex shrink-0 flex-col gap-2 border-b border-line pb-6 sm:w-52 sm:border-r sm:border-b-0 sm:pr-6 sm:pb-0"
+        className="flex shrink-0 flex-col gap-1 border-b border-line pb-6 sm:w-44 sm:border-r sm:border-b-0 sm:pr-5 sm:pb-0"
       >
         {steps.map((step, index) => (
           <StepButton

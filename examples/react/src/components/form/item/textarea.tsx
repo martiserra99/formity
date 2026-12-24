@@ -24,10 +24,10 @@ export function TextareaView({ name, label, placeholder, optional }: Textarea) {
       control={control}
       name={name}
       render={({ field }) => (
-        <div className="flex flex-col gap-2">
+        <div className="flex flex-col gap-1.5">
           <Label.Root
             htmlFor={id}
-            className="block text-[17px]/6 font-semibold text-muted"
+            className="block text-sm font-medium text-muted"
           >
             {label}
             {optional && <span className="font-normal"> — optional</span>}
@@ -39,7 +39,7 @@ export function TextareaView({ name, label, placeholder, optional }: Textarea) {
             placeholder={placeholder}
             className={cn(
               inputVariants({ error: Boolean(error) }),
-              "block min-h-28 resize-y",
+              "block min-h-24 resize-y",
             )}
             {...field}
           />

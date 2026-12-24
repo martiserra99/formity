@@ -22,10 +22,10 @@ export function NumberView({ name, label, placeholder, optional }: Number) {
       control={control}
       name={name}
       render={({ field }) => (
-        <div className="flex flex-col gap-2">
+        <div className="flex flex-col gap-1.5">
           <Label.Root
             htmlFor={id}
-            className="block text-[17px]/6 font-semibold text-muted"
+            className="block text-sm font-medium text-muted"
           >
             {label}
             {optional && <span className="font-normal"> — optional</span>}

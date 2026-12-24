@@ -33,10 +33,10 @@ export function SelectView({
       control={control}
       name={name}
       render={({ field }) => (
-        <div className="flex flex-col gap-2">
+        <div className="flex flex-col gap-1.5">
           <Label.Root
             htmlFor={id}
-            className="block text-[17px]/6 font-semibold text-muted"
+            className="block text-sm font-medium text-muted"
           >
             {label}
             {optional && <span className="font-normal"> — optional</span>}
@@ -55,7 +55,7 @@ export function SelectView({
               <RadixSelect.Value placeholder={placeholder} />
               <RadixSelect.Icon asChild>
                 <ChevronDown
-                  size={18}
+                  size={16}
                   className="shrink-0 text-muted group-data-[state=open]:rotate-180"
                 />
               </RadixSelect.Icon>
@@ -64,14 +64,14 @@ export function SelectView({
               <RadixSelect.Content
                 position="popper"
                 sideOffset={4}
-                className="z-50 w-(--radix-select-trigger-width) overflow-hidden rounded-[14px] border-2 border-line bg-surface shadow-card"
+                className="z-50 w-(--radix-select-trigger-width) overflow-hidden rounded-lg border border-line bg-surface"
               >
-                <RadixSelect.Viewport className="p-1.5">
+                <RadixSelect.Viewport className="p-1">
                   {options.map((option) => (
                     <RadixSelect.Item
                       key={option.value}
                       value={option.value}
-                      className="relative flex cursor-pointer items-center rounded-lg px-3 py-2 text-[17px] font-[550] text-ink outline-none select-none data-disabled:pointer-events-none data-disabled:text-muted data-highlighted:bg-tint data-highlighted:text-accent-text"
+                      className="relative flex cursor-pointer items-center rounded-md px-2.5 py-1.5 text-sm text-ink outline-none select-none data-disabled:pointer-events-none data-disabled:text-muted data-highlighted:bg-tint data-highlighted:text-accent-text"
                     >
                       <RadixSelect.ItemText>
                         {option.label}
