@@ -162,23 +162,34 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @keyframes radio0{0%{opacity:1}31.5625%{opacity:1}33.5625%{opacity:0}83.9375%{opacity:0}85.9375%{opacity:1}100%{opacity:1}} .radio0{opacity:0;animation:radio0 16s ease-in-out infinite}
 @keyframes radio1{0%{opacity:0}33.9375%{opacity:0}35.9375%{opacity:1}81.5625%{opacity:1}83.5625%{opacity:0}100%{opacity:0}} .radio1{opacity:0;animation:radio1 16s ease-in-out infinite}
 @keyframes savePlan{0%{opacity:0}40.6875%{opacity:0}42.0625%{opacity:1}43.6875%{opacity:0}90.6875%{opacity:0}92.0625%{opacity:1}93.6875%{opacity:0}100%{opacity:0}} .savePlan{opacity:0;animation:savePlan 16s ease-in-out infinite}
-@keyframes plans{0%{opacity:1}18.75%{opacity:1}20.75%{opacity:0}46.125%{opacity:0}48.125%{opacity:1}68.75%{opacity:1}70.75%{opacity:0}96.125%{opacity:0}98.125%{opacity:1}100%{opacity:1}} .plans{opacity:0;animation:plans 16s ease-in-out infinite}
-@keyframes team{0%{opacity:0}21.125%{opacity:0}23.125%{opacity:1}43.75%{opacity:1}45.75%{opacity:0}71.125%{opacity:0}73.125%{opacity:1}93.75%{opacity:1}95.75%{opacity:0}100%{opacity:0}} .team{opacity:1;animation:team 16s ease-in-out infinite}
-@keyframes nextPlan{0%{opacity:0}15.6875%{opacity:0}17.0625%{opacity:1}18.6875%{opacity:0}65.6875%{opacity:0}67.0625%{opacity:1}68.6875%{opacity:0}100%{opacity:0}} .nextPlan{opacity:0;animation:nextPlan 16s ease-in-out infinite}
-@keyframes back{0%{opacity:0}40.6875%{opacity:0}42.0625%{opacity:1}43.6875%{opacity:0}90.6875%{opacity:0}92.0625%{opacity:1}93.6875%{opacity:0}100%{opacity:0}} .back{opacity:0;animation:back 16s ease-in-out infinite}
-@keyframes addSeat{0%{opacity:0}30.8125%{opacity:0}32.1875%{opacity:1}33.8125%{opacity:0}36.125%{opacity:0}37.5%{opacity:1}39.125%{opacity:0}100%{opacity:0}} .addSeat{opacity:0;animation:addSeat 16s ease-in-out infinite}
-@keyframes removeSeat{0%{opacity:0}80.8125%{opacity:0}82.1875%{opacity:1}83.8125%{opacity:0}86.125%{opacity:0}87.5%{opacity:1}89.125%{opacity:0}100%{opacity:0}} .removeSeat{opacity:0;animation:removeSeat 16s ease-in-out infinite}
-@keyframes choice0{0.00000000%{opacity:1}10.12500000%{opacity:1}12.12500000%{opacity:0}62.50000000%{opacity:0}64.50000000%{opacity:1}100.00000000%{opacity:1}} .choice0{opacity:0;animation:choice0 16s ease-in-out infinite}
-@keyframes choice1{0.00000000%{opacity:0}12.50000000%{opacity:0}14.50000000%{opacity:1}60.12500000%{opacity:1}62.12500000%{opacity:0}100.00000000%{opacity:0}} .choice1{opacity:1;animation:choice1 16s ease-in-out infinite}
-@keyframes count1{0%{visibility:visible}12.5%{visibility:visible}32.1875%{visibility:hidden}37.5%{visibility:hidden}62.5%{visibility:hidden}82.1875%{visibility:hidden}87.5%{visibility:visible}100%{visibility:visible}} .count1{visibility:hidden;animation:count1 16s steps(1,end) infinite}
-@keyframes count2{0%{visibility:hidden}12.5%{visibility:hidden}32.1875%{visibility:visible}37.5%{visibility:hidden}62.5%{visibility:hidden}82.1875%{visibility:visible}87.5%{visibility:hidden}100%{visibility:hidden}} .count2{visibility:hidden;animation:count2 16s steps(1,end) infinite}
-@keyframes count3{0%{visibility:hidden}12.5%{visibility:hidden}32.1875%{visibility:hidden}37.5%{visibility:visible}62.5%{visibility:visible}82.1875%{visibility:hidden}87.5%{visibility:hidden}100%{visibility:hidden}} .count3{visibility:visible;animation:count3 16s steps(1,end) infinite}
-@keyframes order0{0%{visibility:visible}12.5%{visibility:hidden}32.1875%{visibility:hidden}37.5%{visibility:hidden}62.5%{visibility:hidden}82.1875%{visibility:hidden}87.5%{visibility:visible}100%{visibility:visible}} .order0{visibility:hidden;animation:order0 16s steps(1,end) infinite}
-@keyframes order1{0%{visibility:hidden}12.5%{visibility:visible}32.1875%{visibility:hidden}37.5%{visibility:hidden}62.5%{visibility:hidden}82.1875%{visibility:hidden}87.5%{visibility:hidden}100%{visibility:hidden}} .order1{visibility:hidden;animation:order1 16s steps(1,end) infinite}
-@keyframes order2{0%{visibility:hidden}12.5%{visibility:hidden}32.1875%{visibility:visible}37.5%{visibility:hidden}62.5%{visibility:hidden}82.1875%{visibility:hidden}87.5%{visibility:hidden}100%{visibility:hidden}} .order2{visibility:hidden;animation:order2 16s steps(1,end) infinite}
-@keyframes order3{0%{visibility:hidden}12.5%{visibility:hidden}32.1875%{visibility:hidden}37.5%{visibility:visible}62.5%{visibility:hidden}82.1875%{visibility:hidden}87.5%{visibility:hidden}100%{visibility:hidden}} .order3{visibility:visible;animation:order3 16s steps(1,end) infinite}
-@keyframes order4{0%{visibility:hidden}12.5%{visibility:hidden}32.1875%{visibility:hidden}37.5%{visibility:hidden}62.5%{visibility:visible}82.1875%{visibility:hidden}87.5%{visibility:hidden}100%{visibility:hidden}} .order4{visibility:hidden;animation:order4 16s steps(1,end) infinite}
-@keyframes order5{0%{visibility:hidden}12.5%{visibility:hidden}32.1875%{visibility:hidden}37.5%{visibility:hidden}62.5%{visibility:hidden}82.1875%{visibility:visible}87.5%{visibility:hidden}100%{visibility:hidden}} .order5{visibility:hidden;animation:order5 16s steps(1,end) infinite}
+@keyframes live0{0.0000%{opacity:1;transform:translateX(0px)}18.0328%{opacity:1;transform:translateX(0px)}20.0820%{opacity:0;transform:translateX(-16px)}47.5410%{opacity:0;transform:translateX(-16px)}50.0000%{opacity:1;transform:translateX(0px)}68.0328%{opacity:1;transform:translateX(0px)}70.0820%{opacity:0;transform:translateX(-16px)}97.5410%{opacity:0;transform:translateX(-16px)}100.0000%{opacity:1;transform:translateX(0px)}} .live0{opacity:1;transform:translateX(0px);animation:live0 12.2s ease-in-out infinite}
+@keyframes live1{0.0000%{opacity:0;transform:translateX(16px)}20.4918%{opacity:0;transform:translateX(16px)}22.9508%{opacity:1;transform:translateX(0px)}45.0820%{opacity:1;transform:translateX(0px)}47.1311%{opacity:0;transform:translateX(16px)}70.4918%{opacity:0;transform:translateX(16px)}72.9508%{opacity:1;transform:translateX(0px)}95.0820%{opacity:1;transform:translateX(0px)}97.1311%{opacity:0;transform:translateX(16px)}100.0000%{opacity:0;transform:translateX(16px)}} .live1{opacity:0;transform:translateX(16px);animation:live1 12.2s ease-in-out infinite}
+@keyframes live2{0.0000%{opacity:1}7.7869%{opacity:1}9.4262%{opacity:0}57.7869%{opacity:0}59.4262%{opacity:1}100.0000%{opacity:1}} .live2{opacity:1;animation:live2 12.2s linear infinite}
+@keyframes live3{0.0000%{opacity:0}7.7869%{opacity:0}9.4262%{opacity:1}57.7869%{opacity:1}59.4262%{opacity:0}100.0000%{opacity:0}} .live3{opacity:0;animation:live3 12.2s linear infinite}
+@keyframes live4{0.0000%{transform:scale(1)}57.3770%{transform:scale(1)}58.3607%{transform:scale(0.97)}60.0000%{transform:scale(1)}100.0000%{transform:scale(1)}} .live4{transform:scale(1);animation:live4 12.2s ease-in-out infinite}
+@keyframes live5{0.0000%{transform:scale(1)}7.3770%{transform:scale(1)}8.3607%{transform:scale(0.97)}10.0000%{transform:scale(1)}100.0000%{transform:scale(1)}} .live5{transform:scale(1);animation:live5 12.2s ease-in-out infinite}
+@keyframes live6{0.0000%{opacity:0}15.5738%{opacity:0}16.5574%{opacity:1}18.3607%{opacity:0}65.5738%{opacity:0}66.5574%{opacity:1}68.3607%{opacity:0}100.0000%{opacity:0}} .live6{opacity:0;animation:live6 12.2s ease-in-out infinite}
+@keyframes live7{0.0000%{transform:scale(1)}15.5738%{transform:scale(1)}16.5574%{transform:scale(0.96)}18.1967%{transform:scale(1)}65.5738%{transform:scale(1)}66.5574%{transform:scale(0.96)}68.1967%{transform:scale(1)}100.0000%{transform:scale(1)}} .live7{transform:scale(1);animation:live7 12.2s ease-in-out infinite}
+@keyframes live8{0.0000%{transform:scale(1)}78.6885%{transform:scale(1)}79.6721%{transform:scale(0.94)}81.3115%{transform:scale(1)}84.4262%{transform:scale(1)}85.4098%{transform:scale(0.94)}87.0492%{transform:scale(1)}100.0000%{transform:scale(1)}} .live8{transform:scale(1);animation:live8 12.2s ease-in-out infinite}
+@keyframes live9{0.0000%{opacity:0}78.6885%{opacity:0}79.6721%{opacity:1}81.4754%{opacity:0}84.4262%{opacity:0}85.4098%{opacity:1}87.2131%{opacity:0}100.0000%{opacity:0}} .live9{opacity:0;animation:live9 12.2s ease-in-out infinite}
+@keyframes live10{0.0000%{transform:scale(1)}28.6885%{transform:scale(1)}29.6721%{transform:scale(0.94)}31.3115%{transform:scale(1)}34.4262%{transform:scale(1)}35.4098%{transform:scale(0.94)}37.0492%{transform:scale(1)}100.0000%{transform:scale(1)}} .live10{transform:scale(1);animation:live10 12.2s ease-in-out infinite}
+@keyframes live11{0.0000%{opacity:0}28.6885%{opacity:0}29.6721%{opacity:1}31.4754%{opacity:0}34.4262%{opacity:0}35.4098%{opacity:1}37.2131%{opacity:0}100.0000%{opacity:0}} .live11{opacity:0;animation:live11 12.2s ease-in-out infinite}
+@keyframes live12{0.0000%{opacity:1}29.5082%{opacity:0}35.2459%{opacity:0}79.5082%{opacity:0}85.2459%{opacity:1}100.0000%{opacity:1}} .live12{opacity:1;animation:live12 12.2s steps(1,end) infinite}
+@keyframes live13{0.0000%{opacity:0}29.5082%{opacity:1}35.2459%{opacity:0}79.5082%{opacity:1}85.2459%{opacity:0}100.0000%{opacity:0}} .live13{opacity:0;animation:live13 12.2s steps(1,end) infinite}
+@keyframes live14{0.0000%{opacity:0}29.5082%{opacity:0}35.2459%{opacity:1}79.5082%{opacity:0}85.2459%{opacity:0}100.0000%{opacity:0}} .live14{opacity:0;animation:live14 12.2s steps(1,end) infinite}
+@keyframes live15{0.0000%{transform:scale(1)}42.6230%{transform:scale(1)}43.6066%{transform:scale(0.96)}45.2459%{transform:scale(1)}92.6230%{transform:scale(1)}93.6066%{transform:scale(0.96)}95.2459%{transform:scale(1)}100.0000%{transform:scale(1)}} .live15{transform:scale(1);animation:live15 12.2s ease-in-out infinite}
+@keyframes live16{0.0000%{opacity:0}42.6230%{opacity:0}43.6066%{opacity:1}45.4098%{opacity:0}92.6230%{opacity:0}93.6066%{opacity:1}95.4098%{opacity:0}100.0000%{opacity:0}} .live16{opacity:0;animation:live16 12.2s ease-in-out infinite}
+@keyframes live17{0.0000%{opacity:1}8.1967%{opacity:0}58.1967%{opacity:1}100.0000%{opacity:1}} .live17{opacity:1;animation:live17 12.2s steps(1,end) infinite}
+@keyframes live18{0.0000%{opacity:0}8.1967%{opacity:1}58.1967%{opacity:0}100.0000%{opacity:0}} .live18{opacity:0;animation:live18 12.2s steps(1,end) infinite}
+@keyframes live19{0.0000%{opacity:1}29.5082%{opacity:0}35.2459%{opacity:0}79.5082%{opacity:0}85.2459%{opacity:1}100.0000%{opacity:1}} .live19{opacity:1;animation:live19 12.2s steps(1,end) infinite}
+@keyframes live20{0.0000%{opacity:0}29.5082%{opacity:1}35.2459%{opacity:0}79.5082%{opacity:1}85.2459%{opacity:0}100.0000%{opacity:0}} .live20{opacity:0;animation:live20 12.2s steps(1,end) infinite}
+@keyframes live21{0.0000%{opacity:0}29.5082%{opacity:0}35.2459%{opacity:1}79.5082%{opacity:0}85.2459%{opacity:0}100.0000%{opacity:0}} .live21{opacity:0;animation:live21 12.2s steps(1,end) infinite}
+@keyframes live22{0.0000%{opacity:1}8.1967%{opacity:0}29.5082%{opacity:0}35.2459%{opacity:0}58.1967%{opacity:0}79.5082%{opacity:0}85.2459%{opacity:1}100.0000%{opacity:1}} .live22{opacity:1;animation:live22 12.2s steps(1,end) infinite}
+@keyframes live23{0.0000%{opacity:0}8.1967%{opacity:1}29.5082%{opacity:0}35.2459%{opacity:0}58.1967%{opacity:0}79.5082%{opacity:0}85.2459%{opacity:0}100.0000%{opacity:0}} .live23{opacity:0;animation:live23 12.2s steps(1,end) infinite}
+@keyframes live24{0.0000%{opacity:0}8.1967%{opacity:0}29.5082%{opacity:1}35.2459%{opacity:0}58.1967%{opacity:0}79.5082%{opacity:0}85.2459%{opacity:0}100.0000%{opacity:0}} .live24{opacity:0;animation:live24 12.2s steps(1,end) infinite}
+@keyframes live25{0.0000%{opacity:0}8.1967%{opacity:0}29.5082%{opacity:0}35.2459%{opacity:1}58.1967%{opacity:0}79.5082%{opacity:0}85.2459%{opacity:0}100.0000%{opacity:0}} .live25{opacity:0;animation:live25 12.2s steps(1,end) infinite}
+@keyframes live26{0.0000%{opacity:0}8.1967%{opacity:0}29.5082%{opacity:0}35.2459%{opacity:0}58.1967%{opacity:1}79.5082%{opacity:0}85.2459%{opacity:0}100.0000%{opacity:0}} .live26{opacity:0;animation:live26 12.2s steps(1,end) infinite}
+@keyframes live27{0.0000%{opacity:0}8.1967%{opacity:0}29.5082%{opacity:0}35.2459%{opacity:0}58.1967%{opacity:0}79.5082%{opacity:1}85.2459%{opacity:0}100.0000%{opacity:0}} .live27{opacity:0;animation:live27 12.2s steps(1,end) infinite}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="5" r="1.25" fill="#e3e7ea"/></pattern></defs>
 <rect x="0" y="0" width="1334" height="800" rx="0" fill="#fff" stroke="none" stroke-width="1.6"/>
@@ -483,24 +494,28 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <path d="M531 299h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
 <g class="editPlan">
-<text x="56" y="158" font-size="22" fill="#08121c" font-weight="600" text-anchor="start">Choose your plan</text>
-<rect x="56" y="183" width="247" height="67" rx="11" fill="#f1f4f6"/>
-<circle cx="83" cy="216" r="9" fill="#fff" stroke="#cbd3da" stroke-width="1.8"/>
-<text x="104" y="223" font-size="20" fill="#637181" font-weight="540" text-anchor="start">Starter</text>
+<text x="56" y="155" font-size="22" fill="#08121c" font-weight="600" text-anchor="start">Choose your plan</text>
+<rect x="56" y="171" width="510" height="40" rx="10" fill="#f1f4f6"/>
+<circle cx="81" cy="191" r="9" fill="#fff" stroke="#cbd3da" stroke-width="1.8"/>
+<text x="104" y="197" font-size="18" fill="#637181" font-weight="550" text-anchor="start">Starter</text>
+<text x="550" y="197" font-size="17" fill="#637181" font-weight="500" text-anchor="end">$10/mo</text>
 <g class="radio0">
-<rect x="56" y="183" width="247" height="67" rx="11" fill="#e1fcf2"/>
-<circle cx="83" cy="216" r="10" fill="#10b981"/>
-<path d="M78.7 216.3l3 3 5.6-6.2" stroke="#fff" stroke-width="2.2"/>
-<text x="104" y="223" font-size="20" fill="#007e5a" font-weight="540" text-anchor="start">Starter</text>
+<rect x="56" y="171" width="510" height="40" rx="10" fill="#e1fcf2"/>
+<circle cx="81" cy="191" r="10" fill="#10b981"/>
+<path d="M76.7 191.3l3 3 5.6-6.2" stroke="#fff" stroke-width="2.2"/>
+<text x="104" y="197" font-size="18" fill="#007e5a" font-weight="550" text-anchor="start">Starter</text>
+<text x="550" y="197" font-size="17" fill="#007e5a" font-weight="500" text-anchor="end">$10/mo</text>
 </g>
-<rect x="319" y="183" width="247" height="67" rx="11" fill="#f1f4f6"/>
-<circle cx="346" cy="216" r="9" fill="#fff" stroke="#cbd3da" stroke-width="1.8"/>
-<text x="367" y="223" font-size="20" fill="#637181" font-weight="540" text-anchor="start">Pro</text>
+<rect x="56" y="219" width="510" height="40" rx="10" fill="#f1f4f6"/>
+<circle cx="81" cy="239" r="9" fill="#fff" stroke="#cbd3da" stroke-width="1.8"/>
+<text x="104" y="245" font-size="18" fill="#637181" font-weight="550" text-anchor="start">Pro</text>
+<text x="550" y="245" font-size="17" fill="#637181" font-weight="500" text-anchor="end">$25/mo</text>
 <g class="radio1">
-<rect x="319" y="183" width="247" height="67" rx="11" fill="#e1fcf2"/>
-<circle cx="346" cy="216" r="10" fill="#10b981"/>
-<path d="M341.7 216.3l3 3 5.6-6.2" stroke="#fff" stroke-width="2.2"/>
-<text x="367" y="223" font-size="20" fill="#007e5a" font-weight="540" text-anchor="start">Pro</text>
+<rect x="56" y="219" width="510" height="40" rx="10" fill="#e1fcf2"/>
+<circle cx="81" cy="239" r="10" fill="#10b981"/>
+<path d="M76.7 239.3l3 3 5.6-6.2" stroke="#fff" stroke-width="2.2"/>
+<text x="104" y="245" font-size="18" fill="#007e5a" font-weight="550" text-anchor="start">Pro</text>
+<text x="550" y="245" font-size="17" fill="#007e5a" font-weight="500" text-anchor="end">$25/mo</text>
 </g>
 <rect x="403" y="278" width="163" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
 <g class="savePlan">
@@ -516,106 +531,138 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text x="69" y="45" font-size="24" fill="#08121c" font-weight="600" text-anchor="start">Live values</text>
 <text x="25" y="82" font-size="18" fill="#637181" font-weight="450" text-anchor="start">Keep a live order summary across steps.</text>
 <path d="M25 105H597" stroke="#d8dfe4" stroke-width="1.3"/>
-<g class="plans">
-<text x="34" y="155" font-size="22" fill="#08121c" font-weight="600" text-anchor="start">Choose a plan</text>
-<text x="302" y="155" font-size="17" fill="#637181" font-weight="540" text-anchor="end">1 / 2</text>
-<rect x="34" y="171" width="268" height="43" rx="9" fill="#f1f4f6"/>
-<circle cx="56" cy="192.5" r="9" fill="#fff" stroke="#cbd3da" stroke-width="1.8"/>
-<text x="78" y="199" font-size="18" fill="#637181" font-weight="550" text-anchor="start">Starter</text>
-<text x="287" y="199" font-size="17" fill="#637181" font-weight="500" text-anchor="end">$10/mo</text>
-<g class="choice0">
-<rect x="34" y="171" width="268" height="43" rx="9" fill="#e1fcf2"/>
-<circle cx="56" cy="192.5" r="10" fill="#10b981"/>
-<path d="M51.7 192.8l3 3 5.6-6.2" stroke="#fff" stroke-width="2.2"/>
-<text x="78" y="199" font-size="18" fill="#007e5a" font-weight="550" text-anchor="start">Starter</text>
-<text x="287" y="199" font-size="17" fill="#007e5a" font-weight="500" text-anchor="end">$10/mo</text>
+<path d="M311 133V326" stroke="#d8dfe4" stroke-width="1.5"/>
+<g class="live0">
+<text x="34" y="152" font-size="22" fill="#08121c" font-weight="600" text-anchor="start">Choose a plan</text>
+<rect x="240" y="132" width="48" height="26" rx="7" fill="#e1fcf2"/>
+<text x="264" y="150" font-size="15" fill="#007e5a" font-weight="550" text-anchor="middle">1 / 2</text>
+<g transform="translate(161 193)">
+<g class="live4">
+<rect x="-127" y="-22" width="254" height="44" rx="10" fill="#f1f4f6"/>
+<circle cx="-104" cy="0" r="9" fill="#fff" stroke="#cbd3da" stroke-width="1.8"/>
+<text x="-84" y="6" font-size="18" fill="#637181" font-weight="550" text-anchor="start">Starter</text>
+<text x="113" y="6" font-size="17" fill="#637181" font-weight="500" text-anchor="end">$10/mo</text>
+<g class="live2">
+<rect x="-127" y="-22" width="254" height="44" rx="10" fill="#e1fcf2"/>
+<circle cx="-104" cy="0" r="10" fill="#10b981"/>
+<path d="M-108.3 .3l3 3 5.6-6.2" stroke="#fff" stroke-width="2.2"/>
+<text x="-84" y="6" font-size="18" fill="#007e5a" font-weight="550" text-anchor="start">Starter</text>
+<text x="113" y="6" font-size="17" fill="#007e5a" font-weight="500" text-anchor="end">$10/mo</text>
 </g>
-<rect x="34" y="222" width="268" height="43" rx="9" fill="#f1f4f6"/>
-<circle cx="56" cy="243.5" r="9" fill="#fff" stroke="#cbd3da" stroke-width="1.8"/>
-<text x="78" y="250" font-size="18" fill="#637181" font-weight="550" text-anchor="start">Pro</text>
-<text x="287" y="250" font-size="17" fill="#637181" font-weight="500" text-anchor="end">$25/mo</text>
-<g class="choice1">
-<rect x="34" y="222" width="268" height="43" rx="9" fill="#e1fcf2"/>
-<circle cx="56" cy="243.5" r="10" fill="#10b981"/>
-<path d="M51.7 243.8l3 3 5.6-6.2" stroke="#fff" stroke-width="2.2"/>
-<text x="78" y="250" font-size="18" fill="#007e5a" font-weight="550" text-anchor="start">Pro</text>
-<text x="287" y="250" font-size="17" fill="#007e5a" font-weight="500" text-anchor="end">$25/mo</text>
 </g>
-<rect x="190" y="279" width="112" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
-<g class="nextPlan">
-<rect x="190" y="279" width="112" height="42" rx="10" fill="#059669" stroke="none" stroke-width="1.7"/>
 </g>
-<text x="233.0" y="306" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Next</text>
-<path d="M267 300h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
+<g transform="translate(161 244)">
+<g class="live5">
+<rect x="-127" y="-22" width="254" height="44" rx="10" fill="#f1f4f6"/>
+<circle cx="-104" cy="0" r="9" fill="#fff" stroke="#cbd3da" stroke-width="1.8"/>
+<text x="-84" y="6" font-size="18" fill="#637181" font-weight="550" text-anchor="start">Pro</text>
+<text x="113" y="6" font-size="17" fill="#637181" font-weight="500" text-anchor="end">$25/mo</text>
+<g class="live3">
+<rect x="-127" y="-22" width="254" height="44" rx="10" fill="#e1fcf2"/>
+<circle cx="-104" cy="0" r="10" fill="#10b981"/>
+<path d="M-108.3 .3l3 3 5.6-6.2" stroke="#fff" stroke-width="2.2"/>
+<text x="-84" y="6" font-size="18" fill="#007e5a" font-weight="550" text-anchor="start">Pro</text>
+<text x="113" y="6" font-size="17" fill="#007e5a" font-weight="500" text-anchor="end">$25/mo</text>
 </g>
-<g class="team">
-<text x="34" y="155" font-size="22" fill="#08121c" font-weight="600" text-anchor="start">Team size</text>
-<text x="302" y="155" font-size="17" fill="#637181" font-weight="540" text-anchor="end">2 / 2</text>
-<text x="34" y="196" font-size="18" fill="#637181" font-weight="500" text-anchor="start">Number of seats</text>
-<rect x="34" y="211" width="268" height="50" rx="10" fill="#f1f4f6"/>
-<rect x="41.5" y="218" width="36" height="36" rx="8" fill="#fff"/>
-<rect x="258.5" y="218" width="36" height="36" rx="8" fill="#fff"/>
-<g class="removeSeat">
-<rect x="41.5" y="218" width="36" height="36" rx="8" fill="#b2f3da"/>
 </g>
-<g class="addSeat">
-<rect x="258.5" y="218" width="36" height="36" rx="8" fill="#b2f3da"/>
 </g>
-<path d="M52 236h15M269 236h15M276.5 228.5v15" stroke="#007e5a" stroke-width="1.8"/>
-<g class="count1">
-<text x="168" y="243" font-size="21" fill="#08121c" font-weight="600" text-anchor="middle">1</text>
+<g transform="translate(232 300)">
+<g class="live7">
+<rect x="-56" y="-21" width="112" height="42" rx="10" fill="#10b981"/>
+<g class="live6">
+<rect x="-56" y="-21" width="112" height="42" rx="10" fill="#059669"/>
 </g>
-<g class="count2">
-<text x="168" y="243" font-size="21" fill="#08121c" font-weight="600" text-anchor="middle">2</text>
+<text x="-30.75" y="6" font-size="18" fill="#fff" font-weight="550" text-anchor="start">Next</text>
+<path d="M15.75 0h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
 </g>
-<g class="count3">
-<text x="168" y="243" font-size="21" fill="#08121c" font-weight="600" text-anchor="middle">3</text>
 </g>
-<rect x="34" y="279" width="110" height="42" rx="10" fill="#fff" stroke="#d8dfe4" stroke-width="1.5"/>
-<g class="back">
-<rect x="34" y="279" width="110" height="42" rx="10" fill="#e1fcf2" stroke="#10b981" stroke-width="1.7"/>
 </g>
-<path d="M66 300H52m6 -6l-6 6 6 6" stroke="#08121c" stroke-width="2"/>
-<text x="77" y="306" font-size="18" fill="#08121c" font-weight="550" text-anchor="start">Back</text>
-<rect x="177" y="279" width="125" height="42" rx="10" fill="#10b981" stroke="none" stroke-width="1.7"/>
-<text x="226.5" y="306" font-size="18" fill="#fff" font-weight="550" text-anchor="middle">Submit</text>
-<path d="M267 300h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
+<g class="live1">
+<text x="34" y="152" font-size="22" fill="#08121c" font-weight="600" text-anchor="start">Team size</text>
+<rect x="240" y="132" width="48" height="26" rx="7" fill="#e1fcf2"/>
+<text x="264" y="150" font-size="15" fill="#007e5a" font-weight="550" text-anchor="middle">2 / 2</text>
+<text x="34" y="190" font-size="17" fill="#637181" font-weight="500" text-anchor="start">Number of seats</text>
+<rect x="34" y="205" width="254" height="50" rx="12" fill="#f1f4f6"/>
+<g transform="translate(59 230)">
+<g class="live8">
+<rect x="-19" y="-19" width="38" height="38" rx="9" fill="#fff"/>
+<g class="live9">
+<rect x="-19" y="-19" width="38" height="38" rx="9" fill="#b2f3da"/>
 </g>
-<rect x="332" y="135" width="258" height="186" rx="13" fill="#fff" stroke="#d8dfe4" stroke-width="1.5"/>
-<text x="354" y="172" font-size="21" fill="#08121c" font-weight="600" text-anchor="start">Order summary</text>
-<text x="354" y="210" font-size="18" fill="#637181" font-weight="500" text-anchor="start">Plan</text>
-<text x="354" y="243" font-size="18" fill="#637181" font-weight="500" text-anchor="start">Seats</text>
-<path d="M354 262H568" stroke="#d8dfe4" stroke-width="1.5"/>
-<text x="354" y="298" font-size="20" fill="#08121c" font-weight="600" text-anchor="start">Total</text>
-<g class="order0">
-<text x="568" y="210" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">Starter</text>
-<text x="568" y="243" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">1</text>
-<text x="568" y="298" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$10/mo</text>
+<path d="M-7 0h14" stroke="#007e5a" stroke-width="1.8"/>
 </g>
-<g class="order1">
-<text x="568" y="210" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">Pro</text>
-<text x="568" y="243" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">1</text>
-<text x="568" y="298" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$25/mo</text>
 </g>
-<g class="order2">
-<text x="568" y="210" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">Pro</text>
-<text x="568" y="243" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">2</text>
-<text x="568" y="298" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$50/mo</text>
+<g transform="translate(263 230)">
+<g class="live10">
+<rect x="-19" y="-19" width="38" height="38" rx="9" fill="#fff"/>
+<g class="live11">
+<rect x="-19" y="-19" width="38" height="38" rx="9" fill="#b2f3da"/>
 </g>
-<g class="order3">
-<text x="568" y="210" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">Pro</text>
-<text x="568" y="243" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">3</text>
-<text x="568" y="298" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$75/mo</text>
+<path d="M-7 0h14M0 -7v14" stroke="#007e5a" stroke-width="1.8"/>
 </g>
-<g class="order4">
-<text x="568" y="210" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">Starter</text>
-<text x="568" y="243" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">3</text>
-<text x="568" y="298" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$30/mo</text>
 </g>
-<g class="order5">
-<text x="568" y="210" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">Starter</text>
-<text x="568" y="243" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">2</text>
-<text x="568" y="298" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$20/mo</text>
+<g class="live12">
+<text x="161" y="237" font-size="20" fill="#08121c" font-weight="600" text-anchor="middle">1</text>
+</g>
+<g class="live13">
+<text x="161" y="237" font-size="20" fill="#08121c" font-weight="600" text-anchor="middle">2</text>
+</g>
+<g class="live14">
+<text x="161" y="237" font-size="20" fill="#08121c" font-weight="600" text-anchor="middle">3</text>
+</g>
+<g transform="translate(84 300)">
+<g class="live15">
+<rect x="-50" y="-21" width="100" height="42" rx="10" fill="#fff" stroke="#d8dfe4" stroke-width="1.5"/>
+<g class="live16">
+<rect x="-50" y="-21" width="100" height="42" rx="10" fill="#e1fcf2" stroke="#10b981" stroke-width="1.6"/>
+</g>
+<path d="M-16.68 0h-15m6 -6l-6 6 6 6" stroke="#08121c" stroke-width="1.75"/>
+<text x="-8.68" y="6" font-size="18" fill="#08121c" font-weight="550" text-anchor="start">Back</text>
+</g>
+</g>
+<g transform="translate(225.5 300)">
+<rect x="-62.5" y="-21" width="125" height="42" rx="10" fill="#10b981"/>
+<text x="-41.11" y="6" font-size="18" fill="#fff" font-weight="550" text-anchor="start">Submit</text>
+<path d="M26.11 0h15m-6 -6l6 6 -6 6" stroke="#fff" stroke-width="1.75"/>
+</g>
+</g>
+<text x="334" y="152" font-size="22" fill="#08121c" font-weight="600" text-anchor="start">Order summary</text>
+<text x="334" y="199" font-size="18" fill="#637181" font-weight="500" text-anchor="start">Plan</text>
+<g class="live17">
+<text x="588" y="199" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">Starter</text>
+</g>
+<g class="live18">
+<text x="588" y="199" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">Pro</text>
+</g>
+<text x="334" y="233" font-size="18" fill="#637181" font-weight="500" text-anchor="start">Seats</text>
+<g class="live19">
+<text x="588" y="233" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">1</text>
+</g>
+<g class="live20">
+<text x="588" y="233" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">2</text>
+</g>
+<g class="live21">
+<text x="588" y="233" font-size="18" fill="#08121c" font-weight="550" text-anchor="end">3</text>
+</g>
+<path d="M334 264H588" stroke="#d8dfe4" stroke-width="1.5"/>
+<text x="334" y="306" font-size="20" fill="#08121c" font-weight="600" text-anchor="start">Total</text>
+<g class="live22">
+<text x="588" y="306" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$10/mo</text>
+</g>
+<g class="live23">
+<text x="588" y="306" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$25/mo</text>
+</g>
+<g class="live24">
+<text x="588" y="306" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$50/mo</text>
+</g>
+<g class="live25">
+<text x="588" y="306" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$75/mo</text>
+</g>
+<g class="live26">
+<text x="588" y="306" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$30/mo</text>
+</g>
+<g class="live27">
+<text x="588" y="306" font-size="24" fill="#007e5a" font-weight="650" text-anchor="end">$20/mo</text>
 </g>
 </g>
 </svg>
