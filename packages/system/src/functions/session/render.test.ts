@@ -20,6 +20,7 @@ const controls = {
   next: vi.fn(),
   back: vi.fn(),
   jump: vi.fn(),
+  restart: vi.fn(),
   capture: vi.fn(),
   replace: vi.fn(),
 };
@@ -57,6 +58,7 @@ it("gives controls to a view that ignore the event of `onClick={next}`", () => {
   args.back(event);
   args.jump("x", event);
   expect(args.capture(event)).toBe(state);
+  expect(args.restart).toBe(controls.restart);
   expect(args.replace).toBe(controls.replace);
   expect(controls.next).toHaveBeenCalledExactlyOnceWith({});
   expect(controls.back).toHaveBeenCalledExactlyOnceWith({});

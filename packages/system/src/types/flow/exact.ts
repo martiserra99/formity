@@ -19,7 +19,7 @@ import type {
 
 import type { JumpId } from "../schema/jump-id";
 
-import type { Next, Back, Jump, Capture, Replace } from "./controls";
+import type { Next, Back, Jump, Restart, Capture, Replace } from "./controls";
 
 /**
  * Structure and behavior of a multi-step form.
@@ -152,6 +152,7 @@ type ViewData<
       next: Next;
       back: Back;
       jump: Jump<JumpId>;
+      restart: Restart;
       capture: Capture;
       replace: Replace;
     }) => Render;
@@ -184,6 +185,7 @@ type FormData<
         next: Next<Struct["fields"]>;
         back: Back<Struct["fields"]>;
         jump: Jump<JumpId, Struct["fields"]>;
+        restart: Restart;
         capture: Capture<Struct["fields"]>;
         replace: Replace;
       }) => Render;

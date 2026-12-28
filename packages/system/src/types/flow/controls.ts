@@ -15,6 +15,8 @@ export type Jump<
   ...args: [Fields] extends [never] ? [id: Id] : [id: Id, fields: Fields]
 ) => Promise<void>;
 
+export type Restart = () => void;
+
 export type Capture<Fields extends Record<string, unknown> = never> = (
   ...args: [Fields] extends [never] ? [] : [fields: Fields]
 ) => State;

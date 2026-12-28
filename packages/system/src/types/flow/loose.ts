@@ -1,4 +1,4 @@
-import type { Next, Back, Jump, Capture, Replace } from "./controls";
+import type { Next, Back, Jump, Restart, Capture, Replace } from "./controls";
 
 export type Flow<T = unknown> = ListFlow<T>;
 
@@ -16,6 +16,7 @@ export type ViewFlow<T = unknown> = {
     next: Next;
     back: Back;
     jump: Jump<string>;
+    restart: Restart;
     capture: Capture;
     replace: Replace;
   }) => T;
@@ -35,6 +36,7 @@ export type FormFlow<T = unknown> = {
       next: Next<Record<string, unknown>>;
       back: Back<Record<string, unknown>>;
       jump: Jump<string, Record<string, unknown>>;
+      restart: Restart;
       capture: Capture<Record<string, unknown>>;
       replace: Replace;
     }) => T;

@@ -5,6 +5,7 @@ import type {
   Next,
   Back,
   Jump,
+  Restart,
   Capture,
   Replace,
 } from "../../types/flow/controls";
@@ -21,6 +22,7 @@ type Args = {
   next: Next<Record<string, unknown>>;
   back: Back<Record<string, unknown>>;
   jump: Jump<string, Record<string, unknown>>;
+  restart: Restart;
   capture: Capture<Record<string, unknown>>;
   replace: Replace;
 };
@@ -51,6 +53,7 @@ function renderView(step: ViewFlow, frame: Frame, args: Args): unknown {
     next: () => args.next({}),
     back: () => args.back({}),
     jump: (id) => args.jump(id, {}),
+    restart: args.restart,
     capture: () => args.capture({}),
     replace: args.replace,
   });
@@ -73,6 +76,7 @@ function renderForm(step: FormFlow, frame: Frame, args: Args): unknown {
     next: args.next,
     back: args.back,
     jump: args.jump,
+    restart: args.restart,
     capture: args.capture,
     replace: args.replace,
   });

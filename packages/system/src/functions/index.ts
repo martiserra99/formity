@@ -13,6 +13,7 @@ import type {
   Next,
   Back,
   Jump,
+  Restart,
   Capture,
   Replace,
 } from "../types/flow/controls";
@@ -21,7 +22,7 @@ import * as session from "./session";
 
 /**
  * Returns the initial session of the flow, which resumes from `initialState` if
- * it is given.
+ * it is given, and otherwise begins at the first step.
  *
  * @throws If the flow begins with a submit and there is no `initialState`.
  */
@@ -108,6 +109,26 @@ export function jump<T extends FlowSchema>(args: {
 }
 
 /**
+ * Replaces the current state with the one at the beginning of the flow. The
+ * submits that are being awaited are not cancelled.
+ *
+ * @throws If the flow begins with a submit.
+ */
+export function restart<T extends FlowSchema>(args: {
+  flow: Flow<T>;
+  inputs: NonNullable<T["inputs"]>;
+  params: NonNullable<T["params"]>;
+  onSession: OnSession;
+}): void {
+  session.restart({
+    flow: args.flow as LooseFlow,
+    values: args.inputs,
+    params: args.params,
+    onSession: args.onSession,
+  });
+}
+
+/**
  * Returns a new state with the field values of the current form updated.
  *
  * @throws If there is no current step.
@@ -141,6 +162,7 @@ export function render<T extends FlowSchema>(args: {
   next: Next<Record<string, unknown>>;
   back: Back<Record<string, unknown>>;
   jump: Jump<string, Record<string, unknown>>;
+  restart: Restart;
   capture: Capture<Record<string, unknown>>;
   replace: Replace;
 }): T["render"] {

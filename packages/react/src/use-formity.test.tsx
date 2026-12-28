@@ -12,6 +12,7 @@ type Screen = {
   next: () => Promise<void>;
   back: () => void;
   jump: (id: "end") => Promise<void>;
+  restart: () => void;
   capture: () => State;
   replace: (state: State) => void;
 };
@@ -39,6 +40,7 @@ const flow: Flow<Schema> = [
         next: () => args.next({ name: "Ana" }),
         back: () => args.back({ name: "Ana" }),
         jump: (id) => args.jump(id, { name: "Ana" }),
+        restart: args.restart,
         capture: () => args.capture({ name: "Ana" }),
         replace: args.replace,
       }),
@@ -166,6 +168,25 @@ describe("state", () => {
     await act(() => result.current.next());
     act(() => result.current.replace(state));
     expect(result.current.text).toBe("Name: Ana");
+  });
+
+  it("restarts at the first step without its fields", async () => {
+    const { result } = renderFlow();
+    await act(() => result.current.next());
+    act(() => result.current.restart());
+    expect(result.current.text).toBe("Name: ");
+    expect(result.current.capture().stack).toHaveLength(1);
+  });
+
+  it("restarts at the first step when it was resumed from an initial state", async () => {
+    const saved = renderFlow();
+    await act(() => saved.result.current.next());
+    const initialState = saved.result.current.capture();
+    const { result } = renderFlow({ initialState });
+    expect(result.current.text).toBe("Hello Ana (en)");
+    act(() => result.current.restart());
+    expect(result.current.text).toBe("Name: ");
+    expect(result.current.capture().stack).toHaveLength(1);
   });
 });
 

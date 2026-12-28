@@ -3,7 +3,7 @@ import { describe, expectTypeOf, it } from "vitest";
 import type * as s from "../schema/s";
 import type { Struct, NodeStruct } from "../schema/struct";
 import type { FlowSchema } from "../schema/schema";
-import type { Next, Back, Jump, Capture, Replace } from "./controls";
+import type { Next, Back, Jump, Restart, Capture, Replace } from "./controls";
 
 import type { Flow, Subflow } from "./exact";
 
@@ -56,6 +56,7 @@ describe("the type of each node", () => {
         next: Next;
         back: Back;
         jump: Jump<"end">;
+        restart: Restart;
         capture: Capture;
         replace: Replace;
       }) => string;
@@ -86,6 +87,7 @@ describe("the type of each node", () => {
           next: Next<Fields>;
           back: Back<Fields>;
           jump: Jump<"end", Fields>;
+          restart: Restart;
           capture: Capture<Fields>;
           replace: Replace;
         }) => string;
@@ -206,6 +208,7 @@ describe("the type of each node", () => {
             next: Next;
             back: Back;
             jump: Jump<never>;
+            restart: Restart;
             capture: Capture;
             replace: Replace;
           }) => "subflow";

@@ -5,7 +5,15 @@ export type { FlowSchema, SubflowSchema } from "@formity/system";
 
 export type { Flow, Subflow } from "@formity/system";
 
-export type { Next, Back, Jump, Capture, Replace } from "@formity/system";
+export type {
+  Next,
+  Back,
+  Jump,
+  Restart,
+  Capture,
+  Replace,
+} from "@formity/system";
+
 export type { JumpId } from "@formity/system";
 
 export type { OnSubmit } from "@formity/system";

@@ -82,6 +82,15 @@ export function useFormity<T extends FlowSchema>({
     [flow, session, params, onSubmit],
   );
 
+  const restart = useCallback(() => {
+    system.restart({
+      flow,
+      inputs,
+      params,
+      onSession: setSession,
+    });
+  }, [flow, inputs, params]);
+
   const capture = useCallback(
     (fields: Record<string, unknown> = {}) => {
       return system.capture({ flow, session, fields, params });
@@ -100,6 +109,7 @@ export function useFormity<T extends FlowSchema>({
     next,
     back,
     jump,
+    restart,
     capture,
     replace,
   });
