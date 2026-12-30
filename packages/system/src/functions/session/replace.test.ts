@@ -4,7 +4,7 @@ import type { State } from "../../types/state";
 
 import { replace } from "./replace";
 
-it("replaces the state and keeps the pending submits", () => {
+it("replaces the state and keeps the pending actions", () => {
   const before: State = { stack: [], stash: { type: "list", list: {} } };
   const after: State = { ...before, stack: [{ path: [], values: {} }] };
   replace({

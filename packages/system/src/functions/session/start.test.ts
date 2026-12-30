@@ -7,7 +7,7 @@ import { start } from "./start";
 
 const view: NodeFlow = { view: () => null };
 
-const submit: NodeFlow = { submit: () => ({}) };
+const action: NodeFlow = { action: () => ({}) };
 
 const variables: NodeFlow = {
   variables: (values, params) => ({ b: values.a, c: params.c }),
@@ -41,8 +41,8 @@ it("resumes from the initial state", () => {
   ).toEqual({ state: initialState, pending: 0 });
 });
 
-it("throws when the flow begins with a submit", () => {
-  expect(() => start({ flow: [submit, view], values: {}, params: {} })).toThrow(
-    "A flow cannot begin with a submit",
+it("throws when the flow begins with an action", () => {
+  expect(() => start({ flow: [action, view], values: {}, params: {} })).toThrow(
+    "There cannot be an action before the first step",
   );
 });

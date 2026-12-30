@@ -95,11 +95,18 @@ describe("the type of each node", () => {
     }>();
   });
 
-  it("submit", () => {
-    type Example = FlowOf<[s.Submit<{ create: string }>]>;
+  it("action", () => {
+    type Example = FlowOf<[s.Action<{ id: string }>]>;
+    type NoResult = FlowOf<[s.Action<void>]>;
 
     expectTypeOf<Example[0]>().toEqualTypeOf<{
-      submit: (values: Inputs, params: Params) => { create: string };
+      action: (
+        values: Inputs,
+        params: Params,
+      ) => { id: string } | Promise<{ id: string }>;
+    }>();
+    expectTypeOf<NoResult[0]>().toEqualTypeOf<{
+      action: (values: Inputs, params: Params) => void | Promise<void>;
     }>();
   });
 
@@ -264,10 +271,20 @@ describe("the values that a node receives", () => {
     }>();
   });
 
-  it("do not include what submits return", () => {
-    type Example = FlowOf<[s.Submit<{ create: string }>, s.View]>;
+  it("include what actions return, which replaces the values with the same name", () => {
+    type Example = FlowOf<
+      [
+        s.Form<{ age: string }>,
+        s.Action<{ id: string; age: number }>,
+        s.View,
+        s.Action<void>,
+        s.View,
+      ]
+    >;
+    type Values = { userId: string; id: string; age: number };
 
-    expectTypeOf<ViewValues<Example[1]>>().toEqualTypeOf<{ userId: string }>();
+    expectTypeOf<ViewValues<Example[2]>>().toEqualTypeOf<Values>();
+    expectTypeOf<ViewValues<Example[4]>>().toEqualTypeOf<Values>();
   });
 
   it("condition: inside it they are the ones from before, and after it too", () => {
@@ -539,7 +556,7 @@ describe("the values that a node receives when there is a jump", () => {
             s.Jump<{ id: "x"; at: s.View }>,
             s.View,
             s.Form<{ age: number }>,
-            s.Submit<{}>,
+            s.Action<{ id: string }>,
             s.Variables<{ email: string }>,
             [],
             s.Condition<{ then: []; else: [] }>,

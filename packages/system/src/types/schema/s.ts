@@ -10,9 +10,9 @@ export type Form<T extends Record<string, unknown>> = {
   fields: T;
 };
 
-export type Submit<T extends Record<string, unknown>> = {
-  type: "submit";
-  submit: T;
+export type Action<T extends Record<string, unknown> | void> = {
+  type: "action";
+  action: T;
 };
 
 export type Variables<T extends Record<string, unknown>> = {

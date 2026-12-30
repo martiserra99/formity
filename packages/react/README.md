@@ -87,6 +87,7 @@ import type { ReactNode } from "react";
 import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
+import { createPersonalAccount, createCompanyAccount } from "./api";
 import { AccountType, PersonalDetails, CompanyDetails } from "./components";
 
 type Schema = {
@@ -94,14 +95,8 @@ type Schema = {
   struct: [
     s.Form<{ kind: "personal" | "company" }>,
     s.Condition<{
-      then: [
-        s.Form<{ name: string }>,
-        s.Submit<{ kind: "personal"; name: string }>,
-      ];
-      else: [
-        s.Form<{ company: string }>,
-        s.Submit<{ kind: "company"; company: string }>,
-      ];
+      then: [s.Form<{ name: string }>, s.Action<void>];
+      else: [s.Form<{ company: string }>, s.Action<void>];
     }>,
     s.View,
   ];
@@ -125,10 +120,7 @@ const flow: Flow<Schema> = [
           },
         },
         {
-          submit: (values) => ({
-            kind: "personal",
-            name: values.name,
-          }),
+          action: (values) => createPersonalAccount(values.name),
         },
       ],
       else: [
@@ -139,10 +131,7 @@ const flow: Flow<Schema> = [
           },
         },
         {
-          submit: (values) => ({
-            kind: "company",
-            company: values.company,
-          }),
+          action: (values) => createCompanyAccount(values.company),
         },
       ],
     },
@@ -155,28 +144,11 @@ const flow: Flow<Schema> = [
 ];
 
 export default function Condition() {
-  return (
-    <Formity<Schema>
-      flow={flow}
-      onSubmit={(output) => {
-        if (output.kind === "personal") {
-          console.log(output.name);
-        } else {
-          console.log(output.company);
-        }
-      }}
-    />
-  );
+  return <Formity<Schema> flow={flow} />;
 }
 ```
 
-Formity automatically infers the type of `output` from the schema.
-
-```ts
-type Output =
-  | { kind: "personal"; name: string }
-  | { kind: "company"; company: string };
-```
+Each action is awaited before going to the next step. If it returns an object, its properties are added to the values. For example, `s.Action<{ id: string }>` makes `values.id` available in the nodes that come after it.
 
 </details>
 

@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
+import { send } from "@/lib/send";
 import { AccountType, PersonalDetails, CompanyDetails } from "./components";
 
 type Schema = {
@@ -9,14 +10,8 @@ type Schema = {
   struct: [
     s.Form<{ kind: "personal" | "company" }>,
     s.Condition<{
-      then: [
-        s.Form<{ name: string }>,
-        s.Submit<{ kind: "personal"; name: string }>,
-      ];
-      else: [
-        s.Form<{ company: string }>,
-        s.Submit<{ kind: "company"; company: string }>,
-      ];
+      then: [s.Form<{ name: string }>, s.Action<void>];
+      else: [s.Form<{ company: string }>, s.Action<void>];
     }>,
     s.View,
   ];
@@ -40,10 +35,11 @@ const flow: Flow<Schema> = [
           },
         },
         {
-          submit: (values) => ({
-            kind: "personal",
-            name: values.name,
-          }),
+          action: (values) =>
+            send({
+              kind: "personal",
+              name: values.name,
+            }),
         },
       ],
       else: [
@@ -54,10 +50,11 @@ const flow: Flow<Schema> = [
           },
         },
         {
-          submit: (values) => ({
-            kind: "company",
-            company: values.company,
-          }),
+          action: (values) =>
+            send({
+              kind: "company",
+              company: values.company,
+            }),
         },
       ],
     },
@@ -70,14 +67,5 @@ const flow: Flow<Schema> = [
 ];
 
 export default function Condition() {
-  return (
-    <Formity<Schema>
-      flow={flow}
-      onSubmit={async (output) => {
-        console.log(output);
-        // Simulate a network request.
-        await new Promise((resolve) => setTimeout(resolve, 1000));
-      }}
-    />
-  );
+  return <Formity<Schema> flow={flow} />;
 }

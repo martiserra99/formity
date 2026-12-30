@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
+import { send } from "@/lib/send";
 import {
   Topic,
   Billing,
@@ -16,19 +17,10 @@ type Schema = {
     s.Form<{ topic: SupportTopic }>,
     s.Choose<{
       branches: [
-        [
-          s.Form<{ invoice: string; description: string }>,
-          s.Submit<{ topic: "billing"; invoice: string; description: string }>,
-        ],
-        [
-          s.Form<{ device: string; description: string }>,
-          s.Submit<{ topic: "technical"; device: string; description: string }>,
-        ],
+        [s.Form<{ invoice: string; description: string }>, s.Action<void>],
+        [s.Form<{ device: string; description: string }>, s.Action<void>],
       ];
-      default: [
-        s.Form<{ description: string }>,
-        s.Submit<{ topic: "other"; description: string }>,
-      ];
+      default: [s.Form<{ description: string }>, s.Action<void>];
     }>,
     s.View,
   ];
@@ -54,11 +46,12 @@ const flow: Flow<Schema> = [
               },
             },
             {
-              submit: ({ invoice, description }) => ({
-                topic: "billing",
-                invoice,
-                description,
-              }),
+              action: ({ invoice, description }) =>
+                send({
+                  topic: "billing",
+                  invoice,
+                  description,
+                }),
             },
           ],
         },
@@ -72,11 +65,12 @@ const flow: Flow<Schema> = [
               },
             },
             {
-              submit: ({ device, description }) => ({
-                topic: "technical",
-                device,
-                description,
-              }),
+              action: ({ device, description }) =>
+                send({
+                  topic: "technical",
+                  device,
+                  description,
+                }),
             },
           ],
         },
@@ -88,7 +82,7 @@ const flow: Flow<Schema> = [
             render: (args) => <Other {...args} />,
           },
         },
-        { submit: ({ description }) => ({ topic: "other", description }) },
+        { action: ({ description }) => send({ topic: "other", description }) },
       ],
     },
   },
@@ -100,14 +94,5 @@ const flow: Flow<Schema> = [
 ];
 
 export default function Choose() {
-  return (
-    <Formity<Schema>
-      flow={flow}
-      onSubmit={async (output) => {
-        console.log(output);
-        // Simulate a network request.
-        await new Promise((resolve) => setTimeout(resolve, 1000));
-      }}
-    />
-  );
+  return <Formity<Schema> flow={flow} />;
 }

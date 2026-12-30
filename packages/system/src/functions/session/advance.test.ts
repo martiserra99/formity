@@ -1,7 +1,7 @@
 import { expect, it, vi } from "vitest";
 
-import type { NodeFlow } from "../../types/flow/loose";
-import type { OnSubmit, OnSession } from "../../types/flow/handlers/loose";
+import type { ActionFlow, NodeFlow } from "../../types/flow/loose";
+import type { OnSession } from "../../types/flow/handlers/loose";
 import type { State } from "../../types/state";
 import type { Session } from "../../types/session";
 import type { Frame } from "../../types/state/frame";
@@ -10,8 +10,6 @@ import type { Stash } from "../../types/state/stash";
 import { advance } from "./advance";
 
 const view: NodeFlow = { view: () => null };
-
-const submit: NodeFlow = { submit: (values, params) => ({ values, params }) };
 
 const frame = (index: number, values: Record<string, unknown> = {}): Frame => ({
   path: [{ type: "list", index }],
@@ -30,14 +28,13 @@ function setup() {
     session = update(session);
     sessions.push(session);
   };
-  const onSubmit = vi.fn<OnSubmit>();
+  const action = vi.fn<ActionFlow["action"]>();
   const args = {
     state: state(frame(0)),
     params: { p: 1 },
-    onSubmit,
     onSession,
   };
-  return { args, onSubmit, sessions };
+  return { args, action, sessions };
 }
 
 it("adds the frame when it is a step", async () => {
@@ -54,9 +51,10 @@ it("keeps the state when there is no frame", async () => {
   expect(test.sessions).toEqual([{ state: state(frame(0)), pending: 0 }]);
 });
 
-it("awaits a submit and continues to the next step", async () => {
+it("awaits an action and continues to the next step", async () => {
   const test = setup();
-  await advance({ flow: [view, submit, view], frame: frame(1), ...test.args });
+  const action: NodeFlow = { action: test.action };
+  await advance({ flow: [view, action, view], frame: frame(1), ...test.args });
   expect(test.sessions).toEqual([
     { state: state(frame(0)), pending: 0 },
     { state: state(frame(0)), pending: 1 },
@@ -65,30 +63,70 @@ it("awaits a submit and continues to the next step", async () => {
   ]);
 });
 
-it("awaits several submits in order with the values at each one", async () => {
+it("awaits several actions in order, merging their results into the values", async () => {
   const test = setup();
-  const variables: NodeFlow = { variables: () => ({ a: 1 }) };
+  test.action
+    .mockResolvedValueOnce({ a: 1, b: 1 })
+    .mockReturnValueOnce({ b: 3 });
+  const action: NodeFlow = { action: test.action };
+  const variables: NodeFlow = { variables: ({ b }) => ({ c: b }) };
   await advance({
-    flow: [view, submit, variables, submit],
+    flow: [view, action, variables, action, view],
+    frame: frame(1, { a: 0 }),
+    ...test.args,
+  });
+  expect(test.action.mock.calls).toEqual([
+    [{ a: 0 }, { p: 1 }],
+    [{ a: 1, b: 1, c: 1 }, { p: 1 }],
+  ]);
+  expect(test.sessions.at(-1)!.state).toEqual(
+    state(frame(0), frame(4, { a: 1, b: 3, c: 1 })),
+  );
+});
+
+it("uses the result of an action to choose the next step", async () => {
+  const test = setup();
+  test.action.mockResolvedValueOnce({ taken: true });
+  const flow: NodeFlow[] = [
+    view,
+    { action: test.action },
+    { condition: { if: ({ taken }) => !!taken, then: [view], else: [] } },
+    view,
+  ];
+  await advance({ flow, frame: frame(1), ...test.args });
+  expect(test.sessions.at(-1)!.state.stack.at(-1)).toEqual({
+    path: [
+      { type: "list", index: 2 },
+      { type: "condition", branch: "then", index: 0 },
+    ],
+    values: { taken: true },
+  });
+});
+
+it("stays at the current step when an action is followed by the end of the flow", async () => {
+  const test = setup();
+  await advance({
+    flow: [view, { action: test.action }],
     frame: frame(1),
     ...test.args,
   });
-  expect(test.onSubmit.mock.calls).toEqual([
-    [{ values: {}, params: { p: 1 } }],
-    [{ values: { a: 1 }, params: { p: 1 } }],
-  ]);
+  expect(test.action).toHaveBeenCalledTimes(1);
   expect(test.sessions.at(-1)!.state).toEqual(state(frame(0)));
 });
 
-it("is rejected when a submit fails, keeping the state without calling the next ones", async () => {
+it("is rejected when an action fails, keeping the state without calling the next ones", async () => {
   const test = setup();
-  test.onSubmit
-    .mockResolvedValueOnce()
+  test.action
+    .mockResolvedValueOnce({})
     .mockRejectedValueOnce(new Error("failed"));
-  const flow = [view, submit, submit, submit, view];
+  const action: NodeFlow = { action: test.action };
   await expect(
-    advance({ flow, frame: frame(1), ...test.args }),
+    advance({
+      flow: [view, action, action, action, view],
+      frame: frame(1),
+      ...test.args,
+    }),
   ).rejects.toThrow("failed");
-  expect(test.onSubmit).toHaveBeenCalledTimes(2);
+  expect(test.action).toHaveBeenCalledTimes(2);
   expect(test.sessions.at(-1)).toEqual({ state: state(frame(0)), pending: 0 });
 });

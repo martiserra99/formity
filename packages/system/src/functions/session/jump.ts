@@ -1,5 +1,5 @@
 import type { Flow } from "../../types/flow/loose";
-import type { OnSubmit, OnSession } from "../../types/flow/handlers/loose";
+import type { OnSession } from "../../types/flow/handlers/loose";
 import type { Session } from "../../types/session";
 
 import { targetWalk } from "../walk";
@@ -12,13 +12,12 @@ type Args = {
   id: string;
   fields: Record<string, unknown>;
   params: Record<string, unknown>;
-  onSubmit: OnSubmit;
   onSession: OnSession;
 };
 
 /**
  * Goes from the current step to the jump with the given id, awaiting the
- * submits that are reached. If the end of the flow is reached, the state stays
+ * actions that are reached. If the end of the flow is reached, the state stays
  * at the current step.
  */
 export async function jump(args: Args): Promise<void> {
@@ -30,7 +29,6 @@ export async function jump(args: Args): Promise<void> {
     state,
     frame: targetWalk(args.flow, args.id, values, args.params),
     params: args.params,
-    onSubmit: args.onSubmit,
     onSession: args.onSession,
   });
 }

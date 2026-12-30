@@ -3,13 +3,13 @@ import type { Flow, State, s } from "./index";
 
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { expect, it, vi } from "vitest";
+import { expect, it } from "vitest";
 
 import { Formity } from "./index";
 
 type Schema = {
   render: ReactNode;
-  struct: [s.View, s.Submit<{ create: string }>, s.View];
+  struct: [s.View, s.Action<{ id: string }>, s.View];
   inputs: { name: string };
   params: { lang: string };
 };
@@ -26,25 +26,22 @@ const flow: Flow<Schema> = [
     ),
   },
   {
-    submit: (values) => ({ create: values.name }),
+    action: async (values) => ({ id: `${values.name}-1` }),
   },
-  { view: () => <p>End</p> },
+  { view: ({ values }) => <p>End {values.id}</p> },
 ];
 
 it("renders the flow and goes through its steps", async () => {
-  const onSubmit = vi.fn();
   render(
     <Formity<Schema>
       flow={flow}
       inputs={{ name: "Ana" }}
       params={{ lang: "en" }}
-      onSubmit={onSubmit}
     />,
   );
   expect(screen.getByText("Hello Ana (en)")).toBeInTheDocument();
   await userEvent.click(screen.getByRole("button", { name: "Next" }));
-  expect(await screen.findByText("End")).toBeInTheDocument();
-  expect(onSubmit).toHaveBeenCalledExactlyOnceWith({ create: "Ana" });
+  expect(await screen.findByText("End Ana-1")).toBeInTheDocument();
 });
 
 it("resumes from the initial state", () => {

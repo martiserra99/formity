@@ -4,7 +4,7 @@ import type { Session } from "../../types/session";
 import type { Stash } from "../../types/state/stash";
 
 import * as tree from "../flow/tree";
-import * as submit from "../flow/leaf/submit";
+import * as action from "../flow/leaf/action";
 
 import { firstWalk } from "../walk";
 
@@ -32,8 +32,8 @@ function startState(args: Args): State {
   if (!frame) {
     return { stack: [], stash };
   }
-  if (submit.is(tree.find(args.flow, frame.path))) {
-    throw new Error("A flow cannot begin with a submit");
+  if (action.is(tree.find(args.flow, frame.path))) {
+    throw new Error("There cannot be an action before the first step");
   }
   return { stack: [frame], stash };
 }

@@ -1,7 +1,7 @@
 import { expect, it, vi } from "vitest";
 
-import type { NodeFlow } from "../../types/flow/loose";
-import type { OnSubmit, OnSession } from "../../types/flow/handlers/loose";
+import type { ActionFlow, NodeFlow } from "../../types/flow/loose";
+import type { OnSession } from "../../types/flow/handlers/loose";
 import type { Session } from "../../types/session";
 import type { Frame } from "../../types/state/frame";
 import type { Stash } from "../../types/state/stash";
@@ -11,8 +11,6 @@ import { jump } from "./jump";
 const form: NodeFlow = {
   form: { fields: () => ({ name: ["", []] }), render: () => null },
 };
-
-const submit: NodeFlow = { submit: () => ({}) };
 
 const target: NodeFlow = { jump: { id: "x", at: { view: () => null } } };
 
@@ -35,21 +33,24 @@ function setup(stack: Frame[]) {
   const onSession: OnSession = (update) => {
     sessions.push(update(sessions.at(-1)!));
   };
-  const onSubmit = vi.fn<OnSubmit>();
+  const action = vi.fn<ActionFlow["action"]>();
   const args = {
     session,
     fields: { name: "a" },
     params: { p: 1 },
-    onSubmit,
     onSession,
   };
-  return { args, onSubmit, last: () => sessions.at(-1)! };
+  return { args, action, last: () => sessions.at(-1)! };
 }
 
 it("goes to the jump with the fields in the values, saving them", async () => {
   const test = setup([frame(0, { b: 1 })]);
-  await jump({ flow: [form, submit, target], id: "x", ...test.args });
-  expect(test.onSubmit).not.toHaveBeenCalled();
+  await jump({
+    flow: [form, { action: test.action }, target],
+    id: "x",
+    ...test.args,
+  });
+  expect(test.action).not.toHaveBeenCalled();
   expect(test.last().state).toEqual({
     stack: [
       frame(0, { b: 1 }),
@@ -65,7 +66,7 @@ it("goes to the jump with the fields in the values, saving them", async () => {
 it("is rejected when there is no jump with the id", async () => {
   const test = setup([frame(0)]);
   await expect(
-    jump({ flow: [form, submit], id: "x", ...test.args }),
+    jump({ flow: [form, { action: test.action }], id: "x", ...test.args }),
   ).rejects.toThrow('no jump with id "x"');
-  expect(test.onSubmit).not.toHaveBeenCalled();
+  expect(test.action).not.toHaveBeenCalled();
 });

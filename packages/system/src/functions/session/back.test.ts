@@ -54,9 +54,9 @@ it("stays at the current step when there is no previous one, saving its fields",
   expect(test.last().state).toEqual({ stack: [frame(0)], stash: saved });
 });
 
-it("goes to the previous step when there is a submit between them", () => {
-  const submit: NodeFlow = { submit: () => ({}) };
+it("goes to the previous step when there is an action between them", () => {
+  const action: NodeFlow = { action: () => ({}) };
   const test = setup([frame(0), frame(2)]);
-  back({ flow: [view, submit, view], ...test.args });
+  back({ flow: [view, action, view], ...test.args });
   expect(test.last().state.stack).toEqual([frame(0)]);
 });

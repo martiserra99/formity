@@ -16,9 +16,6 @@ export type {
 
 export type { JumpId } from "@formity/system";
 
-export type { OnSubmit } from "@formity/system";
-export type { SubmitOutput } from "@formity/system";
-
 export type { State } from "@formity/system";
 export type { Frame } from "@formity/system";
 export type { Position } from "@formity/system";

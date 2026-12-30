@@ -6,7 +6,7 @@ import type {
   StepStruct,
   ViewStruct,
   FormStruct,
-  SubmitStruct,
+  ActionStruct,
   VariablesStruct,
   TreeStruct,
   ListStruct,
@@ -118,8 +118,8 @@ type LeafData<
   Jumpable extends boolean = false,
 > = Struct extends StepStruct
   ? StepData<Render, Struct, Values, Params, JumpId, Jumpable>
-  : Struct extends SubmitStruct
-    ? SubmitData<Struct, Values, Params, Jumpable>
+  : Struct extends ActionStruct
+    ? ActionData<Struct, Values, Params, Jumpable>
     : Struct extends VariablesStruct
       ? VariablesData<Struct, Values, Params, Jumpable>
       : never;
@@ -195,16 +195,21 @@ type FormData<
   Jumpable,
 ];
 
-type SubmitData<
-  Struct extends SubmitStruct,
+type ActionData<
+  Struct extends ActionStruct,
   Values extends Record<string, unknown>,
   Params extends Record<string, unknown>,
   Jumpable extends boolean = false,
 > = [
   {
-    submit: (values: Values, params: Params) => Struct["submit"];
+    action: (
+      values: Values,
+      params: Params,
+    ) => Struct["action"] | Promise<Struct["action"]>;
   },
-  Values,
+  Struct["action"] extends Record<string, unknown>
+    ? Join<Values, Struct["action"]>
+    : Values,
   Jumpable,
 ];
 

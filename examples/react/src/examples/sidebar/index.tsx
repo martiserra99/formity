@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
+import { send } from "@/lib/send";
 import type { Steps } from "./steps";
 import {
   type Params,
@@ -26,14 +27,7 @@ type Schema = {
       id: "preferences";
       at: s.Form<{ language: string; theme: string }>;
     }>,
-    s.Submit<{
-      name: string;
-      email: string;
-      company: string;
-      role: string;
-      language: string;
-      theme: string;
-    }>,
+    s.Action<void>,
     s.View,
   ];
   inputs: {
@@ -101,7 +95,7 @@ const flow: Flow<Schema> = [
     },
   },
   {
-    submit: (values) => values,
+    action: (values) => send(values),
   },
   {
     view: ({ values, back, pending }) => (
@@ -126,11 +120,6 @@ export default function Sidebar() {
       flow={flow}
       inputs={inputs}
       params={{ values, onChange }}
-      onSubmit={async (output) => {
-        console.log(output);
-        // Simulate a network request.
-        await new Promise((resolve) => setTimeout(resolve, 1000));
-      }}
     />
   );
 }

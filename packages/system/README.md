@@ -17,11 +17,13 @@ This form asks for a delivery method. Here we pass the answer directly to `next`
 ```ts
 import { start, next, type Flow, type s } from "@formity/system";
 
-type Order = { delivery: "pickup" | "shipping" };
-
 type Schema = {
   render: string;
-  struct: [s.Form<Order>, s.Submit<Order>, s.View];
+  struct: [
+    s.Form<{ delivery: "pickup" | "shipping" }>,
+    s.Action<{ orderId: string }>,
+    s.View,
+  ];
 };
 
 const flow: Flow<Schema> = [
@@ -31,9 +33,14 @@ const flow: Flow<Schema> = [
       render: () => "Choose a delivery method.",
     },
   },
-  { submit: ({ delivery }) => ({ delivery }) },
-  { view: () => "Order confirmed." },
+  { action: async ({ delivery }) => ({ orderId: await createOrder(delivery) }) },
+  { view: ({ values }) => `Order ${values.orderId} confirmed.` },
 ];
+
+// Replace it with a request to your server.
+async function createOrder(delivery: string) {
+  return `${delivery}-1`;
+}
 
 let session = start<Schema>({ flow, inputs: {}, params: {} });
 
@@ -45,11 +52,10 @@ await next<Schema>({
   onSession: (update) => {
     session = update(session);
   },
-  onSubmit: (order) => console.log(order.delivery), // Prints "shipping".
 });
 ```
 
-`start` creates a session that holds the current step and answers. Apply each update in `onSession` so the next call uses the latest session.
+`start` creates a session that holds the current step and answers. An action, such as the call to `createOrder`, is awaited, and its result is added to the values. Apply each update in `onSession` so the next call uses the latest session.
 
 ## Working with steps
 

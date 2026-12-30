@@ -63,7 +63,7 @@ export function Form<T extends Record<string, unknown>>({
     });
   }, [form]);
 
-  /** Goes forward, showing the error of a submit that fails. The flow stays at this step. */
+  /** Goes forward, showing the error of an action that fails. The flow stays at this step. */
   async function submit(fields: T) {
     form.clearErrors("root");
     try {

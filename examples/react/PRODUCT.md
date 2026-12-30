@@ -33,7 +33,7 @@ The structure of a form (its branches, loops, jumps and nested flows) is declare
 - **The code of the examples has to stay simple enough to read and copy, even if that limits the design.**
 - The stack is React, TypeScript, Vite, Tailwind CSS, Radix UI, React Hook Form and Zod.
 - Playwright tests cover every example and check visible text such as headings and labels. A change of copy may need a change in `tests`.
-- Terms such as flow, step, form, view, jump and submit follow the glossary in the root `CLAUDE.md`. Do not introduce synonyms.
+- Terms such as flow, step, form, view, jump and action follow the glossary in the root `CLAUDE.md`. Do not introduce synonyms.
 
 ## Brand Commitments
 

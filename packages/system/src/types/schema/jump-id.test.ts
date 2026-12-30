@@ -36,7 +36,7 @@ describe("the ids of the jumps", () => {
       [
         s.View,
         s.Form<{ name: string }>,
-        s.Submit<{ create: string }>,
+        s.Action<{ create: string }>,
         s.Variables<{ age: number }>,
       ]
     >;

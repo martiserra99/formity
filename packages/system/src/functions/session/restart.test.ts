@@ -38,7 +38,7 @@ function setup() {
   return { args, last: () => sessions.at(-1)! };
 }
 
-it("returns to the first step without the fields, keeping the pending submits", () => {
+it("returns to the first step without the fields, keeping the pending actions", () => {
   const test = setup();
   restart(test.args);
   expect(test.last()).toEqual({

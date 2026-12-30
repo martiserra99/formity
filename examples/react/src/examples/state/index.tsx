@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Formity, type Flow, type s, type State } from "@formity/react";
 
 import { Done } from "@/components/done";
+import { send } from "@/lib/send";
 import * as storage from "./storage";
 import { type Params, Name, About } from "./components";
 
@@ -11,7 +12,7 @@ type Schema = {
   struct: [
     s.Form<{ name: string; surname: string }>,
     s.Form<{ city: string; about: string }>,
-    s.Submit<{ name: string; surname: string; city: string; about: string }>,
+    s.Action<void>,
     s.View,
   ];
   params: Params;
@@ -37,7 +38,7 @@ const flow: Flow<Schema> = [
     },
   },
   {
-    submit: (values) => values,
+    action: (values) => send(values),
   },
   {
     view: ({ values, back, pending }) => (
@@ -88,11 +89,6 @@ export default function StateExample() {
         params={{ saved, loads, onSave, onLoad, onClear }}
         // It is only used in the first render, to resume after a reload.
         initialState={saved === null ? undefined : saved}
-        onSubmit={async (output) => {
-          console.log(output);
-          // Simulate a network request.
-          await new Promise((resolve) => setTimeout(resolve, 1000));
-        }}
       />
     </>
   );

@@ -45,6 +45,7 @@
         "noNonNullAssertion": "off"
       },
       "suspicious": {
+        "noConfusingVoidType": "off",
         "noThenProperty": "off"
       }
     }

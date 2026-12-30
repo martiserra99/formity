@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
+import { send } from "@/lib/send";
 import { address, type AddressSchema } from "./address";
 import { Name } from "./components";
 
@@ -10,13 +11,7 @@ type Schema = {
   struct: [
     s.Form<{ name: string }>,
     s.Subflow<AddressSchema>,
-    s.Submit<{
-      name: string;
-      country: string;
-      city: string;
-      street: string;
-      postalCode: string;
-    }>,
+    s.Action<void>,
     s.View,
   ];
 };
@@ -32,7 +27,7 @@ const flow: Flow<Schema> = [
     subflow: address,
   },
   {
-    submit: (values) => values,
+    action: (values) => send(values),
   },
   {
     view: ({ values, back, pending }) => (
@@ -42,14 +37,5 @@ const flow: Flow<Schema> = [
 ];
 
 export default function Subflow() {
-  return (
-    <Formity<Schema>
-      flow={flow}
-      onSubmit={async (output) => {
-        console.log(output);
-        // Simulate a network request.
-        await new Promise((resolve) => setTimeout(resolve, 1000));
-      }}
-    />
-  );
+  return <Formity<Schema> flow={flow} />;
 }

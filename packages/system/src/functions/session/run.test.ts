@@ -18,24 +18,34 @@ beforeEach(() => {
   };
 });
 
-it("counts the submits as pending until they finish", async () => {
-  const finish: (() => void)[] = [];
-  const onSubmit = () => new Promise<void>((resolve) => finish.push(resolve));
-  const first = run({ output: {}, onSubmit, onSession });
-  const second = run({ output: {}, onSubmit, onSession });
+it("counts the actions as pending until they finish, returning their results", async () => {
+  const finish: ((result: { a: number }) => void)[] = [];
+  const action = () => {
+    return new Promise<{ a: number }>((resolve) => {
+      return finish.push(resolve);
+    });
+  };
+  const first = run({ action, onSession });
+  const second = run({ action, onSession });
   expect(session.pending).toBe(2);
-  finish[0]!();
-  await first;
+  finish[0]!({ a: 1 });
+  expect(await first).toEqual({ a: 1 });
   expect(session.pending).toBe(1);
-  finish[1]!();
-  await second;
+  finish[1]!({ a: 2 });
+  expect(await second).toEqual({ a: 2 });
   expect(session.pending).toBe(0);
 });
 
-it("is rejected and stops counting the submit when it fails", async () => {
-  const onSubmit = () => Promise.reject(new Error("failed"));
-  await expect(run({ output: {}, onSubmit, onSession })).rejects.toThrow(
-    "failed",
-  );
+it("is rejected and stops counting the action when it fails", async () => {
+  const action = () => Promise.reject(new Error("failed"));
+  await expect(run({ action, onSession })).rejects.toThrow("failed");
+  expect(session.pending).toBe(0);
+});
+
+it("is rejected and stops counting the action when it throws synchronously", async () => {
+  const action = () => {
+    throw new Error("failed");
+  };
+  await expect(run({ action, onSession })).rejects.toThrow("failed");
   expect(session.pending).toBe(0);
 });

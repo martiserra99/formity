@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
+import { send } from "@/lib/send";
 import { PersonalDetails, DeveloperStatus } from "./components";
 
 type Schema = {
@@ -9,12 +10,7 @@ type Schema = {
   struct: [
     s.Form<{ name: string; surname: string; age: number }>,
     s.Form<{ softwareDeveloper: string }>,
-    s.Submit<{
-      name: string;
-      surname: string;
-      age: number;
-      softwareDeveloper: string;
-    }>,
+    s.Action<void>,
     s.View,
   ];
 };
@@ -37,7 +33,7 @@ const flow: Flow<Schema> = [
     },
   },
   {
-    submit: (values) => values,
+    action: (values) => send(values),
   },
   {
     view: ({ values, back, pending }) => (
@@ -47,14 +43,5 @@ const flow: Flow<Schema> = [
 ];
 
 export default function Basic() {
-  return (
-    <Formity<Schema>
-      flow={flow}
-      onSubmit={async (output) => {
-        console.log(output);
-        // Simulate a network request.
-        await new Promise((resolve) => setTimeout(resolve, 1000));
-      }}
-    />
-  );
+  return <Formity<Schema> flow={flow} />;
 }

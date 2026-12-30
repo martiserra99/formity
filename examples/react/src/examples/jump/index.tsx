@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
+import { send } from "@/lib/send";
 import { PersonalDetails, WorkDetails, ReviewAnswers } from "./components";
 
 type Schema = {
@@ -20,7 +21,7 @@ type Schema = {
       id: "review";
       at: s.View;
     }>,
-    s.Submit<{ name: string; email: string; company: string; role: string }>,
+    s.Action<void>,
     s.View,
   ];
   inputs: {
@@ -83,7 +84,7 @@ const flow: Flow<Schema> = [
     },
   },
   {
-    submit: (values) => answers(values),
+    action: (values) => send(answers(values)),
   },
   {
     view: ({ values, back, pending }) => (
@@ -103,15 +104,5 @@ function answers(values: Schema["inputs"]) {
 }
 
 export default function Jump() {
-  return (
-    <Formity<Schema>
-      flow={flow}
-      inputs={inputs}
-      onSubmit={async (output) => {
-        console.log(output);
-        // Simulate a network request.
-        await new Promise((resolve) => setTimeout(resolve, 1000));
-      }}
-    />
-  );
+  return <Formity<Schema> flow={flow} inputs={inputs} />;
 }

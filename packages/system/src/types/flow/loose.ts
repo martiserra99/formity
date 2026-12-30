@@ -1,10 +1,11 @@
 import type { Next, Back, Jump, Restart, Capture, Replace } from "./controls";
+import type { ActionOutput } from "./action-output";
 
 export type Flow<T = unknown> = ListFlow<T>;
 
 export type NodeFlow<T = unknown> = LeafFlow<T> | TreeFlow<T>;
 
-export type LeafFlow<T = unknown> = StepFlow<T> | SubmitFlow | VariablesFlow;
+export type LeafFlow<T = unknown> = StepFlow<T> | ActionFlow | VariablesFlow;
 
 export type StepFlow<T = unknown> = ViewFlow<T> | FormFlow<T>;
 
@@ -43,11 +44,11 @@ export type FormFlow<T = unknown> = {
   };
 };
 
-export type SubmitFlow = {
-  submit: (
+export type ActionFlow = {
+  action: (
     values: Record<string, unknown>,
     params: Record<string, unknown>,
-  ) => Record<string, unknown>;
+  ) => ActionOutput | Promise<ActionOutput>;
 };
 
 export type VariablesFlow = {

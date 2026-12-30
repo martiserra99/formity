@@ -4,7 +4,7 @@ export type Struct = ListStruct;
 
 export type NodeStruct = LeafStruct | TreeStruct;
 
-export type LeafStruct = StepStruct | SubmitStruct | VariablesStruct;
+export type LeafStruct = StepStruct | ActionStruct | VariablesStruct;
 
 export type StepStruct = ViewStruct | FormStruct;
 
@@ -17,9 +17,9 @@ export type FormStruct = {
   fields: Record<string, unknown>;
 };
 
-export type SubmitStruct = {
-  type: "submit";
-  submit: Record<string, unknown>;
+export type ActionStruct = {
+  type: "action";
+  action: Record<string, unknown> | void;
 };
 
 export type VariablesStruct = {

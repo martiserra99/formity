@@ -31,9 +31,9 @@ export async function select(
   await page.getByRole("option", { name: option, exact: true }).click();
 }
 
-/** Clicks the submit button and checks the output that is given to `onSubmit`. */
+/** Clicks the submit button and checks the output that is sent. */
 export async function submit(page: Page, output: unknown): Promise<void> {
-  // The examples log the output in `onSubmit`.
+  // The actions of the examples log the output.
   const logged = page.waitForEvent("console", {
     predicate: (message) => message.type() === "log",
   });

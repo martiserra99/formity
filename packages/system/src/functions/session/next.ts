@@ -1,5 +1,5 @@
 import type { Flow } from "../../types/flow/loose";
-import type { OnSubmit, OnSession } from "../../types/flow/handlers/loose";
+import type { OnSession } from "../../types/flow/handlers/loose";
 import type { Session } from "../../types/session";
 
 import { nextWalk } from "../walk";
@@ -11,12 +11,11 @@ type Args = {
   session: Session;
   fields: Record<string, unknown>;
   params: Record<string, unknown>;
-  onSubmit: OnSubmit;
   onSession: OnSession;
 };
 
 /**
- * Goes forward from the current step, awaiting the submits that are reached.
+ * Goes forward from the current step, awaiting the actions that are reached.
  * If the end of the flow is reached, the state stays at the current step.
  */
 export async function next(args: Args): Promise<void> {
@@ -28,7 +27,6 @@ export async function next(args: Args): Promise<void> {
     state,
     frame: nextWalk(args.flow, step.path, values, args.params),
     params: args.params,
-    onSubmit: args.onSubmit,
     onSession: args.onSession,
   });
 }

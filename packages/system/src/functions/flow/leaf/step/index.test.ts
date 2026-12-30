@@ -7,5 +7,5 @@ it("recognizes a view and a form", () => {
   expect(step.is({ form: { fields: () => ({}), render: () => "a" } })).toBe(
     true,
   );
-  expect(step.is({ submit: () => ({}) })).toBe(false);
+  expect(step.is({ action: () => ({}) })).toBe(false);
 });

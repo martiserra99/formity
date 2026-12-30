@@ -1,4 +1,4 @@
-import type { Flow, FlowSchema, OnSubmit, State } from "@formity/system";
+import type { Flow, FlowSchema, State } from "@formity/system";
 
 import type { WithData } from "./shared";
 
@@ -9,7 +9,6 @@ import * as system from "@formity/system";
 type Args<T extends FlowSchema> = {
   flow: Flow<T>;
   initialState?: State;
-  onSubmit?: OnSubmit<T>;
 } & WithData<T>;
 
 /**
@@ -25,7 +24,6 @@ type Args<T extends FlowSchema> = {
  * @param inputs Additional values available across all steps of the multi-step form. Optional if the schema does not declare them.
  * @param params Values available across the multi-step form, always the current ones. Optional if the schema does not declare them.
  * @param initialState The initial state to resume from, if any.
- * @param onSubmit Callback invoked with the output of each submit of the multi-step form. It is awaited before continuing.
  *
  * @throws If there is no step to display.
  */
@@ -34,7 +32,6 @@ export function useFormity<T extends FlowSchema>({
   inputs = {} as NonNullable<T["inputs"]>,
   params = {} as NonNullable<T["params"]>,
   initialState = undefined,
-  onSubmit = () => {},
 }: Args<T>): T["render"] {
   const [session, setSession] = useState(() => {
     return system.start({ flow, inputs, params, initialState });
@@ -47,11 +44,10 @@ export function useFormity<T extends FlowSchema>({
         session,
         fields,
         params,
-        onSubmit,
         onSession: setSession,
       });
     },
-    [flow, session, params, onSubmit],
+    [flow, session, params],
   );
 
   const back = useCallback(
@@ -75,11 +71,10 @@ export function useFormity<T extends FlowSchema>({
         id,
         fields,
         params,
-        onSubmit,
         onSession: setSession,
       });
     },
-    [flow, session, params, onSubmit],
+    [flow, session, params],
   );
 
   const restart = useCallback(() => {

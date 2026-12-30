@@ -25,9 +25,9 @@ describe("firstWalk", () => {
     expect(values).toEqual({ n: 1, m: 1 });
   });
 
-  it("stops at a submit", () => {
-    const submit: NodeFlow = { submit: () => ({}) };
-    expect(walk.firstWalk([submit, a], {}, {})).toEqual({
+  it("stops at an action", () => {
+    const action: NodeFlow = { action: () => ({}) };
+    expect(walk.firstWalk([action, a], {}, {})).toEqual({
       path: [{ type: "list", index: 0 }],
       values: {},
     });

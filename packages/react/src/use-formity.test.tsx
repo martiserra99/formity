@@ -1,4 +1,4 @@
-import type { Flow, OnSubmit, State, s } from "./index";
+import type { Flow, State, s } from "./index";
 
 import { act, renderHook } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
@@ -22,11 +22,16 @@ type Schema = {
   struct: [
     s.Form<{ name: string }>,
     s.View,
-    s.Submit<{ create: string }>,
+    s.Action<void>,
     s.Jump<{ id: "end"; at: s.View }>,
   ];
   inputs: { greeting: string };
-  params: { lang: string };
+  params: Params;
+};
+
+type Params = {
+  lang: string;
+  save: (name: string, lang: string) => void | Promise<void>;
 };
 
 const flow: Flow<Schema> = [
@@ -53,9 +58,7 @@ const flow: Flow<Schema> = [
     }),
   },
   {
-    submit: (values, params) => ({
-      create: `${values.name} (${params.lang})`,
-    }),
+    action: (values, params) => params.save(values.name, params.lang),
   },
   {
     jump: {
@@ -65,13 +68,12 @@ const flow: Flow<Schema> = [
   },
 ];
 
-const en = { lang: "en" };
-const ca = { lang: "ca" };
+const en: Params = { lang: "en", save: () => {} };
+const ca: Params = { lang: "ca", save: () => {} };
 
 type Options = {
-  params?: { lang: string };
+  params?: Params;
   initialState?: State;
-  onSubmit?: OnSubmit<Schema>;
 };
 
 /** Uses the flow in a component. The current step is in `result.current`. */
@@ -83,7 +85,6 @@ function renderFlow(options: Options = {}) {
         inputs: { greeting: "Hello" },
         params: props.params || en,
         initialState: props.initialState,
-        onSubmit: props.onSubmit,
       }),
     { initialProps: options },
   );
@@ -123,7 +124,7 @@ describe("steps", () => {
 
   it("has controls that continue from the current step", async () => {
     // The props are always the same, so only the session changes between renders.
-    const { result } = renderFlow({ params: en, onSubmit: vi.fn() });
+    const { result } = renderFlow({ params: en });
     await act(() => result.current.next());
     expect(result.current.capture().stack).toHaveLength(2);
     await act(() => result.current.jump("end"));
@@ -190,26 +191,26 @@ describe("state", () => {
   });
 });
 
-describe("submits", () => {
-  it("calls onSubmit when going forward, but not when going back", async () => {
-    const onSubmit = vi.fn();
-    const { result } = renderFlow({ onSubmit });
+describe("actions", () => {
+  it("are called when going forward, but not when going back", async () => {
+    const save = vi.fn();
+    const { result } = renderFlow({ params: { ...en, save } });
     await act(() => result.current.next());
     await act(() => result.current.next());
     expect(result.current.text).toBe("End");
-    expect(onSubmit).toHaveBeenCalledExactlyOnceWith({ create: "Ana (en)" });
+    expect(save).toHaveBeenCalledExactlyOnceWith("Ana", "en");
     act(() => result.current.back());
     expect(result.current.text).toBe("Hello Ana (en)");
-    expect(onSubmit).toHaveBeenCalledTimes(1);
+    expect(save).toHaveBeenCalledTimes(1);
   });
 
-  it("stays at the step with pending until the submit finishes", async () => {
+  it("stay at the step with pending until they finish", async () => {
     let finish = () => {};
-    const onSubmit = () =>
+    const save = () =>
       new Promise<void>((resolve) => {
         finish = resolve;
       });
-    const { result } = renderFlow({ onSubmit });
+    const { result } = renderFlow({ params: { ...en, save } });
     await act(() => result.current.next());
 
     act(() => {
@@ -223,31 +224,26 @@ describe("submits", () => {
     expect(result.current.pending).toBe(false);
   });
 
-  it("gives the error to the step when the submit fails, and stays at it", async () => {
-    const onSubmit = () => Promise.reject(new Error("failed"));
-    const { result } = renderFlow({ onSubmit });
+  it("give the error to the step when they fail, and stay at it", async () => {
+    const save = () => Promise.reject(new Error("failed"));
+    const { result } = renderFlow({ params: { ...en, save } });
     await act(() => result.current.next());
     await act(() => expect(result.current.next()).rejects.toThrow("failed"));
     expect(result.current.text).toBe("Hello Ana (en)");
     expect(result.current.pending).toBe(false);
   });
 
-  it("uses the current onSubmit and params", async () => {
+  it("use the current params", async () => {
     const before = vi.fn();
     const after = vi.fn();
-    const { result, rerender } = renderFlow({ onSubmit: before, params: en });
+    const { result, rerender } = renderFlow({
+      params: { ...en, save: before },
+    });
     await act(() => result.current.next());
-    rerender({ onSubmit: after, params: ca });
+    rerender({ params: { ...ca, save: after } });
     await act(() => result.current.next());
     expect(before).not.toHaveBeenCalled();
-    expect(after).toHaveBeenCalledExactlyOnceWith({ create: "Ana (ca)" });
-  });
-
-  it("continues when there is no onSubmit", async () => {
-    const { result } = renderFlow();
-    await act(() => result.current.next());
-    await act(() => result.current.next());
-    expect(result.current.text).toBe("End");
+    expect(after).toHaveBeenCalledExactlyOnceWith("Ana", "ca");
   });
 });
 

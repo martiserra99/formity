@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Formity, type Flow, type s } from "@formity/react";
 
 import { Done } from "@/components/done";
+import { send } from "@/lib/send";
 import type { Values } from "./layout";
 import { total, type Billing } from "./prices";
 import { type Params, Plan, CompanyDetails } from "./components";
@@ -12,14 +13,7 @@ type Schema = {
   struct: [
     s.Form<{ plan: string; seats: number }>,
     s.Form<{ company: string; email: string }>,
-    s.Submit<{
-      plan: string;
-      seats: number;
-      company: string;
-      email: string;
-      billing: Billing;
-      total: number;
-    }>,
+    s.Action<void>,
     s.View,
   ];
   params: Params;
@@ -45,7 +39,7 @@ const flow: Flow<Schema> = [
     },
   },
   {
-    submit: (values, params) => order(values, params.billing),
+    action: (values, params) => send(order(values, params.billing)),
   },
   {
     // The billing cannot be changed here, so it is still the submitted one.
@@ -84,11 +78,6 @@ export default function LiveValues() {
     <Formity<Schema>
       flow={flow}
       params={{ values, billing, onChange, onBillingChange: setBilling }}
-      onSubmit={async (output) => {
-        console.log(output);
-        // Simulate a network request.
-        await new Promise((resolve) => setTimeout(resolve, 1000));
-      }}
     />
   );
 }

@@ -7,7 +7,7 @@ type Args = {
 };
 
 /**
- * Replaces the state of the session. The submits being awaited are kept.
+ * Replaces the state of the session. The actions being awaited are kept.
  */
 export function replace(args: Args): void {
   args.onSession((session) => ({ ...session, state: args.state }));

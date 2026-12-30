@@ -13,10 +13,10 @@ export type {
   Capture,
   Replace,
 } from "./types/flow/controls";
+
 export type { JumpId } from "./types/schema/jump-id";
 
-export type { OnSubmit, OnSession } from "./types/flow/handlers/exact";
-export type { SubmitOutput } from "./types/schema/submit-output";
+export type { OnSession } from "./types/flow/handlers/exact";
 
 export type { Session } from "./types/session";
 export type { State } from "./types/state";
