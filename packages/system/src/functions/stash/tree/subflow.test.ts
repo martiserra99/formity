@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import type { NodeStash, SubflowStash } from "../../../types/session/stash";
+import type { NodeStash, SubflowStash } from "../../../types/state/stash";
 
 import * as subflow from "./subflow";
 

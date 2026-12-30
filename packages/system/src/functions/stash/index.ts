@@ -1,5 +1,5 @@
-import type { Stash } from "../../types/session/stash";
-import type { Position } from "../../types/session/position";
+import type { Stash } from "../../types/state/stash";
+import type { Position } from "../../types/state/position";
 
 import * as tree from "./tree";
 

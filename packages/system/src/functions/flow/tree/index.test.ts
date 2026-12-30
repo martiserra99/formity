@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import type { NodeFlow, TreeFlow } from "../../../types/flow/loose";
-import type { Position } from "../../../types/session/position";
+import type { Position } from "../../../types/state/position";
 
 import * as tree from "./index";
 

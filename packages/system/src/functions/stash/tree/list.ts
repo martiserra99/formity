@@ -2,8 +2,8 @@ import type {
   NodeStash,
   TreeStash,
   ListStash,
-} from "../../../types/session/stash";
-import type { Position, ListPosition } from "../../../types/session/position";
+} from "../../../types/state/stash";
+import type { Position, ListPosition } from "../../../types/state/position";
 
 export function create(): TreeStash {
   return { type: "list", list: {} };

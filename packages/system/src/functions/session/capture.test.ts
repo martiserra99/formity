@@ -1,7 +1,7 @@
 import { expect, it } from "vitest";
 
 import type { NodeFlow, Flow } from "../../types/flow/loose";
-import type { Session } from "../../types/session/session";
+import type { Session } from "../../types/session";
 
 import { capture } from "./capture";
 

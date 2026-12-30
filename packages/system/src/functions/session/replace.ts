@@ -1,5 +1,5 @@
 import type { OnSession } from "../../types/flow/handlers/loose";
-import type { State } from "../../types/session/state";
+import type { State } from "../../types/state";
 
 type Args = {
   state: State;

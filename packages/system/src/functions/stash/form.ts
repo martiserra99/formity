@@ -1,4 +1,4 @@
-import type { FormStash, FieldStash } from "../../types/session/stash";
+import type { FormStash, FieldStash } from "../../types/state/stash";
 
 export function get(
   form: FormStash,

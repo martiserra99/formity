@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import type { NodeStash, JumpStash } from "../../../types/session/stash";
+import type { NodeStash, JumpStash } from "../../../types/state/stash";
 
 import * as jump from "./jump";
 

@@ -1,6 +1,6 @@
 import type { Flow } from "../../types/flow/loose";
-import type { Position } from "../../types/session/position";
-import type { Frame } from "../../types/session/frame";
+import type { Position } from "../../types/state/position";
+import type { Frame } from "../../types/state/frame";
 
 import * as move from "./move";
 import * as tree from "../flow/tree";

@@ -1,4 +1,4 @@
-import type { State } from "../session/state";
+import type { State } from "../state";
 
 export type Next<Fields extends Record<string, unknown> = never> = (
   ...args: [Fields] extends [never] ? [] : [fields: Fields]

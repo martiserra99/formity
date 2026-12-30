@@ -2,7 +2,7 @@ import type {
   NodeStash,
   TreeStash,
   SubflowStash,
-} from "../../../types/session/stash";
+} from "../../../types/state/stash";
 
 export function create(): TreeStash {
   return { type: "subflow", subflow: undefined };

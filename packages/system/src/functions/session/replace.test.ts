@@ -1,6 +1,6 @@
 import { expect, it } from "vitest";
 
-import type { State } from "../../types/session/state";
+import type { State } from "../../types/state";
 
 import { replace } from "./replace";
 

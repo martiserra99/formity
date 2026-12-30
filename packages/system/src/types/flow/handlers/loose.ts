@@ -1,4 +1,4 @@
-import type { Session } from "../../session/session";
+import type { Session } from "../../session";
 
 export type OnSubmit = (output: unknown) => void | Promise<void>;
 

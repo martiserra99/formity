@@ -18,11 +18,11 @@ export type { JumpId } from "./types/schema/jump-id";
 export type { OnSubmit, OnSession } from "./types/flow/handlers/exact";
 export type { SubmitOutput } from "./types/schema/submit-output";
 
-export type { Session } from "./types/session/session";
-export type { State } from "./types/session/state";
-export type { Frame } from "./types/session/frame";
-export type { Position } from "./types/session/position";
-export type { Stash } from "./types/session/stash";
+export type { Session } from "./types/session";
+export type { State } from "./types/state";
+export type { Frame } from "./types/state/frame";
+export type { Position } from "./types/state/position";
+export type { Stash } from "./types/state/stash";
 
 export {
   start,

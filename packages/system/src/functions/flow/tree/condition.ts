@@ -2,7 +2,7 @@ import type { NodeFlow, ConditionFlow } from "../../../types/flow/loose";
 import type {
   Position,
   ConditionPosition,
-} from "../../../types/session/position";
+} from "../../../types/state/position";
 
 import * as tree from "./index";
 

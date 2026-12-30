@@ -1,8 +1,8 @@
 import { expect, it, vi } from "vitest";
 
 import type { NodeFlow } from "../../types/flow/loose";
-import type { Session } from "../../types/session/session";
-import type { Stash } from "../../types/session/stash";
+import type { Session } from "../../types/session";
+import type { Stash } from "../../types/state/stash";
 
 import { render } from "./render";
 

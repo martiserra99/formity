@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import type { NodeFlow, Flow } from "../../types/flow/loose";
-import type { Position } from "../../types/session/position";
+import type { Position } from "../../types/state/position";
 
 import * as within from "./within";
 

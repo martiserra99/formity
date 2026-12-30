@@ -1,10 +1,11 @@
 import type { Flow } from "../../types/flow/loose";
 import type { OnSubmit, OnSession } from "../../types/flow/handlers/loose";
-import type { State } from "../../types/session/state";
-import type { Frame } from "../../types/session/frame";
+import type { State } from "../../types/state";
+import type { Frame } from "../../types/state/frame";
 
 import * as tree from "../flow/tree";
 import * as submit from "../flow/leaf/submit";
+
 import { nextWalk } from "../walk";
 import { replace } from "./replace";
 import { run } from "./run";

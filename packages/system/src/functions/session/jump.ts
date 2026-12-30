@@ -1,6 +1,6 @@
 import type { Flow } from "../../types/flow/loose";
 import type { OnSubmit, OnSession } from "../../types/flow/handlers/loose";
-import type { Session } from "../../types/session/session";
+import type { Session } from "../../types/session";
 
 import { targetWalk } from "../walk";
 import { capture } from "./capture";

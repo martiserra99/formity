@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import type { FormStash, TreeStash } from "../../../types/session/stash";
-import type { Position } from "../../../types/session/position";
+import type { FormStash, TreeStash } from "../../../types/state/stash";
+import type { Position } from "../../../types/state/position";
 
 import * as tree from "./index";
 

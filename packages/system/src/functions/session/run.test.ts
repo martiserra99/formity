@@ -1,7 +1,7 @@
 import { beforeEach, expect, it } from "vitest";
 
 import type { OnSession } from "../../types/flow/handlers/loose";
-import type { Session } from "../../types/session/session";
+import type { Session } from "../../types/session";
 
 import { run } from "./run";
 

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import type { NodeStash, LoopStash } from "../../../types/session/stash";
-import type { Position } from "../../../types/session/position";
+import type { NodeStash, LoopStash } from "../../../types/state/stash";
+import type { Position } from "../../../types/state/position";
 
 import * as loop from "./loop";
 

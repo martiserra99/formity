@@ -1,7 +1,7 @@
 import type { Flow, FormFlow } from "../../types/flow/loose";
-import type { State } from "../../types/session/state";
-import type { Session } from "../../types/session/session";
-import type { Frame } from "../../types/session/frame";
+import type { State } from "../../types/state";
+import type { Session } from "../../types/session";
+import type { Frame } from "../../types/state/frame";
 
 import * as tree from "../flow/tree";
 import * as view from "../flow/leaf/step/view";

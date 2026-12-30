@@ -1,6 +1,6 @@
 import type { Flow } from "../../types/flow/loose";
 import type { OnSession } from "../../types/flow/handlers/loose";
-import type { Session } from "../../types/session/session";
+import type { Session } from "../../types/session";
 
 import { capture } from "./capture";
 import { replace } from "./replace";

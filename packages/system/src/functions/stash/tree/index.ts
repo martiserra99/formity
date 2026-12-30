@@ -2,8 +2,8 @@ import type {
   NodeStash,
   TreeStash,
   FormStash,
-} from "../../../types/session/stash";
-import type { Position } from "../../../types/session/position";
+} from "../../../types/state/stash";
+import type { Position } from "../../../types/state/position";
 
 import * as list from "./list";
 import * as condition from "./condition";

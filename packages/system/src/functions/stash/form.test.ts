@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import type { FormStash } from "../../types/session/stash";
+import type { FormStash } from "../../types/state/stash";
 
 import * as form from "./form";
 

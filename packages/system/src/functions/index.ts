@@ -6,8 +6,8 @@ import type { Flow as LooseFlow } from "../types/flow/loose";
 import type { OnSubmit, OnSession } from "../types/flow/handlers/exact";
 import type { OnSubmit as LooseOnSubmit } from "../types/flow/handlers/loose";
 
-import type { State } from "../types/session/state";
-import type { Session } from "../types/session/session";
+import type { State } from "../types/state";
+import type { Session } from "../types/session";
 
 import type {
   Next,

@@ -2,8 +2,8 @@ import type {
   NodeStash,
   TreeStash,
   ChooseStash,
-} from "../../../types/session/stash";
-import type { Position, ChoosePosition } from "../../../types/session/position";
+} from "../../../types/state/stash";
+import type { Position, ChoosePosition } from "../../../types/state/position";
 
 export function create(): TreeStash {
   return { type: "choose", branches: {}, default: {} };

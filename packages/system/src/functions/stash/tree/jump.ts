@@ -2,7 +2,7 @@ import type {
   NodeStash,
   TreeStash,
   JumpStash,
-} from "../../../types/session/stash";
+} from "../../../types/state/stash";
 
 export function create(): TreeStash {
   return { type: "jump", at: undefined };

@@ -1,5 +1,5 @@
 import type { NodeFlow, ListFlow, ChooseFlow } from "../../../types/flow/loose";
-import type { Position, ChoosePosition } from "../../../types/session/position";
+import type { Position, ChoosePosition } from "../../../types/state/position";
 
 import * as tree from "./index";
 

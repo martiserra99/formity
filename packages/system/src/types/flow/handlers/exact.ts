@@ -1,4 +1,4 @@
-import type { Session } from "../../session/session";
+import type { Session } from "../../session";
 import type { FlowSchema } from "../../schema/schema";
 import type { SubmitOutput } from "../../schema/submit-output";
 

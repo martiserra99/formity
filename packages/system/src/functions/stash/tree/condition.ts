@@ -2,11 +2,11 @@ import type {
   NodeStash,
   TreeStash,
   ConditionStash,
-} from "../../../types/session/stash";
+} from "../../../types/state/stash";
 import type {
   Position,
   ConditionPosition,
-} from "../../../types/session/position";
+} from "../../../types/state/position";
 
 export function create(): TreeStash {
   return { type: "condition", then: {}, else: {} };

@@ -2,10 +2,10 @@ import { expect, it, vi } from "vitest";
 
 import type { NodeFlow } from "../../types/flow/loose";
 import type { OnSubmit, OnSession } from "../../types/flow/handlers/loose";
-import type { State } from "../../types/session/state";
-import type { Session } from "../../types/session/session";
-import type { Frame } from "../../types/session/frame";
-import type { Stash } from "../../types/session/stash";
+import type { State } from "../../types/state";
+import type { Session } from "../../types/session";
+import type { Frame } from "../../types/state/frame";
+import type { Stash } from "../../types/state/stash";
 
 import { advance } from "./advance";
 

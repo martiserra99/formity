@@ -1,6 +1,6 @@
 import type { Flow, ViewFlow, FormFlow } from "../../types/flow/loose";
-import type { Session } from "../../types/session/session";
-import type { Frame } from "../../types/session/frame";
+import type { Session } from "../../types/session";
+import type { Frame } from "../../types/state/frame";
 import type {
   Next,
   Back,
